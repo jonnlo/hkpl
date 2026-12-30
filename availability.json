@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:00:03+00:00",
+  "updatedAt": "2026-12-30T16:05:08+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -183,13 +183,55 @@
       "lastAttemptFailed": false
     },
     "fdaec7abcb8940b999809dc05706a24e": {
-      "status": "missing",
+      "status": "available",
+      "count": 9,
+      "locations": [
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3791455&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MAR",
+      "matchedIsbn": "9780571388554",
       "identity": [
         "The Rest of Our Lives",
         "Ben Markovits",
-        "9780571388547"
+        "9780571388554"
       ],
-      "checkedAt": "2026-12-30T15:59:08+00:00",
+      "checkedAt": "2026-12-30T16:05:05+00:00",
       "lastAttemptFailed": false
     },
     "6c4138539af94361b1fad9e0609f8d4e": {
@@ -446,13 +488,55 @@
       "lastAttemptFailed": false
     },
     "70b30cc4a2014ec3826de85d60360cc2": {
-      "status": "missing",
+      "status": "available",
+      "count": 9,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3764572&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAN 895.73 HAN",
+      "matchedIsbn": "9781846276033",
       "identity": [
         "The Vegetarian",
         "Han Kang",
-        "9781101906118"
+        "9781846276033"
       ],
-      "checkedAt": "2026-12-30T15:59:42+00:00",
+      "checkedAt": "2026-12-30T16:05:07+00:00",
       "lastAttemptFailed": false
     },
     "5db75c4a482846cb8bfc094844ff5b5d": {
