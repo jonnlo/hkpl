@@ -17,7 +17,7 @@ python3 -m venv .venv
 ```
 
 1. Select **Add book**. Enter an ISBN and select **Look up ISBN**, or enter the details manually.
-2. Review the edition and choose a recommendation category. Enter the award name, year and result, or a BookTok creator or list as the source. You can also add a link and a short note in your own words.
+2. Review the edition and choose a recommendation category. Enter the award name, year and result, or a BookTok creator or list as the source. Use **Additional recommendation sources** to show the same book under several prize lists. You can also add a link and a short note in your own words.
 3. Add optional genres separated by commas, such as `Literary fiction, Historical fiction`. Keep genre names consistent so readers can browse across recommendation sources.
 4. Select **Save book**. This writes the entry to `books.json` and saves the cover, if present, in `covers/`. Select **Check HKPL** on its card to check availability immediately on your Mac.
 5. Commit and push `books.json` and any changes in `covers/` to `main` to update the hosted catalogue. The Actions workflow checks new and changed books on pushes.

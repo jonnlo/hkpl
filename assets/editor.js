@@ -59,6 +59,9 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
   const coverRemove = byId('cover-remove');
   const coverMessage = byId('cover-message');
   const deleteButton = byId('delete-book');
+  const additionalSources = byId('additional-sources');
+  const sourceRows = byId('source-rows');
+  const addSource = byId('add-source');
   let editingId = '';
   let lookup = null;
   let coverPath = '';
@@ -130,6 +133,38 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
     byId('close-editor').disabled = busy;
   }
 
+  function appendSource(source = {}) {
+    const row = node('div', '', 'source-row');
+    const title = node('label', 'Source or list');
+    const label = node('input');
+    label.value = source.label || '';
+    label.maxLength = 200;
+    label.required = true;
+    title.append(label);
+    const link = node('label', 'Source link');
+    const url = node('input');
+    url.type = 'url';
+    url.maxLength = 1500;
+    url.value = source.url || '';
+    link.append(url);
+    const remove = node('button', 'Remove source', 'text-button');
+    remove.type = 'button';
+    remove.addEventListener('click', () => {
+      row.remove();
+      addSource.disabled = false;
+      addSource.focus();
+    });
+    row.append(title, link, remove);
+    sourceRows.append(row);
+    addSource.disabled = sourceRows.childElementCount >= 10;
+    return label;
+  }
+
+  addSource.addEventListener('click', () => appendSource().focus());
+  form.addEventListener('invalid', event => {
+    if (sourceRows.contains(event.target)) additionalSources.open = true;
+  }, true);
+
   function show(book = {}) {
     cancelLookup();
     cancelCover();
@@ -143,6 +178,10 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
       if (field !== 'genres' && form.elements.namedItem(field)) form.elements[field].value = book[field];
     }
     form.elements.genres.value = Array.isArray(book.genres) ? book.genres.join(', ') : '';
+    sourceRows.replaceChildren();
+    addSource.disabled = false;
+    for (const source of book.additionalSources || []) appendSource(source);
+    additionalSources.open = sourceRows.childElementCount > 0;
     byId('editor-title').textContent = editingId ? 'Edit book' : 'Add book';
     deleteButton.hidden = !editingId;
     isbnMessage.textContent = '';
@@ -274,7 +313,11 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
     try {
       const data = Object.fromEntries(new FormData(form));
       const genres = data.genres.split(',').map(label => label.trim()).filter(Boolean);
-      const book = { ...data, id: editingId, genres, cover: coverPath };
+      const sources = [...sourceRows.children].map(row => {
+        const [label, url] = row.querySelectorAll('input');
+        return { label: label.value, url: url.value };
+      });
+      const book = { ...data, id: editingId, genres, cover: coverPath, additionalSources: sources };
       if (coverUpload) book.coverUpload = coverUpload;
       await jsonRequest('api/book', book);
       dialog.close();

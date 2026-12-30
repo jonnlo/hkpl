@@ -94,6 +94,11 @@
         </label>
         <label id="source-label">Source or list<input name="source" maxlength="200" placeholder="Award name, year and result, or a creator"></label>
         <label>Source link<input type="url" name="sourceUrl" maxlength="1500" placeholder="https://"></label>
+        <details class="field-wide additional-sources" id="additional-sources">
+          <summary>Additional recommendation sources</summary>
+          <div id="source-rows"></div>
+          <button id="add-source" class="text-button" type="button">Add source</button>
+        </details>
         <label class="field-wide">Genres
           <input name="genres" maxlength="400" placeholder="Literary fiction, Historical fiction">
           <span class="field-hint">Separate genres with commas.</span>

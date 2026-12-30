@@ -47,13 +47,7 @@ def validated_book(data, books):
         raise FormError("Choose a recommendation source.")
     if book["category"] == "award" and not book["source"]:
         raise FormError("Enter the award or shortlist name.")
-    if book["sourceUrl"]:
-        try:
-            url = urlsplit(book["sourceUrl"])
-            if url.scheme != "https" or not url.hostname or url.username or url.password:
-                raise ValueError
-        except ValueError as error:
-            raise FormError("Use a valid HTTPS source link.") from error
+    validate_source_url(book["sourceUrl"])
     if book["isbn"]:
         isbn = canonical_isbn(book["isbn"])
         if not isbn:
@@ -68,7 +62,44 @@ def validated_book(data, books):
         raise FormError("Select or import the cover image before saving.")
     book["id"] = book["id"] or uuid4().hex
     book["genres"] = validated_genres(data.get("genres", previous.get("genres", []) if previous else []), books)
+    previous_sources = previous.get("additionalSources", []) if previous else []
+    sources = validated_sources(data.get("additionalSources", previous_sources), book["source"])
+    if sources:
+        book["additionalSources"] = sources
     return book
+
+
+def validate_source_url(value):
+    if not value:
+        return
+    try:
+        url = urlsplit(value)
+        if url.scheme != "https" or not url.hostname or url.username or url.password:
+            raise ValueError
+    except ValueError as error:
+        raise FormError("Use a valid HTTPS source link.") from error
+
+
+def validated_sources(values, primary):
+    if not isinstance(values, list) or len(values) > 10:
+        raise FormError("Use up to 10 additional recommendation sources.")
+    sources = []
+    seen = {primary.casefold()}
+    for value in values:
+        if not isinstance(value, dict):
+            raise FormError("Enter an additional source name and optional link.")
+        label, url = value.get("label", ""), value.get("url", "")
+        if not isinstance(label, str) or not isinstance(url, str):
+            raise FormError("Enter an additional source name and optional link.")
+        label, url = label.strip(), url.strip()
+        if not label or len(label) > 200 or len(url) > 1500:
+            raise FormError("Check the additional source name and link.")
+        validate_source_url(url)
+        if label.casefold() in seen:
+            continue
+        seen.add(label.casefold())
+        sources.append({"label": label, "url": url})
+    return sources
 
 
 def validated_genres(values, books):

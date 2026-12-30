@@ -61,5 +61,357 @@
     "genres": [
       "Literary fiction"
     ]
+  },
+  {
+    "id": "3b58884dc6e440daafb4dfb1c9a8e92e",
+    "title": "The Disappearers",
+    "author": "Marlon James",
+    "isbn": "9780241714409",
+    "year": "2026-09-03",
+    "category": "award",
+    "source": "2026 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "note": "",
+    "cover": "covers/3b58884dc6e440daafb4dfb1c9a8e92e-e091a9012a0a66a8.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "16c61b6a559143c5bdf2dbc2a6e6b72a",
+    "title": "Black Bag",
+    "author": "Luke Kennard",
+    "isbn": "9781399826112",
+    "year": "2026-03-12",
+    "category": "award",
+    "source": "2026 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "note": "",
+    "cover": "covers/16c61b6a559143c5bdf2dbc2a6e6b72a-1af664098248f6a9.jpg",
+    "genres": [
+      "Literary fiction",
+      "Satire"
+    ]
+  },
+  {
+    "id": "fb32e69d14a243beb5d7fce235cadc66",
+    "title": "May We Feed the King",
+    "author": "Rebecca Perry",
+    "isbn": "9781803513867",
+    "year": "2026-01-29",
+    "category": "award",
+    "source": "2026 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "note": "",
+    "cover": "covers/fb32e69d14a243beb5d7fce235cadc66-6f40edf15f238db6.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "9a59398653d243e78170ccd7eed2b277",
+    "title": "Flesh",
+    "author": "David Szalay",
+    "isbn": "9780224099783",
+    "year": "2025-03-06",
+    "category": "award",
+    "source": "2025 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
+    "note": "",
+    "cover": "covers/9a59398653d243e78170ccd7eed2b277-2f07a7b561646ff3.jpg",
+    "genres": [
+      "Literary fiction"
+    ]
+  },
+  {
+    "id": "e7fe43e8f58149afb9649827add32c3a",
+    "title": "Flashlight",
+    "author": "Susan Choi",
+    "isbn": "9781787335127",
+    "year": "2025-07-10",
+    "category": "award",
+    "source": "2025 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
+    "note": "",
+    "cover": "covers/e7fe43e8f58149afb9649827add32c3a-9464944bdc2d1456.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "35665a09619843e8876f2b74fc37d663",
+    "title": "The Loneliness of Sonia and Sunny",
+    "author": "Kiran Desai",
+    "isbn": "9780241770825",
+    "year": "2025-09-25",
+    "category": "award",
+    "source": "2025 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
+    "note": "",
+    "cover": "covers/35665a09619843e8876f2b74fc37d663-5b035d726c420f2c.jpg",
+    "genres": [
+      "Literary fiction"
+    ]
+  },
+  {
+    "id": "dfbd2c7ba0ba4789aa0c40352b072864",
+    "title": "Audition",
+    "author": "Katie Kitamura",
+    "isbn": "9781911717324",
+    "year": "2025-04-17",
+    "category": "award",
+    "source": "2025 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
+    "note": "",
+    "cover": "covers/dfbd2c7ba0ba4789aa0c40352b072864-6330dd35c4400aef.jpg",
+    "genres": [
+      "Literary fiction"
+    ]
+  },
+  {
+    "id": "fdaec7abcb8940b999809dc05706a24e",
+    "title": "The Rest of Our Lives",
+    "author": "Ben Markovits",
+    "isbn": "9780571388547",
+    "year": "2025-03-27",
+    "category": "award",
+    "source": "2025 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
+    "note": "",
+    "cover": "covers/fdaec7abcb8940b999809dc05706a24e-09bd9b7e847539b5.jpg",
+    "genres": [
+      "Literary fiction"
+    ]
+  },
+  {
+    "id": "6c4138539af94361b1fad9e0609f8d4e",
+    "title": "The Land in Winter",
+    "author": "Andrew Miller",
+    "isbn": "9781529354270",
+    "year": "2024-10-24",
+    "category": "award",
+    "source": "2025 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
+    "note": "",
+    "cover": "covers/6c4138539af94361b1fad9e0609f8d4e-cc94be8294443d71.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "0e006b75f6754d378cf74e6a8c46c386",
+    "title": "James",
+    "author": "Percival Everett",
+    "isbn": "9780385550369",
+    "year": "2024-03-19",
+    "category": "award",
+    "source": "2024 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
+    "note": "",
+    "cover": "covers/0e006b75f6754d378cf74e6a8c46c386-b57d19e9a4aa4eaa.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ],
+    "additionalSources": [
+      {
+        "label": "2025 Pulitzer Prize for Fiction",
+        "url": "https://www.pulitzer.org/winners/percival-everett"
+      }
+    ]
+  },
+  {
+    "id": "04423dc0a53546e4b651e14bbb11506b",
+    "title": "Creation Lake",
+    "author": "Rachel Kushner",
+    "isbn": "9781787331747",
+    "year": "2024-09-05",
+    "category": "award",
+    "source": "2024 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
+    "note": "",
+    "cover": "covers/04423dc0a53546e4b651e14bbb11506b-2b3e18f17993aace.jpg",
+    "genres": [
+      "Literary fiction",
+      "Espionage"
+    ]
+  },
+  {
+    "id": "1f5a6eb2613e4e14b2763c689b524c59",
+    "title": "Held",
+    "author": "Anne Michaels",
+    "isbn": "9781526659125",
+    "year": "2024-09-26",
+    "category": "award",
+    "source": "2024 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
+    "note": "",
+    "cover": "covers/1f5a6eb2613e4e14b2763c689b524c59-9e243fbcaf718291.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "cd05836dbb904562a1a7ad6e99fca836",
+    "title": "The Safekeep",
+    "author": "Yael van der Wouden",
+    "isbn": "9780241999776",
+    "year": "2025-06-12",
+    "category": "award",
+    "source": "2024 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
+    "note": "",
+    "cover": "covers/cd05836dbb904562a1a7ad6e99fca836-394b25f6a9dc88ed.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "e9dda955faed40798fa3811e3d998860",
+    "title": "Stone Yard Devotional",
+    "author": "Charlotte Wood",
+    "isbn": "9781399724340",
+    "year": "2024-03-07",
+    "category": "award",
+    "source": "2024 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
+    "note": "",
+    "cover": "covers/e9dda955faed40798fa3811e3d998860-7fefe73dfd9adf40.jpg",
+    "genres": [
+      "Literary fiction"
+    ]
+  },
+  {
+    "id": "e9afb7d161db4a5e9658cc6fba311b11",
+    "title": "Night Watch",
+    "author": "Jayne Anne Phillips",
+    "isbn": "9780451493330",
+    "year": "2023",
+    "category": "award",
+    "source": "2024 Pulitzer Prize for Fiction",
+    "sourceUrl": "https://www.pulitzer.org/winners/jayne-anne-phillips",
+    "note": "",
+    "cover": "covers/e9afb7d161db4a5e9658cc6fba311b11-66e1fdd1585cce8b.jpg",
+    "genres": [
+      "Literary fiction",
+      "Historical fiction"
+    ]
+  },
+  {
+    "id": "3403ea450cbd4964a4684bcee507f5cd",
+    "title": "Angel Down",
+    "author": "Daniel Kraus",
+    "isbn": "9781668068458",
+    "year": "2025-07-29",
+    "category": "award",
+    "source": "2026 Pulitzer Prize for Fiction",
+    "sourceUrl": "https://www.pulitzer.org/winners/daniel-kraus",
+    "note": "",
+    "cover": "covers/3403ea450cbd4964a4684bcee507f5cd-81ecc7c364bcca51.jpg",
+    "genres": [
+      "Historical fiction",
+      "Speculative fiction"
+    ]
+  },
+  {
+    "id": "70b30cc4a2014ec3826de85d60360cc2",
+    "title": "The Vegetarian",
+    "author": "Han Kang",
+    "isbn": "9781101906118",
+    "year": "2016-08-23",
+    "category": "award",
+    "source": "2024 Nobel Prize in Literature laureate",
+    "sourceUrl": "https://www.nobelprize.org/prizes/literature/2024/summary/",
+    "note": "",
+    "cover": "covers/70b30cc4a2014ec3826de85d60360cc2-c0bdab194c961ff5.jpg",
+    "genres": [
+      "Literary fiction",
+      "Fiction in translation"
+    ]
+  },
+  {
+    "id": "5db75c4a482846cb8bfc094844ff5b5d",
+    "title": "Human Acts",
+    "author": "Han Kang",
+    "isbn": "9781101906743",
+    "year": "2017-10-17",
+    "category": "award",
+    "source": "2024 Nobel Prize in Literature laureate",
+    "sourceUrl": "https://www.nobelprize.org/prizes/literature/2024/summary/",
+    "note": "",
+    "cover": "covers/5db75c4a482846cb8bfc094844ff5b5d-3b22ed1e34d38536.jpg",
+    "genres": [
+      "Historical fiction",
+      "Fiction in translation"
+    ]
+  },
+  {
+    "id": "bb0a17d6cdd243b8b848e4b0c057c192",
+    "title": "Satantango",
+    "author": "László Krasznahorkai",
+    "isbn": "9780811220897",
+    "year": "2012-03-05",
+    "category": "award",
+    "source": "2025 Nobel Prize in Literature laureate",
+    "sourceUrl": "https://www.nobelprize.org/prizes/literature/2025/summary/",
+    "note": "",
+    "cover": "covers/bb0a17d6cdd243b8b848e4b0c057c192-414b70d4ad2b45ec.jpg",
+    "genres": [
+      "Literary fiction",
+      "Fiction in translation"
+    ]
+  },
+  {
+    "id": "bc043782e308434b92d8ed6118cb5046",
+    "title": "The Melancholy of Resistance",
+    "author": "László Krasznahorkai",
+    "isbn": "9780811215046",
+    "year": "2002-06-01",
+    "category": "award",
+    "source": "2025 Nobel Prize in Literature laureate",
+    "sourceUrl": "https://www.nobelprize.org/prizes/literature/2025/summary/",
+    "note": "",
+    "cover": "covers/bc043782e308434b92d8ed6118cb5046-3210173f16b409af.jpg",
+    "genres": [
+      "Literary fiction",
+      "Fiction in translation"
+    ]
+  },
+  {
+    "id": "afd3a905437546468a25067579ac9d0f",
+    "title": "Autobiography of Red",
+    "author": "Anne Carson",
+    "isbn": "9780375701290",
+    "year": "1999-07-27",
+    "category": "award",
+    "source": "2026 Nobel Prize in Literature laureate",
+    "sourceUrl": "https://www.svenskaakademien.se/nobelpriset/2026",
+    "note": "",
+    "cover": "covers/afd3a905437546468a25067579ac9d0f-b6a050a82697d858.jpg",
+    "genres": [
+      "Poetry",
+      "Verse novels"
+    ]
+  },
+  {
+    "id": "5a9184a1d31849f1ae9b7df18e7786f8",
+    "title": "The Beauty of the Husband",
+    "author": "Anne Carson",
+    "isbn": "9780375707575",
+    "year": "2002-02-19",
+    "category": "award",
+    "source": "2026 Nobel Prize in Literature laureate",
+    "sourceUrl": "https://www.svenskaakademien.se/nobelpriset/2026",
+    "note": "",
+    "cover": "covers/5a9184a1d31849f1ae9b7df18e7786f8-0463e05dda986924.jpg",
+    "genres": [
+      "Poetry"
+    ]
   }
 ]

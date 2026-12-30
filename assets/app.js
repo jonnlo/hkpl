@@ -77,9 +77,11 @@ function statusLabel(status) {
   }
 }
 
-function recommendation(book) {
-  return book.source || (book.category === 'award' ? 'Book award' :
+function recommendations(book) {
+  const label = book.source || (book.category === 'award' ? 'Book award' :
     book.category === 'booktok' ? 'BookTok' : '');
+  const primary = label || book.sourceUrl ? [{ label, url: book.sourceUrl }] : [];
+  return [...primary, ...(book.additionalSources || [])];
 }
 
 function coverFor(book) {
@@ -113,12 +115,11 @@ function renderBook({ book, status }) {
     node('p', book.author, 'author'),
   );
 
-  const pick = recommendation(book);
-  const sourceUrl = safeUrl(book.sourceUrl);
-  if (pick || sourceUrl) {
+  for (const pick of recommendations(book)) {
+    const sourceUrl = safeUrl(pick.url);
     const sourceLine = node('p', '', 'recommendation');
-    if (sourceUrl) sourceLine.append(externalLink(pick || 'Recommendation source', sourceUrl));
-    else sourceLine.textContent = pick;
+    if (sourceUrl) sourceLine.append(externalLink(pick.label || 'Recommendation source', sourceUrl));
+    else sourceLine.textContent = pick.label;
     content.append(sourceLine);
   }
   if (book.note) content.append(node('p', book.note, 'note'));
@@ -189,6 +190,7 @@ function updateOptions(rows) {
       sources.set(book.category, categoryNames[book.category]);
     }
     if (book.source) sources.set(`list:${book.source}`, book.source);
+    for (const pick of book.additionalSources || []) sources.set(`list:${pick.label}`, pick.label);
     for (const label of genresOf(book)) {
       if (!genres.has(label.toLowerCase())) genres.set(label.toLowerCase(), label);
     }
@@ -219,7 +221,8 @@ function render() {
     const haystack = [book.title, book.author, book.isbn, ...genres].join(' ').toLocaleLowerCase();
     return (!availabilityOnly || (status.status === 'available' && !isStale(status))) &&
       (!branch.value || status.locations?.some(location => location.library === branch.value)) &&
-      (!source.value || source.value === book.category || source.value === `list:${book.source}`) &&
+      (!source.value || source.value === book.category ||
+        recommendations(book).some(pick => source.value === `list:${pick.label}`)) &&
       (!genre.value || genres.some(label => label.toLowerCase() === genre.value)) &&
       query.every(word => haystack.includes(word) || (book.isbn && book.isbn.includes(word.replaceAll('-', ''))));
   });

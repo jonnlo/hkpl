@@ -123,6 +123,9 @@ dialog { width: min(680px, calc(100% - 28px)); max-height: 92dvh; border: 1px so
 dialog::backdrop { background: rgb(14 33 27 / 62%); }
 .dialog-heading, .dialog-actions { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
 .editor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+.additional-sources summary { cursor: pointer; color: var(--green); font-size: .88rem; }
+.source-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-block: 10px; align-items: end; }
+.source-row button { justify-self: start; font-size: .83rem; }
 .field-wide { grid-column: 1 / -1; }
 .isbn-row { display: flex; gap: 8px; margin-top: 5px; }
 .isbn-row button { flex-shrink: 0; }
