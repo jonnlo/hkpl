@@ -2,7 +2,7 @@
 
 A read-only catalogue of your picks with the latest checked Hong Kong Public Libraries print availability. Browse all picks or show available copies, then filter by library branch, recommendation source, or genre. Search by title, author, ISBN, or genre.
 
-[Open the live HKPL Reading List](https://jonnlo.github.io/hkpl-site/).
+[Open the live HKPL Reading List](https://jonnlo.github.io/hkpl/).
 
 ## Add and edit books
 
