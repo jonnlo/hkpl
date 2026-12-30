@@ -1,0 +1,25 @@
+name: Test HKPL access
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/hkpl-smoke.yml
+      - scripts/hkpl_search.py
+      - requirements.txt
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/hkpl_search.py
