@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:46:27+00:00",
+  "updatedAt": "2026-12-30T16:00:03+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -57,6 +57,495 @@
         "9781529901795"
       ],
       "checkedAt": "2026-12-30T15:46:26+00:00",
+      "lastAttemptFailed": false
+    },
+    "3b58884dc6e440daafb4dfb1c9a8e92e": {
+      "status": "missing",
+      "identity": [
+        "The Disappearers",
+        "Marlon James",
+        "9780241714409"
+      ],
+      "checkedAt": "2026-12-30T15:58:43+00:00",
+      "lastAttemptFailed": false
+    },
+    "16c61b6a559143c5bdf2dbc2a6e6b72a": {
+      "status": "missing",
+      "identity": [
+        "Black Bag",
+        "Luke Kennard",
+        "9781399826112"
+      ],
+      "checkedAt": "2026-12-30T15:58:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "fb32e69d14a243beb5d7fce235cadc66": {
+      "status": "missing",
+      "identity": [
+        "May We Feed the King",
+        "Rebecca Perry",
+        "9781803513867"
+      ],
+      "checkedAt": "2026-12-30T15:58:50+00:00",
+      "lastAttemptFailed": false
+    },
+    "9a59398653d243e78170ccd7eed2b277": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3797082&fromLocationLink=false&theme=WEB",
+      "callNumber": "F SZA",
+      "matchedIsbn": "9780224099783",
+      "identity": [
+        "Flesh",
+        "David Szalay",
+        "9780224099783"
+      ],
+      "checkedAt": "2026-12-30T15:58:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "e7fe43e8f58149afb9649827add32c3a": {
+      "status": "missing",
+      "identity": [
+        "Flashlight",
+        "Susan Choi",
+        "9781787335127"
+      ],
+      "checkedAt": "2026-12-30T15:59:00+00:00",
+      "lastAttemptFailed": false
+    },
+    "35665a09619843e8876f2b74fc37d663": {
+      "status": "available",
+      "count": 6,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3791114&fromLocationLink=false&theme=WEB",
+      "callNumber": "F DES",
+      "matchedIsbn": "9780241770825",
+      "identity": [
+        "The Loneliness of Sonia and Sunny",
+        "Kiran Desai",
+        "9780241770825"
+      ],
+      "checkedAt": "2026-12-30T15:59:01+00:00",
+      "lastAttemptFailed": false
+    },
+    "dfbd2c7ba0ba4789aa0c40352b072864": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3791112&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KIT",
+      "matchedIsbn": "9781911717324",
+      "identity": [
+        "Audition",
+        "Katie Kitamura",
+        "9781911717324"
+      ],
+      "checkedAt": "2026-12-30T15:59:03+00:00",
+      "lastAttemptFailed": false
+    },
+    "fdaec7abcb8940b999809dc05706a24e": {
+      "status": "missing",
+      "identity": [
+        "The Rest of Our Lives",
+        "Ben Markovits",
+        "9780571388547"
+      ],
+      "checkedAt": "2026-12-30T15:59:08+00:00",
+      "lastAttemptFailed": false
+    },
+    "6c4138539af94361b1fad9e0609f8d4e": {
+      "status": "available",
+      "count": 9,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3791451&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MIL",
+      "matchedIsbn": "9781529354300",
+      "identity": [
+        "The Land in Winter",
+        "Andrew Miller",
+        "9781529354270"
+      ],
+      "checkedAt": "2026-12-30T15:59:13+00:00",
+      "lastAttemptFailed": false
+    },
+    "0e006b75f6754d378cf74e6a8c46c386": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3726772&fromLocationLink=false&theme=WEB",
+      "callNumber": "F EVE",
+      "matchedIsbn": "9780385550369",
+      "identity": [
+        "James",
+        "Percival Everett",
+        "9780385550369"
+      ],
+      "checkedAt": "2026-12-30T15:59:14+00:00",
+      "lastAttemptFailed": false
+    },
+    "04423dc0a53546e4b651e14bbb11506b": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3751022&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KUS",
+      "matchedIsbn": "9781787334380",
+      "identity": [
+        "Creation Lake",
+        "Rachel Kushner",
+        "9781787331747"
+      ],
+      "checkedAt": "2026-12-30T15:59:19+00:00",
+      "lastAttemptFailed": false
+    },
+    "1f5a6eb2613e4e14b2763c689b524c59": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3750912&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MIC",
+      "matchedIsbn": "9781526659125",
+      "identity": [
+        "Held",
+        "Anne Michaels",
+        "9781526659125"
+      ],
+      "checkedAt": "2026-12-30T15:59:21+00:00",
+      "lastAttemptFailed": false
+    },
+    "cd05836dbb904562a1a7ad6e99fca836": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3770278&fromLocationLink=false&theme=WEB",
+      "callNumber": "F WOU",
+      "matchedIsbn": "9781668034354",
+      "identity": [
+        "The Safekeep",
+        "Yael van der Wouden",
+        "9780241999776"
+      ],
+      "checkedAt": "2026-12-30T15:59:24+00:00",
+      "lastAttemptFailed": false
+    },
+    "e9dda955faed40798fa3811e3d998860": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3751088&fromLocationLink=false&theme=WEB",
+      "callNumber": "F WOO",
+      "matchedIsbn": "9781399724340",
+      "identity": [
+        "Stone Yard Devotional",
+        "Charlotte Wood",
+        "9781399724340"
+      ],
+      "checkedAt": "2026-12-30T15:59:26+00:00",
+      "lastAttemptFailed": false
+    },
+    "e9afb7d161db4a5e9658cc6fba311b11": {
+      "status": "missing",
+      "identity": [
+        "Night Watch",
+        "Jayne Anne Phillips",
+        "9780451493330"
+      ],
+      "checkedAt": "2026-12-30T15:59:31+00:00",
+      "lastAttemptFailed": false
+    },
+    "3403ea450cbd4964a4684bcee507f5cd": {
+      "status": "available",
+      "count": 6,
+      "locations": [
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3790271&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KRA",
+      "matchedIsbn": "9781835415382",
+      "identity": [
+        "Angel Down",
+        "Daniel Kraus",
+        "9781668068458"
+      ],
+      "checkedAt": "2026-12-30T15:59:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "70b30cc4a2014ec3826de85d60360cc2": {
+      "status": "missing",
+      "identity": [
+        "The Vegetarian",
+        "Han Kang",
+        "9781101906118"
+      ],
+      "checkedAt": "2026-12-30T15:59:42+00:00",
+      "lastAttemptFailed": false
+    },
+    "5db75c4a482846cb8bfc094844ff5b5d": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3640512&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAN",
+      "matchedIsbn": "9781101906743",
+      "identity": [
+        "Human Acts",
+        "Han Kang",
+        "9781101906743"
+      ],
+      "checkedAt": "2026-12-30T15:59:43+00:00",
+      "lastAttemptFailed": false
+    },
+    "bb0a17d6cdd243b8b848e4b0c057c192": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3237765&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KRA",
+      "matchedIsbn": "9780857896179",
+      "identity": [
+        "Satantango",
+        "László Krasznahorkai",
+        "9780811220897"
+      ],
+      "checkedAt": "2026-12-30T15:59:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "bc043782e308434b92d8ed6118cb5046": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3795365&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KRA",
+      "matchedIsbn": "9781781256244",
+      "identity": [
+        "The Melancholy of Resistance",
+        "László Krasznahorkai",
+        "9780811215046"
+      ],
+      "checkedAt": "2026-12-30T15:59:52+00:00",
+      "lastAttemptFailed": false
+    },
+    "afd3a905437546468a25067579ac9d0f": {
+      "status": "missing",
+      "identity": [
+        "Autobiography of Red",
+        "Anne Carson",
+        "9780375701290"
+      ],
+      "checkedAt": "2026-12-30T15:59:57+00:00",
+      "lastAttemptFailed": false
+    },
+    "5a9184a1d31849f1ae9b7df18e7786f8": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2178199&fromLocationLink=false&theme=WEB",
+      "callNumber": "821 CAR",
+      "matchedIsbn": "9780224061308",
+      "identity": [
+        "The Beauty of the Husband",
+        "Anne Carson",
+        "9780375707575"
+      ],
+      "checkedAt": "2026-12-30T16:00:02+00:00",
       "lastAttemptFailed": false
     }
   }
