@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:26:18+00:00",
+  "updatedAt": "2026-12-30T15:31:32+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -29,6 +29,34 @@
         "9780241814307"
       ],
       "checkedAt": "2026-12-30T15:26:17+00:00",
+      "lastAttemptFailed": false
+    },
+    "5acec0b62e8047a5a37d2c7196443ebd": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3752737&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAR",
+      "matchedIsbn": "9781529922936",
+      "identity": [
+        "Orbital",
+        "Samantha Harvey",
+        "9781529901795"
+      ],
+      "checkedAt": "2026-12-30T15:31:31+00:00",
       "lastAttemptFailed": false
     }
   }
