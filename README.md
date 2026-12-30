@@ -39,8 +39,6 @@ The checker looks up the exact ISBN first and tries matching the title and autho
 
 ## Static hosting
 
-The private source repository deploys its generated site to [jonnlo/hkpl-site](https://github.com/jonnlo/hkpl-site), the public GitHub Pages repository. The refresh workflow uses the `HKPL_PAGES_REPOSITORY` repository variable and the `HKPL_PAGES_DEPLOY_KEY` Actions secret. The key has write access to the public site repo.
-
-For a repository that supports Pages directly, the workflow also supports **Settings → Pages → GitHub Actions** with the `HKPL_PAGES` Actions variable set to `true`. See [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+This repository contains the local editor, book catalogue, and GitHub Pages build. The refresh workflow stages the public files and deploys them through GitHub Actions. Pages uses **Settings → Pages → GitHub Actions** as its publishing source. See [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 The hosted site requires only HTML, CSS, JavaScript, the two JSON files, and any cover images. To preview a downloaded artifact, run `python3 -m http.server 8000 --bind 127.0.0.1` inside the extracted directory and visit [localhost:8000](http://localhost:8000/).

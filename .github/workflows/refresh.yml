@@ -88,47 +88,12 @@ jobs:
           name: hkpl-static-site
           path: _site/
           retention-days: 7
-      - name: Publish to the static Pages repository
-        if: vars.HKPL_PAGES_REPOSITORY != ''
-        env:
-          PAGES_REPOSITORY: ${{ vars.HKPL_PAGES_REPOSITORY }}
-          PAGES_DEPLOY_KEY: ${{ secrets.HKPL_PAGES_DEPLOY_KEY }}
-        run: |
-          if [[ ! "$PAGES_REPOSITORY" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ || "$PAGES_REPOSITORY" == "$GITHUB_REPOSITORY" ]]; then
-            echo 'Set HKPL_PAGES_REPOSITORY to a dedicated static-site repository.'
-            exit 1
-          fi
-          if [[ -z "$PAGES_DEPLOY_KEY" ]]; then
-            echo 'The static-site deploy key is missing.'
-            exit 1
-          fi
-          umask 077
-          deploy_dir=$(mktemp -d)
-          trap 'rm -rf -- "$deploy_dir"' EXIT
-          printf '%s\n' "$PAGES_DEPLOY_KEY" > "$deploy_dir/key"
-          unset PAGES_DEPLOY_KEY
-          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$deploy_dir/known_hosts"
-          export GIT_SSH_COMMAND="ssh -i $deploy_dir/key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$deploy_dir/known_hosts"
-          git clone --depth 1 --branch main "git@github.com:$PAGES_REPOSITORY.git" "$deploy_dir/site"
-          rsync -a --delete --exclude=/.git/ --exclude=/.github/ _site/ "$deploy_dir/site/"
-          touch "$deploy_dir/site/.nojekyll"
-          git -C "$deploy_dir/site" add -A
-          if git -C "$deploy_dir/site" diff --cached --quiet; then
-            exit 0
-          fi
-          git -C "$deploy_dir/site" \
-            -c user.name='github-actions[bot]' \
-            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'Publish the latest HKPL reading list'
-          git -C "$deploy_dir/site" push origin HEAD:main
       - name: Stage the Pages deployment
-        if: vars.HKPL_PAGES == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site/
 
   deploy:
-    if: vars.HKPL_PAGES == 'true'
     needs: refresh
     runs-on: ubuntu-latest
     permissions:
