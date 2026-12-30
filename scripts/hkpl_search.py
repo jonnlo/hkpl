@@ -130,7 +130,8 @@ def lookup_book(session, book):
             if row["format"] == "book" and row["isbn"] == isbn
         ]
         if exact:
-            return holdings(exact[0])
+            # Several catalogue records can share the same ISBN.
+            return holdings(max(exact, key=lambda row: row["count"] if row["count"] is not None else -1))
         time.sleep(1)
     for row in search(session, book["title"], "t"):
         if row["format"] == "book" and same_work(book, row):
