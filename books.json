@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "4141d642c66746628ac9353ed1b094b7",
+    "title": "The End of Everything",
+    "author": "M. John Harrison",
+    "isbn": "9781800812949",
+    "year": "2026-06-18",
+    "category": "award",
+    "source": "2026 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "note": "",
+    "cover": "covers/4141d642c66746628ac9353ed1b094b7-fa5a57734d4adc37.jpg",
+    "genres": [
+      "Literary fiction",
+      "Dystopian fiction"
+    ]
+  },
+  {
+    "id": "b79bd065bdf440a5835437b0206dd132",
+    "title": "John of John",
+    "author": "Douglas Stuart",
+    "isbn": "9781035086955",
+    "year": "2026-05-21",
+    "category": "award",
+    "source": "2026 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "note": "",
+    "cover": "covers/b79bd065bdf440a5835437b0206dd132-038b745c8b1b1fe8.jpg",
+    "genres": [
+      "Literary fiction",
+      "LGBTQ+ fiction"
+    ]
+  },
+  {
+    "id": "82f0e86f459940f7852340c1f8dfe5ce",
+    "title": "The Things We Never Say",
+    "author": "Elizabeth Strout",
+    "isbn": "9780241814307",
+    "year": "2026-05-07",
+    "category": "award",
+    "source": "2026 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
+    "note": "",
+    "cover": "covers/82f0e86f459940f7852340c1f8dfe5ce-813137864f846952.jpg",
+    "genres": [
+      "Literary fiction",
+      "Contemporary fiction"
+    ]
+  }
+]
