@@ -55,7 +55,7 @@ button:disabled { opacity: .65; cursor: wait; }
 .status-filter button { border: 0; border-radius: 4px; padding: .45rem .75rem; color: var(--green); background: transparent; font-size: .86rem; font-weight: 650; }
 .status-filter button[aria-pressed="true"] { background: var(--green); color: var(--white); }
 
-.filters { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin-top: 20px; }
+.filters { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
 label, .isbn-field > label { display: grid; gap: 5px; min-width: 0; color: var(--ink); font-size: .83rem; font-weight: 650; }
 input, textarea, select {
   width: 100%;
@@ -103,6 +103,9 @@ textarea { resize: vertical; }
 .author, .book-detail { color: var(--muted); font-size: .86rem; }
 .recommendation { color: var(--green); font-size: .84rem; font-weight: 630; overflow-wrap: anywhere; }
 .note { font-size: .88rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.genre-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.genre-tag { border: 1px solid var(--line); border-radius: 4px; background: var(--paper); color: var(--green); padding: 2px 6px; font-size: .75rem; }
+.genre-tag:hover { background: var(--mint); }
 .badge { display: inline-block; padding: 2px 7px; border-radius: 4px; background: #edf0e9; color: #455348; font-size: .75rem; font-weight: 675; }
 .badge.available { color: #164937; background: #dceee0; }
 .badge.stale { color: #654613; background: #f9edce; }
@@ -128,14 +131,18 @@ dialog::backdrop { background: rgb(14 33 27 / 62%); }
 .dialog-actions { margin-top: 14px; }
 .dialog-actions .primary { margin-left: auto; }
 .delete-button { color: var(--red); }
-.editor-cover { max-height: 130px; max-width: 110px; grid-column: 1 / -1; }
+.field-hint { color: var(--muted); font-weight: 400; }
+.cover-editor { display: flex; gap: 14px; align-items: start; }
+.editor-cover { max-height: 130px; max-width: min(25%, 110px); }
+.cover-controls { flex: 1; min-width: 0; }
+.cover-controls > label:not(:first-child) { margin-top: 8px; }
+.import-row { display: flex; gap: 8px; margin-top: 5px; }
 
 @media (max-width: 750px) {
   .frame { width: calc(100% - 32px); }
   .intro { align-items: start; flex-direction: column; gap: 18px; }
   .book-list { grid-template-columns: 1fr; }
   .filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .search-field { grid-column: 1 / -1; }
 }
 @media (max-width: 440px) {
   .masthead-inner { gap: 12px; min-height: 56px; flex-wrap: wrap; padding-block: 8px; }

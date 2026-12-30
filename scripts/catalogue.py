@@ -21,11 +21,14 @@ def read_json(path):
 
 
 def write_json(path, value):
-    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, suffix=".tmp", delete=False) as output:
+    write_bytes(path, (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+
+
+def write_bytes(path, data):
+    with NamedTemporaryFile(dir=path.parent, suffix=".tmp", delete=False) as output:
         temporary = Path(output.name)
         try:
-            json.dump(value, output, ensure_ascii=False, indent=2)
-            output.write("\n")
+            output.write(data)
             output.close()
             os.replace(temporary, path)
         finally:

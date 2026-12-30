@@ -10,6 +10,7 @@ on:
     paths:
       - index.html
       - assets/**
+      - covers/**
       - books.json
       - scripts/**
       - requirements.txt
@@ -77,6 +78,10 @@ jobs:
           mkdir -p _site/assets
           cp index.html books.json availability.json _site/
           cp assets/site.css assets/app.js _site/assets/
+          if [[ -d covers ]]; then
+            mkdir -p _site/covers
+            find covers -maxdepth 1 -type f \( -iname '*.jpg' -o -iname '*.jpeg' \) -exec cp {} _site/covers/ \;
+          fi
       - name: Save a preview artifact
         uses: actions/upload-artifact@v4
         with:

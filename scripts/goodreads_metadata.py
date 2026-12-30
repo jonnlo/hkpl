@@ -27,6 +27,13 @@ class GoodreadsRedirects(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+class CoverRedirects(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not safe_cover(newurl):
+            raise ValueError("Unexpected Goodreads cover redirect")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 class BookPage(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -99,6 +106,18 @@ def safe_cover(value):
     pattern = (r"https://(?:(?:i\.gr-assets\.com|m\.media-amazon\.com)/images/S/compressed\.photo\.goodreads\.com"
                r"|images\.gr-assets\.com)/books/[0-9]+[a-z]/[-\w.]+\.jpe?g")
     return url if re.fullmatch(pattern, url, re.IGNORECASE) else ""
+
+
+def goodreads_cover(url):
+    if not safe_cover(url):
+        return None
+    request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "image/jpeg"})
+    with build_opener(CoverRedirects()).open(request, timeout=6) as response:
+        if response.headers.get_content_type() != "image/jpeg":
+            return None
+        limit = 8 * 1024 * 1024
+        image = response.read(limit + 1)
+        return image if image.startswith(b"\xff\xd8\xff") and len(image) <= limit else None
 
 
 def parse_goodreads(html, isbn):

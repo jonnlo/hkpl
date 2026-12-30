@@ -1,6 +1,6 @@
 # HKPL Reading List
 
-A read-only catalogue of your picks with the latest checked Hong Kong Public Libraries print availability. Browse all picks or show available copies, then filter by library branch, recommendation source, title, author, or ISBN.
+A read-only catalogue of your picks with the latest checked Hong Kong Public Libraries print availability. Browse all picks or show available copies, then filter by library branch, recommendation source, or genre. Search by title, author, ISBN, or genre.
 
 ## Add and edit books
 
@@ -16,10 +16,13 @@ python3 -m venv .venv
 
 1. Select **Add book**. Enter an ISBN and select **Look up ISBN**, or enter the details manually.
 2. Review the edition and choose a recommendation category. Enter the award name, year and result, or a BookTok creator or list as the source. You can also add a link and a short note in your own words.
-3. Select **Save book**. This writes the entry to `books.json`. Select **Check HKPL** on its card to check availability immediately on your Mac.
-4. Commit and push `books.json` to `main` to update the hosted catalogue. The Actions workflow checks new and changed books on pushes.
+3. Add optional genres separated by commas, such as `Literary fiction, Historical fiction`. Keep genre names consistent so readers can browse across recommendation sources.
+4. Select **Save book**. This writes the entry to `books.json` and saves the cover, if present, in `covers/`. Select **Check HKPL** on its card to check availability immediately on your Mac.
+5. Commit and push `books.json` and any changes in `covers/` to `main` to update the hosted catalogue. The Actions workflow checks new and changed books on pushes.
 
-The ISBN lookup validates ISBN-10 and ISBN-13 and tries Open Library first. If it cannot supply metadata, the local editor tries the existing unofficial Goodreads lookup and verifies the edition ISBN. Goodreads can change or restrict the endpoint and its [terms](https://www.goodreads.com/about/terms) exclude automated extraction from the standard license. The manual entry fields and Goodreads book links work independently of lookup. Provide HTTPS cover URLs for images you can display.
+The ISBN lookup validates ISBN-10 and ISBN-13 and tries Open Library first. If it cannot supply metadata, the local editor tries the existing unofficial Goodreads lookup and verifies the edition ISBN. Goodreads can change or restrict the endpoint and its [terms](https://www.goodreads.com/about/terms) exclude automated extraction from the standard license. The manual entry fields and Goodreads book links work independently of lookup.
+
+ISBN lookup previews the edition cover when available. You can replace it with a file or import an HTTPS image link. If the image host blocks imports, use a file instead. Saving the book writes a resized JPEG and stores its relative path in `cover`, for example `covers/<book-id>-<version>.jpg`. Genres are stored as an array of strings, for example `"genres": ["Literary fiction", "Historical fiction"]`. Both fields are optional.
 
 The editor uses the existing ISBN provider code from [jon’s books](https://github.com/jonnlo/jons-books), and the catalogue parser and availability views build on the local HKPL checker.
 
@@ -36,4 +39,4 @@ The checker looks up the exact ISBN first and tries matching the title and autho
 
 The repository and workflow artifacts start private. For hosting, enable **Settings → Pages → GitHub Actions**, then create an Actions repository variable named `HKPL_PAGES` with the value `true` and manually run **Refresh HKPL reading list**. Check your GitHub plan and Pages visibility before enabling it. See [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-The hosted site requires only HTML, CSS, JavaScript, and the two JSON files. To preview a downloaded artifact, run `python3 -m http.server 8000 --bind 127.0.0.1` inside the extracted directory and visit [localhost:8000](http://localhost:8000/).
+The hosted site requires only HTML, CSS, JavaScript, the two JSON files, and any cover images. To preview a downloaded artifact, run `python3 -m http.server 8000 --bind 127.0.0.1` inside the extracted directory and visit [localhost:8000](http://localhost:8000/).

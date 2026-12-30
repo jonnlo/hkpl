@@ -1,21 +1,29 @@
 """Serve the site and its local-only editor."""
 
 import argparse
+import base64
+import hashlib
 import json
+import re
 import webbrowser
+from binascii import Error as Base64Error
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock, Timer
 from urllib.parse import parse_qs, urlsplit
 from uuid import uuid4
 
-from catalogue import AVAILABILITY, BOOKS, ROOT, now, read_json, update_book, write_json
+from catalogue import AVAILABILITY, BOOKS, ROOT, now, read_json, update_book, write_bytes, write_json
+from goodreads_metadata import goodreads_cover
 from hkpl_search import make_session
-from isbn_metadata import COVERS, canonical_isbn, lookup_isbn
+from isbn_metadata import COVERS, canonical_isbn, lookup_isbn, open_library_cover
 
 
 SITE_FILES = {"/", "/index.html", "/books.json", "/availability.json",
               "/assets/site.css", "/assets/app.js", "/assets/editor.js"}
 LOCK = Lock()
+COVER_PATH = re.compile(r"covers/[a-zA-Z0-9_-]+\.jpe?g", re.IGNORECASE)
+MANAGED_COVER = re.compile(r"covers/[a-f0-9]{32}-[a-f0-9]{16}\.jpg")
+MAX_COVER_BYTES = 2 * 1024 * 1024
 
 
 class FormError(ValueError):
@@ -39,14 +47,13 @@ def validated_book(data, books):
         raise FormError("Choose a recommendation source.")
     if book["category"] == "award" and not book["source"]:
         raise FormError("Enter the award or shortlist name.")
-    for key in ("sourceUrl", "cover"):
-        if book[key]:
-            try:
-                url = urlsplit(book[key])
-                if url.scheme != "https" or not url.hostname or url.username or url.password:
-                    raise ValueError
-            except ValueError as error:
-                raise FormError("Use a valid HTTPS link.") from error
+    if book["sourceUrl"]:
+        try:
+            url = urlsplit(book["sourceUrl"])
+            if url.scheme != "https" or not url.hostname or url.username or url.password:
+                raise ValueError
+        except ValueError as error:
+            raise FormError("Use a valid HTTPS source link.") from error
     if book["isbn"]:
         isbn = canonical_isbn(book["isbn"])
         if not isbn:
@@ -54,10 +61,57 @@ def validated_book(data, books):
         if any(row["id"] != book["id"] and row.get("isbn") == isbn for row in books):
             raise FormError("This ISBN is already in the catalogue.")
         book["isbn"] = isbn
-    if book["id"] and not any(row["id"] == book["id"] for row in books):
+    previous = next((row for row in books if row["id"] == book["id"]), None)
+    if book["id"] and previous is None:
         raise FormError("This book is no longer in the catalogue.")
+    if book["cover"] and (not previous or book["cover"] != previous.get("cover")):
+        raise FormError("Select or import the cover image before saving.")
     book["id"] = book["id"] or uuid4().hex
+    book["genres"] = validated_genres(data.get("genres", previous.get("genres", []) if previous else []), books)
     return book
+
+
+def validated_genres(values, books):
+    if not isinstance(values, list) or len(values) > 20:
+        raise FormError("Use up to 20 genres.")
+    existing = {}
+    for row in books:
+        for label in row.get("genres") or []:
+            existing.setdefault(label.casefold(), label)
+    genres = {}
+    for value in values:
+        if not isinstance(value, str):
+            raise FormError("Enter genres as text.")
+        label = " ".join(value.split())
+        if len(label) > 50 or "," in label:
+            raise FormError("Use up to 50 characters per genre, separated by commas.")
+        if label:
+            key = label.casefold()
+            genres.setdefault(key, existing.get(key, label))
+    return list(genres.values())
+
+
+def prepare_cover(book, value):
+    if not isinstance(value, str) or not value or len(value) > (MAX_COVER_BYTES + 2) // 3 * 4:
+        raise FormError("Choose a JPEG cover under 2 MB.")
+    try:
+        image = base64.b64decode(value, validate=True)
+    except (Base64Error, ValueError) as error:
+        raise FormError("The cover image could not be read.") from error
+    if len(image) > MAX_COVER_BYTES or not image.startswith(b"\xff\xd8\xff") or not image.endswith(b"\xff\xd9"):
+        raise FormError("Choose a JPEG cover under 2 MB.")
+    if not re.fullmatch(r"[a-f0-9]{32}", book["id"]):
+        raise FormError("The book ID cannot be used as a cover filename.")
+    version = hashlib.sha256(image).hexdigest()[:16]
+    book["cover"] = f"covers/{book['id']}-{version}.jpg"
+    return image
+
+
+def cover_file(relative):
+    if not isinstance(relative, str) or not COVER_PATH.fullmatch(relative):
+        return None
+    path = ROOT / relative
+    return path if path.resolve() == path else None
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -76,8 +130,10 @@ class Handler(SimpleHTTPRequestHandler):
     def send_head(self):
         path = self.path.partition("?")[0]
         if path not in SITE_FILES:
-            self.send_error(404)
-            return None
+            cover = cover_file(path.removeprefix("/"))
+            if not cover or not cover.is_file():
+                self.send_error(404)
+                return None
         return super().send_head()
 
     def end_headers(self):
@@ -101,6 +157,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_error(404)
         if path == "/api/editor":
             return self.send_json(200, {"enabled": True})
+        if path == "/api/cover":
+            return self.send_provider_cover(query)
         if path != "/api/isbn":
             return self.send_error(404)
         try:
@@ -122,6 +180,22 @@ class Handler(SimpleHTTPRequestHandler):
             metadata["cover"] = f"{COVERS}/b/{metadata['cover']}-L.jpg?default=false"
         return self.send_json(200, {**result, "isbn": isbn})
 
+    def send_provider_cover(self, query):
+        try:
+            values = parse_qs(query, max_num_fields=1).get("url", [])
+            url = values[0] if len(values) == 1 else ""
+            open_library = re.fullmatch(re.escape(COVERS) + r"/b/(.+)-L\.jpg\?default=false", url)
+            image = open_library_cover(open_library[1]) if open_library else goodreads_cover(url)
+        except (OSError, ValueError):
+            image = None
+        if not image:
+            return self.send_error(404)
+        self.send_response(200)
+        self.send_header("Content-Type", "image/jpeg")
+        self.send_header("Content-Length", str(len(image)))
+        self.end_headers()
+        self.wfile.write(image)
+
     def do_POST(self):
         if not self.local_request() or self.path not in {"/api/book", "/api/delete", "/api/refresh"}:
             return self.send_error(404)
@@ -129,10 +203,11 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_error(415)
         try:
             length = self.headers.get("Content-Length", "0")
-            if not length.isascii() or not length.isdecimal() or len(length) > 5:
+            if not length.isascii() or not length.isdecimal() or len(length) > 7:
                 raise FormError("Invalid request length.")
             size = int(length)
-            if not 0 < size <= 16384:
+            limit = 3 * 1024 * 1024 if self.path == "/api/book" else 16384
+            if not 0 < size <= limit:
                 raise FormError("The request is too large or empty.")
             data = json.loads(self.rfile.read(size))
             if not isinstance(data, dict):
@@ -150,18 +225,38 @@ class Handler(SimpleHTTPRequestHandler):
         books = read_json(BOOKS)
         if self.path == "/api/book":
             book = validated_book(data, books)
-            if any(row["id"] == book["id"] for row in books):
+            previous = next((row for row in books if row["id"] == book["id"]), None)
+            if previous:
                 books = [book if row["id"] == book["id"] else row for row in books]
             else:
                 books.append(book)
-            write_json(BOOKS, books)
+            new_cover = None
+            if "coverUpload" in data:
+                image = prepare_cover(book, data["coverUpload"])
+                target = cover_file(book["cover"])
+                if target is None:
+                    raise FormError("The cover folder must be inside the catalogue.")
+                if not target.exists():
+                    target.parent.mkdir(exist_ok=True)
+                    write_bytes(target, image)
+                    new_cover = target
+            try:
+                write_json(BOOKS, books)
+            except OSError:
+                if new_cover:
+                    new_cover.unlink(missing_ok=True)
+                raise
+            if previous:
+                self.remove_unused_cover(previous.get("cover", ""), books)
             return {"id": book["id"]}
 
         book = next((row for row in books if row["id"] == data.get("id")), None)
         if not book:
             raise FormError("This book is no longer in the catalogue.")
         if self.path == "/api/delete":
-            write_json(BOOKS, [row for row in books if row["id"] != book["id"]])
+            remaining = [row for row in books if row["id"] != book["id"]]
+            write_json(BOOKS, remaining)
+            self.remove_unused_cover(book.get("cover", ""), remaining)
             return {"deleted": True}
 
         snapshot = read_json(AVAILABILITY)
@@ -172,6 +267,16 @@ class Handler(SimpleHTTPRequestHandler):
             snapshot["updatedAt"] = now()
         write_json(AVAILABILITY, snapshot)
         return result
+
+    def remove_unused_cover(self, relative, books):
+        if not relative or not MANAGED_COVER.fullmatch(relative) or any(row.get("cover") == relative for row in books):
+            return
+        target = cover_file(relative)
+        if target:
+            try:
+                target.unlink(missing_ok=True)
+            except OSError as error:
+                self.log_error("Unused cover cleanup failed: %s", error)
 
 
 def main():

@@ -2,6 +2,7 @@ const byId = id => document.getElementById(id);
 const search = byId('search');
 const branch = byId('branch');
 const source = byId('source');
+const genre = byId('genre');
 const statusFilter = byId('status-filter');
 const bookList = byId('book-list');
 
@@ -30,6 +31,17 @@ function safeUrl(value) {
   } catch {
     return null;
   }
+}
+
+function coverUrl(value) {
+  if (/^covers\/[a-z0-9_-]+\.jpe?g$/i.test(value || '')) {
+    return new URL(value, document.baseURI);
+  }
+  return safeUrl(value);
+}
+
+function genresOf(book) {
+  return Array.isArray(book.genres) ? book.genres : [];
 }
 
 function externalLink(label, url) {
@@ -76,7 +88,7 @@ function coverFor(book) {
   const placeholder = node('span', initials, 'cover-placeholder');
   cover.setAttribute('aria-hidden', 'true');
   cover.append(placeholder);
-  const url = safeUrl(book.cover);
+  const url = coverUrl(book.cover);
   if (url) {
     const image = node('img');
     image.alt = '';
@@ -110,6 +122,22 @@ function renderBook({ book, status }) {
     content.append(sourceLine);
   }
   if (book.note) content.append(node('p', book.note, 'note'));
+  const genres = genresOf(book);
+  if (genres.length) {
+    const tags = node('div', '', 'genre-tags');
+    for (const label of genres) {
+      const tag = node('button', label, 'genre-tag');
+      tag.type = 'button';
+      tag.setAttribute('aria-label', `Filter by ${label}`);
+      tag.addEventListener('click', () => {
+        genre.value = label.toLowerCase();
+        render();
+        genre.focus();
+      });
+      tags.append(tag);
+    }
+    content.append(tags);
+  }
   if (status.callNumber) content.append(node('p', `Call number ${status.callNumber}`, 'book-detail'));
 
   const locations = status.locations || [];
@@ -149,8 +177,10 @@ function renderBook({ book, status }) {
 function updateOptions(rows) {
   const selectedBranch = branch.value;
   const selectedSource = source.value;
+  const selectedGenre = genre.value;
   const branches = new Set();
   const sources = new Map();
+  const genres = new Map();
   for (const { book, status } of rows) {
     if (!availabilityOnly || !isStale(status)) {
       for (const location of status.locations || []) branches.add(location.library);
@@ -159,13 +189,19 @@ function updateOptions(rows) {
       sources.set(book.category, categoryNames[book.category]);
     }
     if (book.source) sources.set(`list:${book.source}`, book.source);
+    for (const label of genresOf(book)) {
+      if (!genres.has(label.toLowerCase())) genres.set(label.toLowerCase(), label);
+    }
   }
   branch.replaceChildren(new Option('Any branch', ''),
     ...[...branches].sort((a, b) => a.localeCompare(b, 'en-HK')).map(name => new Option(name, name)));
   source.replaceChildren(new Option('All sources', ''),
     ...[...sources].sort(([, a], [, b]) => a.localeCompare(b)).map(([key, label]) => new Option(label, key)));
+  genre.replaceChildren(new Option('All genres', ''),
+    ...[...genres].sort(([, a], [, b]) => a.localeCompare(b)).map(([key, label]) => new Option(label, key)));
   if (branches.has(selectedBranch)) branch.value = selectedBranch;
   if (sources.has(selectedSource)) source.value = selectedSource;
+  if (genres.has(selectedGenre)) genre.value = selectedGenre;
 }
 
 function showEmpty(title, message) {
@@ -179,13 +215,15 @@ function render() {
   updateOptions(rows);
   const query = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   const matches = rows.filter(({ book, status }) => {
-    const haystack = [book.title, book.author, book.isbn].join(' ').toLocaleLowerCase();
+    const genres = genresOf(book);
+    const haystack = [book.title, book.author, book.isbn, ...genres].join(' ').toLocaleLowerCase();
     return (!availabilityOnly || (status.status === 'available' && !isStale(status))) &&
       (!branch.value || status.locations?.some(location => location.library === branch.value)) &&
       (!source.value || source.value === book.category || source.value === `list:${book.source}`) &&
+      (!genre.value || genres.some(label => label.toLowerCase() === genre.value)) &&
       query.every(word => haystack.includes(word) || (book.isbn && book.isbn.includes(word.replaceAll('-', ''))));
   });
-  const hasFilters = Boolean(query.length || branch.value || source.value);
+  const hasFilters = Boolean(query.length || branch.value || source.value || genre.value);
   byId('clear-filters').hidden = !hasFilters;
   byId('result-count').textContent = `${matches.length} of ${books.length} ${books.length === 1 ? 'book' : 'books'}`;
   byId('empty').hidden = true;
@@ -230,8 +268,9 @@ statusFilter.addEventListener('click', event => {
 search.addEventListener('input', render);
 branch.addEventListener('change', render);
 source.addEventListener('change', render);
+genre.addEventListener('change', render);
 byId('clear-filters').addEventListener('click', () => {
-  search.value = branch.value = source.value = '';
+  search.value = branch.value = source.value = genre.value = '';
   render();
   search.focus();
 });
@@ -242,7 +281,7 @@ async function start() {
       const response = await fetch('api/editor');
       if (response.ok && (await response.json()).enabled) {
         const { setupEditor } = await import('./editor.js');
-        editor = setupEditor({ node, load, setStatus, safeUrl });
+        editor = setupEditor({ node, load, setStatus, safeUrl, coverUrl });
         setStatus('all');
       }
     } catch {
