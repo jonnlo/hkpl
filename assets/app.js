@@ -239,12 +239,12 @@ function render() {
   }
 }
 
-function setStatus(status) {
+function setStatus(status, shouldRender = true) {
   availabilityOnly = status === 'available';
   for (const button of statusFilter.querySelectorAll('button')) {
     button.setAttribute('aria-pressed', String(button.dataset.status === status));
   }
-  render();
+  if (shouldRender) render();
 }
 
 async function load() {
@@ -285,10 +285,20 @@ async function start() {
       if (response.ok && (await response.json()).enabled) {
         const { setupEditor } = await import('./editor.js');
         editor = setupEditor({ node, load, setStatus, safeUrl, coverUrl });
-        setStatus('all');
+        setStatus('all', false);
       }
     } catch {
       // A plain local static preview can browse the site without the editor.
+    }
+  }
+  if (editor) {
+    byId('result-count').textContent = 'Syncing HKPL availability…';
+    try {
+      await editor.syncAvailability();
+    } catch {
+      const notice = byId('availability-notice');
+      notice.textContent = 'Could not sync with the live site. Showing saved availability.';
+      notice.hidden = false;
     }
   }
   await load();

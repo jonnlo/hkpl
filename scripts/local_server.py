@@ -12,7 +12,10 @@ from threading import Lock, Timer
 from urllib.parse import parse_qs, urlsplit
 from uuid import uuid4
 
-from catalogue import AVAILABILITY, BOOKS, ROOT, now, read_json, update_book, write_bytes, write_json
+from catalogue import (
+    AVAILABILITY, BOOKS, ROOT, fetch_published_availability, merge_published_availability,
+    now, read_json, update_book, write_bytes, write_json,
+)
 from goodreads_metadata import goodreads_cover
 from hkpl_search import make_session
 from isbn_metadata import COVERS, canonical_isbn, lookup_isbn, open_library_cover
@@ -228,7 +231,7 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(image)
 
     def do_POST(self):
-        if not self.local_request() or self.path not in {"/api/book", "/api/delete", "/api/refresh"}:
+        if not self.local_request() or self.path not in {"/api/book", "/api/delete", "/api/refresh", "/api/sync-availability"}:
             return self.send_error(404)
         if self.headers.get_content_type() != "application/json":
             return self.send_error(415)
@@ -243,6 +246,8 @@ class Handler(SimpleHTTPRequestHandler):
             data = json.loads(self.rfile.read(size))
             if not isinstance(data, dict):
                 raise FormError("Expected a book.")
+            if self.path == "/api/sync-availability":
+                return self.sync_availability()
             with LOCK:
                 result = self.mutate(data)
             return self.send_json(200, result)
@@ -251,6 +256,22 @@ class Handler(SimpleHTTPRequestHandler):
         except (OSError, ValueError) as error:
             self.log_error("Catalogue update failed: %s", error)
             return self.send_json(500, {"error": "The catalogue could not be updated."})
+
+    def sync_availability(self):
+        try:
+            published = fetch_published_availability()
+        except (OSError, ValueError) as error:
+            self.log_error("Published availability unavailable: %s", error)
+            return self.send_json(502, {"error": "Could not reach published availability."})
+        with LOCK:
+            try:
+                saved = read_json(AVAILABILITY)
+            except FileNotFoundError:
+                saved = {}
+            snapshot = merge_published_availability(read_json(BOOKS), saved, published)
+            if snapshot != saved:
+                write_json(AVAILABILITY, snapshot)
+        return self.send_json(200, {"updatedAt": snapshot["updatedAt"]})
 
     def mutate(self, data):
         books = read_json(BOOKS)

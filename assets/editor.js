@@ -382,5 +382,5 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
     content.append(feedback);
   }
 
-  return { appendActions };
+  return { appendActions, syncAvailability: () => jsonRequest('api/sync-availability', {}) };
 }
