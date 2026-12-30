@@ -1,0 +1,104 @@
+name: Refresh HKPL reading list
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 05:23 Hong Kong time.
+    - cron: '23 21 * * *'
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - assets/**
+      - books.json
+      - scripts/**
+      - requirements.txt
+      - .github/workflows/refresh.yml
+
+concurrency:
+  group: hkpl-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Load latest successful checks
+        id: state
+        run: |
+          remote_ref=refs/heads/hkpl-data
+          existing=$(git ls-remote origin "$remote_ref")
+          if [[ -n "$existing" ]]; then
+            git fetch --no-tags origin "$remote_ref"
+            parent=$(git rev-parse FETCH_HEAD)
+            git show "$parent:availability.json" > availability.json
+            echo "parent=$parent" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Refresh availability
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [[ "$EVENT_NAME" == push ]]; then
+            python scripts/refresh.py --changed-only
+          else
+            python scripts/refresh.py
+          fi
+      - name: Save availability to hkpl-data
+        env:
+          PARENT: ${{ steps.state.outputs.parent }}
+        run: |
+          blob=$(git hash-object -w availability.json)
+          if [[ -n "$PARENT" && "$(git rev-parse "$PARENT:availability.json")" == "$blob" ]]; then
+            exit 0
+          fi
+          tree=$(printf '100644 blob %s\tavailability.json\n' "$blob" | git mktree)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          parents=()
+          if [[ -n "$PARENT" ]]; then
+            parents+=(-p "$PARENT")
+          fi
+          commit=$(git commit-tree "$tree" "${parents[@]}" -m 'Refresh HKPL availability')
+          git push origin "$commit:refs/heads/hkpl-data"
+      - name: Stage the static site
+        run: |
+          mkdir -p _site/assets
+          cp index.html books.json availability.json _site/
+          cp assets/site.css assets/app.js _site/assets/
+      - name: Save a preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hkpl-static-site
+          path: _site/
+          retention-days: 7
+      - name: Stage the Pages deployment
+        if: vars.HKPL_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site/
+
+  deploy:
+    if: vars.HKPL_PAGES == 'true'
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
