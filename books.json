@@ -46,5 +46,20 @@
       "Literary fiction",
       "Contemporary fiction"
     ]
+  },
+  {
+    "id": "5acec0b62e8047a5a37d2c7196443ebd",
+    "title": "Orbital",
+    "author": "Samantha Harvey",
+    "isbn": "9781529901795",
+    "year": "2023-11-02",
+    "category": "award",
+    "source": "2024 Booker Prize shortlist",
+    "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
+    "note": "",
+    "cover": "covers/5acec0b62e8047a5a37d2c7196443ebd-0eb5de667becd1d1.jpg",
+    "genres": [
+      "Literary fiction"
+    ]
   }
 ]
