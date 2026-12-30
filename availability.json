@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:31:32+00:00",
+  "updatedAt": "2026-12-30T15:46:27+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -8,7 +8,7 @@
         "M. John Harrison",
         "9781800812949"
       ],
-      "checkedAt": "2026-12-30T15:26:08+00:00",
+      "checkedAt": "2026-12-30T15:46:10+00:00",
       "lastAttemptFailed": false
     },
     "b79bd065bdf440a5835437b0206dd132": {
@@ -18,7 +18,7 @@
         "Douglas Stuart",
         "9781035086955"
       ],
-      "checkedAt": "2026-12-30T15:26:14+00:00",
+      "checkedAt": "2026-12-30T15:46:16+00:00",
       "lastAttemptFailed": false
     },
     "82f0e86f459940f7852340c1f8dfe5ce": {
@@ -28,7 +28,7 @@
         "Elizabeth Strout",
         "9780241814307"
       ],
-      "checkedAt": "2026-12-30T15:26:17+00:00",
+      "checkedAt": "2026-12-30T15:46:19+00:00",
       "lastAttemptFailed": false
     },
     "5acec0b62e8047a5a37d2c7196443ebd": {
@@ -56,7 +56,7 @@
         "Samantha Harvey",
         "9781529901795"
       ],
-      "checkedAt": "2026-12-30T15:31:31+00:00",
+      "checkedAt": "2026-12-30T15:46:26+00:00",
       "lastAttemptFailed": false
     }
   }
