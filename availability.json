@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:37:28+00:00",
+  "updatedAt": "2026-12-31T01:49:30+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -8,7 +8,7 @@
         "M. John Harrison",
         "9781800812949"
       ],
-      "checkedAt": "2026-12-30T15:46:10+00:00",
+      "checkedAt": "2026-12-31T01:45:43+00:00",
       "lastAttemptFailed": false
     },
     "b79bd065bdf440a5835437b0206dd132": {
@@ -18,7 +18,7 @@
         "Douglas Stuart",
         "9781035086955"
       ],
-      "checkedAt": "2026-12-30T15:46:16+00:00",
+      "checkedAt": "2026-12-31T01:45:52+00:00",
       "lastAttemptFailed": false
     },
     "82f0e86f459940f7852340c1f8dfe5ce": {
@@ -28,7 +28,7 @@
         "Elizabeth Strout",
         "9780241814307"
       ],
-      "checkedAt": "2026-12-30T15:46:19+00:00",
+      "checkedAt": "2026-12-31T01:45:56+00:00",
       "lastAttemptFailed": false
     },
     "5acec0b62e8047a5a37d2c7196443ebd": {
@@ -56,7 +56,7 @@
         "Samantha Harvey",
         "9781529901795"
       ],
-      "checkedAt": "2026-12-30T15:46:26+00:00",
+      "checkedAt": "2026-12-31T01:46:02+00:00",
       "lastAttemptFailed": false
     },
     "3b58884dc6e440daafb4dfb1c9a8e92e": {
@@ -66,7 +66,7 @@
         "Marlon James",
         "9780241714409"
       ],
-      "checkedAt": "2026-12-30T15:58:43+00:00",
+      "checkedAt": "2026-12-31T01:46:06+00:00",
       "lastAttemptFailed": false
     },
     "16c61b6a559143c5bdf2dbc2a6e6b72a": {
@@ -76,7 +76,7 @@
         "Luke Kennard",
         "9781399826112"
       ],
-      "checkedAt": "2026-12-30T15:58:47+00:00",
+      "checkedAt": "2026-12-31T01:46:09+00:00",
       "lastAttemptFailed": false
     },
     "fb32e69d14a243beb5d7fce235cadc66": {
@@ -86,7 +86,7 @@
         "Rebecca Perry",
         "9781803513867"
       ],
-      "checkedAt": "2026-12-30T15:58:50+00:00",
+      "checkedAt": "2026-12-31T01:46:15+00:00",
       "lastAttemptFailed": false
     },
     "9a59398653d243e78170ccd7eed2b277": {
@@ -101,7 +101,7 @@
         "David Szalay",
         "9780224099783"
       ],
-      "checkedAt": "2026-12-30T15:58:53+00:00",
+      "checkedAt": "2026-12-31T01:46:17+00:00",
       "lastAttemptFailed": false
     },
     "e7fe43e8f58149afb9649827add32c3a": {
@@ -111,7 +111,7 @@
         "Susan Choi",
         "9781787335127"
       ],
-      "checkedAt": "2026-12-30T15:59:00+00:00",
+      "checkedAt": "2026-12-31T01:46:24+00:00",
       "lastAttemptFailed": false
     },
     "35665a09619843e8876f2b74fc37d663": {
@@ -147,7 +147,7 @@
         "Kiran Desai",
         "9780241770825"
       ],
-      "checkedAt": "2026-12-30T15:59:01+00:00",
+      "checkedAt": "2026-12-31T01:46:26+00:00",
       "lastAttemptFailed": false
     },
     "dfbd2c7ba0ba4789aa0c40352b072864": {
@@ -179,7 +179,7 @@
         "Katie Kitamura",
         "9781911717324"
       ],
-      "checkedAt": "2026-12-30T15:59:03+00:00",
+      "checkedAt": "2026-12-31T01:46:27+00:00",
       "lastAttemptFailed": false
     },
     "fdaec7abcb8940b999809dc05706a24e": {
@@ -231,7 +231,7 @@
         "Ben Markovits",
         "9780571388554"
       ],
-      "checkedAt": "2026-12-30T16:05:05+00:00",
+      "checkedAt": "2026-12-31T01:46:29+00:00",
       "lastAttemptFailed": false
     },
     "6c4138539af94361b1fad9e0609f8d4e": {
@@ -283,12 +283,12 @@
         "Andrew Miller",
         "9781529354270"
       ],
-      "checkedAt": "2026-12-30T15:59:13+00:00",
+      "checkedAt": "2026-12-31T01:46:33+00:00",
       "lastAttemptFailed": false
     },
     "0e006b75f6754d378cf74e6a8c46c386": {
       "status": "available",
-      "count": 5,
+      "count": 4,
       "locations": [
         {
           "library": "20. 駱克道公共圖書館",
@@ -300,10 +300,6 @@
         },
         {
           "library": "36. 西灣河公共圖書館",
-          "count": 1
-        },
-        {
-          "library": "37. 新蒲崗公共圖書館",
           "count": 1
         },
         {
@@ -319,7 +315,7 @@
         "Percival Everett",
         "9780385550369"
       ],
-      "checkedAt": "2026-12-30T15:59:14+00:00",
+      "checkedAt": "2026-12-31T01:46:35+00:00",
       "lastAttemptFailed": false
     },
     "04423dc0a53546e4b651e14bbb11506b": {
@@ -351,7 +347,7 @@
         "Rachel Kushner",
         "9781787331747"
       ],
-      "checkedAt": "2026-12-30T15:59:19+00:00",
+      "checkedAt": "2026-12-31T01:46:38+00:00",
       "lastAttemptFailed": false
     },
     "1f5a6eb2613e4e14b2763c689b524c59": {
@@ -387,7 +383,7 @@
         "Anne Michaels",
         "9781526659125"
       ],
-      "checkedAt": "2026-12-30T15:59:21+00:00",
+      "checkedAt": "2026-12-31T01:46:40+00:00",
       "lastAttemptFailed": false
     },
     "cd05836dbb904562a1a7ad6e99fca836": {
@@ -402,7 +398,7 @@
         "Yael van der Wouden",
         "9780241999776"
       ],
-      "checkedAt": "2026-12-30T15:59:24+00:00",
+      "checkedAt": "2026-12-31T01:46:43+00:00",
       "lastAttemptFailed": false
     },
     "e9dda955faed40798fa3811e3d998860": {
@@ -434,7 +430,7 @@
         "Charlotte Wood",
         "9781399724340"
       ],
-      "checkedAt": "2026-12-30T15:59:26+00:00",
+      "checkedAt": "2026-12-31T01:46:45+00:00",
       "lastAttemptFailed": false
     },
     "e9afb7d161db4a5e9658cc6fba311b11": {
@@ -444,7 +440,7 @@
         "Jayne Anne Phillips",
         "9780451493330"
       ],
-      "checkedAt": "2026-12-30T15:59:31+00:00",
+      "checkedAt": "2026-12-31T01:46:54+00:00",
       "lastAttemptFailed": false
     },
     "3403ea450cbd4964a4684bcee507f5cd": {
@@ -484,7 +480,7 @@
         "Daniel Kraus",
         "9781668068458"
       ],
-      "checkedAt": "2026-12-30T15:59:36+00:00",
+      "checkedAt": "2026-12-31T01:46:59+00:00",
       "lastAttemptFailed": false
     },
     "70b30cc4a2014ec3826de85d60360cc2": {
@@ -536,7 +532,7 @@
         "Han Kang",
         "9781846276033"
       ],
-      "checkedAt": "2026-12-30T16:05:07+00:00",
+      "checkedAt": "2026-12-31T01:47:00+00:00",
       "lastAttemptFailed": false
     },
     "5db75c4a482846cb8bfc094844ff5b5d": {
@@ -564,7 +560,7 @@
         "Han Kang",
         "9781101906743"
       ],
-      "checkedAt": "2026-12-30T15:59:43+00:00",
+      "checkedAt": "2026-12-31T01:47:02+00:00",
       "lastAttemptFailed": false
     },
     "bb0a17d6cdd243b8b848e4b0c057c192": {
@@ -584,7 +580,7 @@
         "László Krasznahorkai",
         "9780811220897"
       ],
-      "checkedAt": "2026-12-30T15:59:47+00:00",
+      "checkedAt": "2026-12-31T01:47:06+00:00",
       "lastAttemptFailed": false
     },
     "bc043782e308434b92d8ed6118cb5046": {
@@ -604,7 +600,7 @@
         "László Krasznahorkai",
         "9780811215046"
       ],
-      "checkedAt": "2026-12-30T15:59:52+00:00",
+      "checkedAt": "2026-12-31T01:47:12+00:00",
       "lastAttemptFailed": false
     },
     "afd3a905437546468a25067579ac9d0f": {
@@ -614,7 +610,7 @@
         "Anne Carson",
         "9780375701290"
       ],
-      "checkedAt": "2026-12-30T15:59:57+00:00",
+      "checkedAt": "2026-12-31T01:47:17+00:00",
       "lastAttemptFailed": false
     },
     "5a9184a1d31849f1ae9b7df18e7786f8": {
@@ -629,7 +625,7 @@
         "Anne Carson",
         "9780375707575"
       ],
-      "checkedAt": "2026-12-30T16:00:02+00:00",
+      "checkedAt": "2026-12-31T01:47:25+00:00",
       "lastAttemptFailed": false
     },
     "c3150f76ac894eaea8c06f1999522ac6": {
@@ -657,7 +653,7 @@
         "Paul Lynch",
         "9780861546459"
       ],
-      "checkedAt": "2026-12-30T16:35:33+00:00",
+      "checkedAt": "2026-12-31T01:47:29+00:00",
       "lastAttemptFailed": false
     },
     "39d2dec07dac48e591b68b7523804897": {
@@ -667,7 +663,7 @@
         "Sarah Bernstein",
         "9781783789931"
       ],
-      "checkedAt": "2026-12-30T16:35:41+00:00",
+      "checkedAt": "2026-12-31T01:47:38+00:00",
       "lastAttemptFailed": false
     },
     "980ded382508475c83d594a4b0e2ed98": {
@@ -711,7 +707,7 @@
         "Jonathan Escoffery",
         "9780374605988"
       ],
-      "checkedAt": "2026-12-30T16:35:42+00:00",
+      "checkedAt": "2026-12-31T01:47:40+00:00",
       "lastAttemptFailed": false
     },
     "62d5cd8ea14e4726acc3c6207aee9bc5": {
@@ -735,7 +731,7 @@
         "Paul Harding",
         "9781324036296"
       ],
-      "checkedAt": "2026-12-30T16:35:47+00:00",
+      "checkedAt": "2026-12-31T01:47:48+00:00",
       "lastAttemptFailed": false
     },
     "daf070e481054645a254efeff234bb5f": {
@@ -763,7 +759,7 @@
         "Chetna Maroo",
         "9781529094626"
       ],
-      "checkedAt": "2026-12-30T16:35:53+00:00",
+      "checkedAt": "2026-12-31T01:47:53+00:00",
       "lastAttemptFailed": false
     },
     "2dc251b63fff495f82739de8d4cf1d67": {
@@ -783,7 +779,7 @@
         "Paul Murray",
         "9780241353950"
       ],
-      "checkedAt": "2026-12-30T16:35:56+00:00",
+      "checkedAt": "2026-12-31T01:47:56+00:00",
       "lastAttemptFailed": false
     },
     "97edf8c874104ae5bab21e60863dbd59": {
@@ -803,7 +799,7 @@
         "Shehan Karunatilaka",
         "9781914502064"
       ],
-      "checkedAt": "2026-12-30T16:35:59+00:00",
+      "checkedAt": "2026-12-31T01:47:59+00:00",
       "lastAttemptFailed": false
     },
     "585fce9c8d7d427ebd078ae4f75d9437": {
@@ -823,7 +819,7 @@
         "NoViolet Bulawayo",
         "9780525561132"
       ],
-      "checkedAt": "2026-12-30T16:36:01+00:00",
+      "checkedAt": "2026-12-31T01:48:01+00:00",
       "lastAttemptFailed": false
     },
     "5691463e0fa94aa0a8243e2267b8f528": {
@@ -843,7 +839,7 @@
         "Percival Everett",
         "9781914391170"
       ],
-      "checkedAt": "2026-12-30T16:36:02+00:00",
+      "checkedAt": "2026-12-31T01:48:03+00:00",
       "lastAttemptFailed": false
     },
     "1348b96a5a184a1c867b46a8a39ea8a7": {
@@ -887,7 +883,7 @@
         "Alan Garner",
         "9780008477790"
       ],
-      "checkedAt": "2026-12-30T16:36:04+00:00",
+      "checkedAt": "2026-12-31T01:48:04+00:00",
       "lastAttemptFailed": false
     },
     "f8a7e163bbf94c1fa18cd888f180a972": {
@@ -907,7 +903,7 @@
         "Claire Keegan",
         "9780802158741"
       ],
-      "checkedAt": "2026-12-30T16:36:06+00:00",
+      "checkedAt": "2026-12-31T01:48:06+00:00",
       "lastAttemptFailed": false
     },
     "a6b7e813757e4645b0f11ab87e15a282": {
@@ -987,7 +983,7 @@
         "Elizabeth Strout",
         "9780812989434"
       ],
-      "checkedAt": "2026-12-30T16:36:07+00:00",
+      "checkedAt": "2026-12-31T01:48:08+00:00",
       "lastAttemptFailed": false
     },
     "ba9d84542d124f088be488e4dc8e3d47": {
@@ -1023,7 +1019,7 @@
         "Damon Galgut",
         "9781784744069"
       ],
-      "checkedAt": "2026-12-30T16:36:09+00:00",
+      "checkedAt": "2026-12-31T01:48:09+00:00",
       "lastAttemptFailed": false
     },
     "fb81c70d84f04814953d809269b808ee": {
@@ -1063,7 +1059,7 @@
         "Anuk Arudpragasam",
         "9781783786947"
       ],
-      "checkedAt": "2026-12-30T16:36:10+00:00",
+      "checkedAt": "2026-12-31T01:48:11+00:00",
       "lastAttemptFailed": false
     },
     "519a6da6e5e842bbbf6a558cfb592cc4": {
@@ -1099,7 +1095,7 @@
         "Patricia Lockwood",
         "9781526629760"
       ],
-      "checkedAt": "2026-12-30T16:36:14+00:00",
+      "checkedAt": "2026-12-31T01:48:14+00:00",
       "lastAttemptFailed": false
     },
     "9bbb892f7a25409aa4f9b871b3f4ee63": {
@@ -1139,7 +1135,7 @@
         "Nadifa Mohamed",
         "9780241466940"
       ],
-      "checkedAt": "2026-12-30T16:36:15+00:00",
+      "checkedAt": "2026-12-31T01:48:16+00:00",
       "lastAttemptFailed": false
     },
     "9fc2b51ce4694b279dc9dc2b89d7aad5": {
@@ -1179,7 +1175,7 @@
         "Richard Powers",
         "9781785152634"
       ],
-      "checkedAt": "2026-12-30T16:36:17+00:00",
+      "checkedAt": "2026-12-31T01:48:18+00:00",
       "lastAttemptFailed": false
     },
     "b2f2426abc1147a08d68fa062d3dad59": {
@@ -1223,7 +1219,7 @@
         "Maggie Shipstead",
         "9780857526809"
       ],
-      "checkedAt": "2026-12-30T16:36:23+00:00",
+      "checkedAt": "2026-12-31T01:48:26+00:00",
       "lastAttemptFailed": false
     },
     "234944d41d2346a6888b4294bf64b604": {
@@ -1295,7 +1291,7 @@
         "Douglas Stuart",
         "9781529019278"
       ],
-      "checkedAt": "2026-12-30T16:36:25+00:00",
+      "checkedAt": "2026-12-31T01:48:28+00:00",
       "lastAttemptFailed": false
     },
     "fbb2e1dadd1a46b38365b7858df12dd0": {
@@ -1335,7 +1331,7 @@
         "Diane Cook",
         "9781786078216"
       ],
-      "checkedAt": "2026-12-30T16:36:26+00:00",
+      "checkedAt": "2026-12-31T01:48:30+00:00",
       "lastAttemptFailed": false
     },
     "ab0f90ea5ba74986aa477244c2968497": {
@@ -1371,7 +1367,7 @@
         "Tsitsi Dangarembga",
         "9780571355525"
       ],
-      "checkedAt": "2026-12-30T16:36:29+00:00",
+      "checkedAt": "2026-12-31T01:48:33+00:00",
       "lastAttemptFailed": false
     },
     "4bebd065173240c3817a7f55042b83cf": {
@@ -1403,7 +1399,7 @@
         "Avni Doshi",
         "9780241989142"
       ],
-      "checkedAt": "2026-12-30T16:36:33+00:00",
+      "checkedAt": "2026-12-31T01:48:37+00:00",
       "lastAttemptFailed": false
     },
     "5ab28fbe58174cbf83a52cf14f33504b": {
@@ -1439,7 +1435,7 @@
         "Maaza Mengiste",
         "9781838851163"
       ],
-      "checkedAt": "2026-12-30T16:36:36+00:00",
+      "checkedAt": "2026-12-31T01:48:41+00:00",
       "lastAttemptFailed": false
     },
     "67066d362be14485a2b13940640ef1fc": {
@@ -1479,7 +1475,7 @@
         "Brandon Taylor",
         "9781911547747"
       ],
-      "checkedAt": "2026-12-30T16:36:43+00:00",
+      "checkedAt": "2026-12-31T01:48:46+00:00",
       "lastAttemptFailed": false
     },
     "559bc6c001cb408eb8e8423e701d2f91": {
@@ -1535,7 +1531,7 @@
         "Margaret Atwood",
         "9781784742324"
       ],
-      "checkedAt": "2026-12-30T16:36:45+00:00",
+      "checkedAt": "2026-12-31T01:48:48+00:00",
       "lastAttemptFailed": false
     },
     "1185fe6ad13345b99f733d13dceebcc0": {
@@ -1575,7 +1571,7 @@
         "Bernardine Evaristo",
         "9780241364901"
       ],
-      "checkedAt": "2026-12-30T16:36:46+00:00",
+      "checkedAt": "2026-12-31T01:48:50+00:00",
       "lastAttemptFailed": false
     },
     "3b966d65a88f489c988e75e26a930a89": {
@@ -1627,7 +1623,7 @@
         "Lucy Ellmann",
         "9781910296967"
       ],
-      "checkedAt": "2026-12-30T16:36:50+00:00",
+      "checkedAt": "2026-12-31T01:48:53+00:00",
       "lastAttemptFailed": false
     },
     "09409c90063e4fefb341ad45af3dd6ad": {
@@ -1637,7 +1633,7 @@
         "Chigozie Obioma",
         "9781408710807"
       ],
-      "checkedAt": "2026-12-30T16:36:57+00:00",
+      "checkedAt": "2026-12-31T01:49:00+00:00",
       "lastAttemptFailed": false
     },
     "e08f069ca7374444ac85476b8e2a0ac0": {
@@ -1701,7 +1697,7 @@
         "Salman Rushdie",
         "9781787331914"
       ],
-      "checkedAt": "2026-12-30T16:36:59+00:00",
+      "checkedAt": "2026-12-31T01:49:02+00:00",
       "lastAttemptFailed": false
     },
     "7d645009d2d949a2b12203611dc660d2": {
@@ -1741,7 +1737,7 @@
         "Elif Shafak",
         "9780241293867"
       ],
-      "checkedAt": "2026-12-30T16:37:03+00:00",
+      "checkedAt": "2026-12-31T01:49:06+00:00",
       "lastAttemptFailed": false
     },
     "e888b4553c8a4f20bbdfc260ed2f31e9": {
@@ -1785,7 +1781,7 @@
         "Hernan Diaz",
         "9780593420317"
       ],
-      "checkedAt": "2026-12-30T16:37:05+00:00",
+      "checkedAt": "2026-12-31T01:49:07+00:00",
       "lastAttemptFailed": false
     },
     "5fbe0a62a3ad4740842320abc4905eb4": {
@@ -1853,7 +1849,7 @@
         "Barbara Kingsolver",
         "9780063251922"
       ],
-      "checkedAt": "2026-12-30T16:37:07+00:00",
+      "checkedAt": "2026-12-31T01:49:09+00:00",
       "lastAttemptFailed": false
     },
     "d764df229a7c493aa7a4f1a8d422b95b": {
@@ -1889,7 +1885,7 @@
         "Joshua Cohen",
         "9781681376073"
       ],
-      "checkedAt": "2026-12-30T16:37:09+00:00",
+      "checkedAt": "2026-12-31T01:49:11+00:00",
       "lastAttemptFailed": false
     },
     "2434d41f764a4a8bbbf9ab7c17222223": {
@@ -1937,7 +1933,7 @@
         "Louise Erdrich",
         "9780062671189"
       ],
-      "checkedAt": "2026-12-30T16:37:10+00:00",
+      "checkedAt": "2026-12-31T01:49:12+00:00",
       "lastAttemptFailed": false
     },
     "d35c11fbfa1c4d25970d769962ca97c5": {
@@ -1993,7 +1989,7 @@
         "Colson Whitehead",
         "9780385537070"
       ],
-      "checkedAt": "2026-12-30T16:37:15+00:00",
+      "checkedAt": "2026-12-31T01:49:17+00:00",
       "lastAttemptFailed": false
     },
     "c5210aa161064981a7c6edc3fce8c5fa": {
@@ -2025,7 +2021,7 @@
         "Richard Powers",
         "9780393635522"
       ],
-      "checkedAt": "2026-12-30T16:37:16+00:00",
+      "checkedAt": "2026-12-31T01:49:19+00:00",
       "lastAttemptFailed": false
     },
     "b2cfba3a412147fc8f714270e33f8d6a": {
@@ -2035,7 +2031,7 @@
         "Jon Fosse",
         "9781945492679"
       ],
-      "checkedAt": "2026-12-30T16:37:20+00:00",
+      "checkedAt": "2026-12-31T01:49:22+00:00",
       "lastAttemptFailed": false
     },
     "3b7053af64f54497963cbd9806384d11": {
@@ -2067,7 +2063,7 @@
         "Annie Ernaux",
         "9781609807870"
       ],
-      "checkedAt": "2026-12-30T16:37:21+00:00",
+      "checkedAt": "2026-12-31T01:49:24+00:00",
       "lastAttemptFailed": false
     },
     "85cd3a2b76744ac7b7949610a8bc7735": {
@@ -2099,7 +2095,7 @@
         "Abdulrazak Gurnah",
         "9780593541890"
       ],
-      "checkedAt": "2026-12-30T16:37:27+00:00",
+      "checkedAt": "2026-12-31T01:49:29+00:00",
       "lastAttemptFailed": false
     }
   }
