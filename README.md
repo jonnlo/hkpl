@@ -31,7 +31,7 @@ The editor uses the existing ISBN provider code from [jon’s books](https://git
 ## Refresh availability
 
 - **Test HKPL access** checks three known titles for print matches and branch counts from a GitHub-hosted runner.
-- **Refresh HKPL reading list** runs daily at about **5:23 a.m. Hong Kong time**, on changes to the catalogue or application, and via **Run workflow**. The daily and manual runs check every title. A failed check preserves the last successful result for the same edition. Older results and failed rechecks appear under **All books** with their previous check time.
+- **Refresh HKPL reading list** runs daily at about **5:23 a.m. Hong Kong time**, on changes to the catalogue or application, and via **Run workflow**. The daily and manual runs check every title. A failed check preserves the last successful result for the same edition. Previously available titles remain in the availability view, which is labelled **Available at last check** if any of those results are older than 36 hours or a recheck failed. A warning and last-known badges distinguish these results from fresh checks, including their saved branch holdings and previous check time.
 - The refresh workflow stores its snapshot on `hkpl-data` and saves an `hkpl-static-site` artifact. Keep `books.json` on `main`. Local changes to `availability.json` are for preview.
 - Opening or reloading the local editor syncs availability for matching book editions from the deployed GitHub Pages site. Local additions and edition edits keep their own checks. If Pages is unreachable, the editor shows the saved local results.
 - For a manual local batch check, run `.venv/bin/python scripts/refresh.py`. With `--changed-only`, it checks additions, edits and prior failures.

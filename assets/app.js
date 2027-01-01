@@ -16,6 +16,8 @@ let books = [];
 let snapshot = {};
 let availabilityOnly = true;
 let editor = null;
+let snapshotLoadFailed = false;
+let syncFailed = false;
 
 function node(tag, content = '', className = '') {
   const element = document.createElement(tag);
@@ -64,6 +66,34 @@ function isStale(status) {
     (status.checkedAt && Date.now() - Date.parse(status.checkedAt) > staleAfter));
 }
 
+function isAvailable(status) {
+  // A failed recheck does not invalidate the last successful result.
+  return status.status === 'available';
+}
+
+function updateAvailabilityNotice(rows) {
+  const failed = rows.filter(({ status }) => status.lastAttemptFailed).length;
+  const outdated = rows.filter(({ status }) => !status.lastAttemptFailed && isStale(status)).length;
+  const unchecked = rows.filter(({ status }) => !status.status && !status.lastAttemptFailed).length;
+  const hasStaleAvailable = rows.some(({ status }) => isAvailable(status) && isStale(status));
+  statusFilter.querySelector('[data-status="available"]').textContent =
+    hasStaleAvailable ? 'Available at last check' : 'Available now';
+
+  const messages = [];
+  if (syncFailed) messages.push('Could not sync with the live site.');
+  if (snapshotLoadFailed) messages.push('Could not load saved HKPL availability.');
+  if (failed) messages.push(`${failed} of ${rows.length} books could not be refreshed.`);
+  if (outdated) messages.push(`${outdated} ${outdated === 1 ? 'book has' : 'books have'} results older than 36 hours.`);
+  if (unchecked && !snapshotLoadFailed) messages.push(`${unchecked} ${unchecked === 1 ? 'book is' : 'books are'} awaiting an availability check.`);
+  if (failed || outdated || syncFailed) {
+    messages.push('Showing last successful results where available. Availability and branch holdings may have changed.');
+  }
+  const notice = byId('availability-notice');
+  notice.textContent = messages.join(' ');
+  notice.hidden = !messages.length;
+  return Boolean(failed || outdated || unchecked || snapshotLoadFailed || syncFailed);
+}
+
 function statusLabel(status) {
   switch (status.status) {
     case 'available':
@@ -109,7 +139,7 @@ function renderBook({ book, status }) {
   const stale = isStale(status);
   const label = statusLabel(status);
   content.append(
-    node('span', stale && status.status ? `Last check: ${label}` : label,
+    node('span', stale && status.status ? `Last known: ${label}` : label,
       `badge ${stale ? 'stale' : status.status || ''}`),
     node('h3', book.title),
     node('p', book.author, 'author'),
@@ -183,7 +213,7 @@ function updateOptions(rows) {
   const sources = new Map();
   const genres = new Map();
   for (const { book, status } of rows) {
-    if (!availabilityOnly || !isStale(status)) {
+    if (!availabilityOnly || isAvailable(status)) {
       for (const location of status.locations || []) branches.add(location.library);
     }
     if (book.category && categoryNames[book.category]) {
@@ -214,12 +244,13 @@ function showEmpty(title, message) {
 
 function render() {
   const rows = books.map(book => ({ book, status: getStatus(book) }));
+  const availabilityUncertain = updateAvailabilityNotice(rows);
   updateOptions(rows);
   const query = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   const matches = rows.filter(({ book, status }) => {
     const genres = genresOf(book);
     const haystack = [book.title, book.author, book.isbn, ...genres].join(' ').toLocaleLowerCase();
-    return (!availabilityOnly || (status.status === 'available' && !isStale(status))) &&
+    return (!availabilityOnly || isAvailable(status)) &&
       (!branch.value || status.locations?.some(location => location.library === branch.value)) &&
       (!source.value || source.value === book.category ||
         recommendations(book).some(pick => source.value === `list:${pick.label}`)) &&
@@ -235,6 +266,7 @@ function render() {
     showEmpty('The shelf is empty', editor ? 'Add a book to start your reading list.' : 'Books will appear here as they’re added to the reading list.');
   } else if (!matches.length) {
     if (hasFilters) showEmpty('No books match', 'Clear a filter or try another search.');
+    else if (availabilityUncertain) showEmpty('Current availability is unknown', 'Switch to All books to browse the shelf while HKPL availability is being refreshed.');
     else showEmpty('No available copies in the latest checks', 'Switch to All books to browse the full shelf and check HKPL directly.');
   }
 }
@@ -250,17 +282,21 @@ function setStatus(status, shouldRender = true) {
 async function load() {
   const [booksResponse, snapshotResponse] = await Promise.all([
     fetch('books.json', { cache: 'no-cache' }),
-    fetch('availability.json', { cache: 'no-cache' }),
+    fetch('availability.json', { cache: 'no-cache' }).catch(() => null),
   ]);
   if (!booksResponse.ok) throw new Error('Could not load books');
   books = await booksResponse.json();
   try {
-    snapshot = snapshotResponse.ok ? await snapshotResponse.json() : {};
+    if (!snapshotResponse?.ok) throw new Error('Could not load availability');
+    snapshot = await snapshotResponse.json();
+    if (!snapshot || !snapshot.books || typeof snapshot.books !== 'object') throw new Error('Invalid availability');
+    snapshotLoadFailed = false;
   } catch {
     snapshot = {};
+    snapshotLoadFailed = true;
   }
   byId('snapshot').hidden = !snapshot.updatedAt;
-  if (snapshot.updatedAt) byId('snapshot').textContent = `Last HKPL update ${hongKongTime.format(new Date(snapshot.updatedAt))} HKT`;
+  if (snapshot.updatedAt) byId('snapshot').textContent = `Last successful HKPL update ${hongKongTime.format(new Date(snapshot.updatedAt))} HKT`;
   render();
 }
 
@@ -296,9 +332,7 @@ async function start() {
     try {
       await editor.syncAvailability();
     } catch {
-      const notice = byId('availability-notice');
-      notice.textContent = 'Could not sync with the live site. Showing saved availability.';
-      notice.hidden = false;
+      syncFailed = true;
     }
   }
   await load();

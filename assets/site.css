@@ -71,6 +71,7 @@ input, textarea, select {
 }
 textarea { resize: vertical; }
 .results-heading { min-height: 50px; color: var(--muted); font-size: .85rem; }
+.availability-notice { margin: 14px 0 0; padding: 12px 14px; border-left: 3px solid var(--yellow); border-radius: 4px; background: #f9edce; color: #654613; font-size: .85rem; }
 .results-heading p, .empty p, .footer p { margin: 0; }
 .text-button { background: transparent; color: var(--green); padding: .3rem 0; border: 0; text-decoration: underline; text-underline-offset: .2em; }
 .text-button:hover { color: var(--red); }

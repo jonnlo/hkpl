@@ -103,8 +103,9 @@ def search(session, term, field):
         timeout=(8, 20),
     )
     response.raise_for_status()
-    if urlsplit(response.url).hostname != "webcat.hkpl.gov.hk":
-        raise ValueError("HKPL redirected outside the catalogue")
+    destination = urlsplit(response.url).hostname
+    if destination != "webcat.hkpl.gov.hk":
+        raise ValueError(f"HKPL redirected outside the catalogue (destination: {destination or 'unknown'})")
     return parse_results(response.text)
 
 
