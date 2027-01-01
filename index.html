@@ -3,69 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A curated reading list of award picks and BookTok recommendations, with Hong Kong Public Libraries availability.">
-  <title>HKPL Reading List</title>
+  <meta name="description" content="Discover award-winning books and explore their Hong Kong Public Libraries holdings.">
+  <title>HKPL Reading Room</title>
   <link rel="stylesheet" href="assets/site.css">
   <script type="module" src="assets/app.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="frame masthead-inner">
-      <a href="./" class="wordmark">HKPL Reading List</a>
-      <a class="catalogue-link" href="https://webcat.hkpl.gov.hk/">HKPL catalogue</a>
-      <button class="button add-button" id="add-book" type="button" hidden>Add book</button>
+      <a href="?view=discover" class="wordmark" data-route="discover" aria-label="HKPL Reading Room home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 9c6-2 11-1 16 3 5-4 10-5 16-3v21c-6-2-11-1-16 3-5-4-10-5-16-3zM20 12v21M8 14c4-1 7 0 9 2M23 16c3-2 6-3 9-2"/></svg>
+        <span>HKPL <strong>Reading Room</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="?view=discover" data-route="discover">Discover</a>
+        <a href="?view=browse" data-route="browse">Browse</a>
+        <a href="?view=collections" data-route="collections">Collections</a>
+        <a href="?view=saved" data-route="saved">Saved <span id="saved-count" class="nav-count" hidden></span></a>
+      </nav>
+      <a class="nav-search" href="?view=browse" aria-label="Search books" id="nav-search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zm5-1.5L21 21"/></svg></a>
+      <button id="manage-toggle" class="manage-toggle" type="button" hidden>Manage</button>
+      <div class="manage-panel" id="manage-panel" hidden>
+        <button class="button" id="add-book" type="button" hidden>Add book</button>
+        <button class="button" id="sync-availability" type="button">Refresh availability</button>
+        <p id="manage-feedback" role="status"></p>
+      </div>
     </div>
   </header>
-
-  <main class="frame">
-    <section class="intro" aria-labelledby="title">
-      <div>
-        <h1 id="title">Find your next<br>library book.</h1>
-        <p>A curated shelf of book award picks and BookTok recommendations. Find a copy at a Hong Kong public library.</p>
-      </div>
-      <div class="snapshot" id="snapshot" hidden></div>
-    </section>
-
-    <section class="shelf" aria-labelledby="shelf-title">
-      <div class="shelf-heading">
-        <h2 id="shelf-title">Browse the shelf</h2>
-        <div id="status-filter" class="status-filter" role="group" aria-label="Availability">
-          <button type="button" data-status="available" aria-pressed="true">Available now</button>
-          <button type="button" data-status="all" aria-pressed="false">All books</button>
-        </div>
-      </div>
-
-      <div class="filters">
-        <label class="search-field">Find a book
-          <input id="search" type="search" placeholder="Title, author, ISBN or genre" autocomplete="off">
-        </label>
-        <label>Library branch
-          <select id="branch"><option value="">Any branch</option></select>
-        </label>
-        <label>Recommendation
-          <select id="source"><option value="">All sources</option></select>
-        </label>
-        <label>Genre
-          <select id="genre"><option value="">All genres</option></select>
-        </label>
-      </div>
-
-      <p id="availability-notice" class="availability-notice" role="status" hidden></p>
-      <div class="results-heading">
-        <p id="result-count" role="status" aria-live="polite">Loading books…</p>
-        <button id="clear-filters" class="text-button" type="button" hidden>Clear filters</button>
-      </div>
-      <div id="book-list" class="book-list"></div>
-      <div id="empty" class="empty" hidden>
-        <h3 id="empty-title"></h3>
-        <p id="empty-message"></p>
-      </div>
-      <noscript><p>Enable JavaScript to browse and filter the reading list.</p></noscript>
-    </section>
+  <main id="main" class="frame" tabindex="-1">
+    <p id="availability-notice" class="availability-notice" role="status" hidden></p>
+    <div id="app-content" aria-live="off"><p class="loading">Loading the reading room…</p></div>
+    <noscript><p>Enable JavaScript to browse the reading room.</p></noscript>
   </main>
-
-  <footer class="frame footer">
-    <p>Availability can change between checks. Follow a book’s HKPL link to see its latest status.</p>
+  <footer class="site-footer">
+    <div class="frame footer-inner"><span>HKPL Reading Room</span><p>Availability can change between checks. Check the HKPL catalogue for the latest holdings.</p><a href="https://webcat.hkpl.gov.hk/" target="_blank" rel="noreferrer">HKPL catalogue ↗</a></div>
   </footer>
 
   <dialog id="editor" aria-labelledby="editor-title">
@@ -115,7 +87,11 @@
               <input id="cover-url" type="text" inputmode="url" maxlength="1500" placeholder="https://">
               <button id="cover-import" class="button" type="button">Import</button>
             </div>
-            <button id="cover-remove" class="text-button" type="button" hidden>Remove cover</button>
+            <div class="cover-actions">
+              <button id="cover-find" class="button" type="button">Find better cover</button>
+              <button id="cover-undo" class="text-button" type="button" hidden>Undo cover change</button>
+              <button id="cover-remove" class="text-button" type="button" hidden>Remove cover</button>
+            </div>
             <p class="field-message" id="cover-message" role="status"></p>
           </div>
         </div>

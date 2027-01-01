@@ -4,6 +4,7 @@ import json
 import re
 from datetime import date
 from functools import lru_cache
+from html.parser import HTMLParser
 from threading import Lock
 from time import monotonic, sleep
 from urllib.error import HTTPError
@@ -39,6 +40,50 @@ def text_value(value):
     if isinstance(value, dict):
         value = value.get("value")
     return value.strip() if isinstance(value, str) else ""
+
+
+class DescriptionText(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+        self.hidden = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in {"script", "style"}:
+            self.hidden += 1
+        if tag in {"p", "br", "div"} and not self.hidden:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in {"script", "style"}:
+            self.hidden = max(0, self.hidden - 1)
+        if tag in {"p", "div"} and not self.hidden:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        if not self.hidden:
+            self.parts.append(data)
+
+
+def description_text(value):
+    parser = DescriptionText()
+    parser.feed(text_value(value))
+    return re.sub(r"\n{3,}", "\n\n", "".join(parser.parts)).strip()
+
+
+LANGUAGES = {
+    "eng": "English", "en": "English", "chi": "Chinese", "zho": "Chinese", "zh": "Chinese",
+    "fre": "French", "fra": "French", "fr": "French", "ger": "German", "deu": "German",
+    "de": "German", "spa": "Spanish", "es": "Spanish", "jpn": "Japanese", "ja": "Japanese",
+    "kor": "Korean", "ko": "Korean", "ita": "Italian", "it": "Italian", "por": "Portuguese",
+    "pt": "Portuguese", "rus": "Russian", "ru": "Russian", "ara": "Arabic", "ar": "Arabic",
+    "hin": "Hindi", "hi": "Hindi", "dut": "Dutch", "nld": "Dutch", "nl": "Dutch",
+}
+
+
+def language_name(value):
+    value = text_value(value)
+    return LANGUAGES.get(value.casefold(), value)
 
 
 def publication_date(value):
@@ -164,13 +209,24 @@ class OpenLibraryProvider:
         edition_key = text_value(edition.get("key"))
         cover = f"id/{cover_id}" if cover_id else "olid/" + edition_key.removeprefix("/books/")
         pages = edition.get("number_of_pages")
+        edition_description = description_text(edition.get("description"))
+        description = edition_description or description_text(work.get("description"))
+        publishers = [text_value(value) for value in records(edition, "publishers")]
+        languages = record_keys(edition, "languages", r"/languages/[a-z]{3}")
+        source_path = edition_key if re.fullmatch(r"/books/OL[0-9]+M", edition_key) else f"/isbn/{isbn}"
+        source = {"label": self.name, "url": OPEN_LIBRARY + source_path}
         metadata = {
             "title": title or text_value(work.get("title")),
             "author": ", ".join(dict.fromkeys(filter(None, names))),
             "year": publication_date(edition.get("publish_date")),
             "firstPublished": first_published,
             "pages": pages if type(pages) is int and pages > 0 else None,
-            "summary": text_value(edition.get("description")) or text_value(work.get("description")),
+            "summary": description,
+            "summarySource": ({"label": self.name, "url": OPEN_LIBRARY + work_key}
+                              if description and not edition_description and work_key else source) if description else None,
+            "metadataSource": source,
+            "publisher": ", ".join(dict.fromkeys(filter(None, publishers))),
+            "language": language_name(languages[0].rsplit("/", 1)[-1]) if len(languages) == 1 else "",
             "cover": cover if COVER_KEY.fullmatch(cover) else None,
         }
         return {field: value for field, value in metadata.items() if value} or None
@@ -179,12 +235,13 @@ class OpenLibraryProvider:
 PROVIDERS = (OpenLibraryProvider(),)
 
 
-def lookup_isbn(isbn, goodreads=True):
-    providers = PROVIDERS
-    if goodreads:
-        from goodreads_metadata import GoodreadsProvider
-        providers += (GoodreadsProvider(),)
+def lookup_isbn(isbn):
+    # Goodreads is used only when the operator has authorization for access.
+    from goodreads_metadata import GoodreadsProvider, authorized
+    providers = ((GoodreadsProvider(),) if authorized() else ()) + PROVIDERS
     failure = None
+    result = None
+    origins = {}
     for provider in providers:
         try:
             metadata = provider.lookup(isbn)
@@ -192,7 +249,19 @@ def lookup_isbn(isbn, goodreads=True):
             failure = error
             continue
         if metadata:
-            return {"provider": provider.name, "metadata": metadata}
+            source = metadata.get("metadataSource") or {"label": provider.name, "url": ""}
+            if result is None:
+                result = {"provider": provider.name, "metadata": dict(metadata)}
+                origins.update({key: metadata.get("summarySource", source) if key == "summary" else source
+                                for key, value in metadata.items() if value})
+            else:
+                for key, value in metadata.items():
+                    if value and not result["metadata"].get(key):
+                        result["metadata"][key] = value
+                        origins[key] = metadata.get("summarySource", source) if key == "summary" else source
+    if result is not None:
+        result["origins"] = origins
+        return result
     if failure:
         raise failure
     return None

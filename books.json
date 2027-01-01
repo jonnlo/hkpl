@@ -13,7 +13,41 @@
     "genres": [
       "Literary fiction",
       "Dystopian fiction"
-    ]
+    ],
+    "summary": "After a catastrophe, Phillip Tennent makes a living combing the shore. Then he finds a creature that keeps changing shape and takes it inland.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2026",
+    "pages": 208,
+    "language": "English",
+    "publisher": "Serpent’s Tail",
+    "metadataSource": {
+      "label": "timesbookshop.co.uk",
+      "url": "https://timesbookshop.co.uk/the-end-of-everything-9781800812949/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Survival",
+      "Environment",
+      "Transformation"
+    ],
+    "mood": [
+      "Unsettling",
+      "Darkly funny"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2026",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:25:42+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "b79bd065bdf440a5835437b0206dd132",
@@ -29,7 +63,42 @@
     "genres": [
       "Literary fiction",
       "LGBTQ+ fiction"
-    ]
+    ],
+    "summary": "A young artist returns to his family in the Outer Hebrides. Back among the island’s familiar routines, he has to reckon with the cost of keeping his desires private.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2026",
+    "pages": 416,
+    "language": "English",
+    "publisher": "Picador",
+    "metadataSource": {
+      "label": "panmacmillan.com",
+      "url": "https://www.panmacmillan.com/authors/douglas-stuart/john-of-john/9781035086955"
+    },
+    "form": "Novel",
+    "themes": [
+      "Homecoming",
+      "Queer lives",
+      "Family",
+      "Faith"
+    ],
+    "mood": [
+      "Intimate",
+      "Melancholy"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2026",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:25:42+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "82f0e86f459940f7852340c1f8dfe5ce",
@@ -41,11 +110,45 @@
     "source": "2026 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
     "note": "",
-    "cover": "covers/82f0e86f459940f7852340c1f8dfe5ce-813137864f846952.jpg",
+    "cover": "covers/82f0e86f459940f7852340c1f8dfe5ce-27324e884128d09d.jpg",
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "In a Massachusetts town, history teacher Artie Dam has a gift for drawing people out. There is a part of his own life he has kept from those closest to him.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2026",
+    "pages": 208,
+    "language": "English",
+    "publisher": "Viking",
+    "metadataSource": {
+      "label": "penguin.co.uk",
+      "url": "https://www.penguin.co.uk/books/475642/the-things-we-never-say-by-strout-elizabeth/9780241814307"
+    },
+    "form": "Novel",
+    "themes": [
+      "Secrets",
+      "Friendship",
+      "Grief"
+    ],
+    "mood": [
+      "Intimate",
+      "Reflective"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2026",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:25:42+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "5acec0b62e8047a5a37d2c7196443ebd",
@@ -56,11 +159,46 @@
     "category": "award",
     "source": "2024 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
-    "note": "",
+    "note": "Watch for the moments when a continent slides past in the time it takes someone to make dinner. Harvey keeps changing the scale of the story.",
     "cover": "covers/5acec0b62e8047a5a37d2c7196443ebd-0eb5de667becd1d1.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "Six crew members circle Earth sixteen times in a single day. Between experiments and meals they watch a typhoon gather below, carrying news of home around the planet.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 144,
+    "language": "English",
+    "publisher": "Vintage Digital",
+    "metadataSource": {
+      "label": "penguin.com.au",
+      "url": "https://www.penguin.com.au/books/orbital-9781529901795"
+    },
+    "form": "Novel",
+    "themes": [
+      "Environment",
+      "Space",
+      "Connection"
+    ],
+    "mood": [
+      "Contemplative",
+      "Luminous"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2024",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2024"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T15:31:01+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "3b58884dc6e440daafb4dfb1c9a8e92e",
@@ -76,7 +214,42 @@
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In Kingston in 1988, eight people come together to rehearse a play. A mob attack tears through the small world they have made for themselves.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2026",
+    "pages": 640,
+    "language": "English",
+    "publisher": "Hamish Hamilton",
+    "metadataSource": {
+      "label": "penguin.co.uk",
+      "url": "https://www.penguin.co.uk/books/463080/the-disappearers-by-james-marlon/9780241714409"
+    },
+    "form": "Novel",
+    "themes": [
+      "Queer lives",
+      "Violence",
+      "Performance",
+      "Friendship"
+    ],
+    "mood": [
+      "Unsettling",
+      "Intimate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2026",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "16c61b6a559143c5bdf2dbc2a6e6b72a",
@@ -88,11 +261,45 @@
     "source": "2026 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
     "note": "",
-    "cover": "covers/16c61b6a559143c5bdf2dbc2a6e6b72a-1af664098248f6a9.jpg",
+    "cover": "covers/16c61b6a559143c5bdf2dbc2a6e6b72a-0cf260b87e0290d9.jpg",
     "genres": [
       "Literary fiction",
       "Satire"
-    ]
+    ],
+    "summary": "An out-of-work actor lands an unusual role in a university experiment. His job is to sit inside a black bag at the back of a lecture hall.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2026",
+    "pages": 400,
+    "language": "English",
+    "publisher": "John Murray",
+    "metadataSource": {
+      "label": "theportobellobookshop.com",
+      "url": "https://www.theportobellobookshop.com/9781399826112-s"
+    },
+    "form": "Novel",
+    "themes": [
+      "Performance",
+      "Academia",
+      "Power"
+    ],
+    "mood": [
+      "Darkly funny",
+      "Absurd"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2026",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "fb32e69d14a243beb5d7fce235cadc66",
@@ -104,11 +311,45 @@
     "source": "2026 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2026",
     "note": "",
-    "cover": "covers/fb32e69d14a243beb5d7fce235cadc66-6f40edf15f238db6.jpg",
+    "cover": "covers/fb32e69d14a243beb5d7fce235cadc66-8877336be4670359.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "A curator of historic interiors conjures up a medieval king with little appetite for ruling. The imagined court takes on a life of its own.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2026",
+    "pages": 272,
+    "language": "English",
+    "publisher": "Granta Books",
+    "metadataSource": {
+      "label": "granta.com",
+      "url": "https://granta.com/products/may-we-feed-the-king/?binding=hardback&isbn=9781803513867"
+    },
+    "form": "Novel",
+    "themes": [
+      "Power",
+      "Imagination",
+      "History"
+    ],
+    "mood": [
+      "Playful",
+      "Strange"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2026",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "9a59398653d243e78170ccd7eed2b277",
@@ -123,7 +364,41 @@
     "cover": "covers/9a59398653d243e78170ccd7eed2b277-2f07a7b561646ff3.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "A teenage boy in Hungary begins an affair with a neighbour. Years later, working among London’s wealthy, István finds that his physical presence still opens unexpected doors.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2025",
+    "pages": 368,
+    "language": "English",
+    "publisher": "Jonathan Cape",
+    "metadataSource": {
+      "label": "stanfords.co.uk",
+      "url": "https://www.stanfords.co.uk/flesh-9780224099783"
+    },
+    "form": "Novel",
+    "themes": [
+      "Class",
+      "Desire",
+      "Migration"
+    ],
+    "mood": [
+      "Spare",
+      "Unsettling"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2025",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2025"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "e7fe43e8f58149afb9649827add32c3a",
@@ -135,11 +410,46 @@
     "source": "2025 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
     "note": "",
-    "cover": "covers/e7fe43e8f58149afb9649827add32c3a-9464944bdc2d1456.jpg",
+    "cover": "covers/e7fe43e8f58149afb9649827add32c3a-609efd5a4329c5f2.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "After a night on a Japanese beach, young Louisa is found alive and her father is gone. Back in America, she and her mother live with the unanswered questions he left behind.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2025",
+    "pages": 464,
+    "language": "English",
+    "publisher": "Jonathan Cape",
+    "metadataSource": {
+      "label": "stanfords.co.uk",
+      "url": "https://www.stanfords.co.uk/flashlight-9781787335127"
+    },
+    "form": "Novel",
+    "themes": [
+      "Family",
+      "Disappearance",
+      "Migration",
+      "Secrets"
+    ],
+    "mood": [
+      "Haunting",
+      "Intimate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2025",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2025"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "35665a09619843e8876f2b74fc37d663",
@@ -151,10 +461,45 @@
     "source": "2025 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
     "note": "",
-    "cover": "covers/35665a09619843e8876f2b74fc37d663-5b035d726c420f2c.jpg",
+    "cover": "covers/35665a09619843e8876f2b74fc37d663-0d4f1fb14fe954f0.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "Sonia and Sunny meet on a train in India after their families have tried to bring them together. Their paths keep crossing as each looks for a place to belong on two continents.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2025",
+    "pages": 688,
+    "language": "English",
+    "publisher": "Hamish Hamilton",
+    "metadataSource": {
+      "label": "stanfords.co.uk",
+      "url": "https://www.stanfords.co.uk/the-loneliness-of-sonia-and-sunny-9780241770825"
+    },
+    "form": "Novel",
+    "themes": [
+      "Love",
+      "Migration",
+      "Family",
+      "Belonging"
+    ],
+    "mood": [
+      "Expansive",
+      "Wry"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2025",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2025"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "dfbd2c7ba0ba4789aa0c40352b072864",
@@ -166,10 +511,45 @@
     "source": "2025 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
     "note": "",
-    "cover": "covers/dfbd2c7ba0ba4789aa0c40352b072864-6330dd35c4400aef.jpg",
+    "cover": "covers/dfbd2c7ba0ba4789aa0c40352b072864-75fcf04092faaa28.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "An actress meets a much younger man for lunch in Manhattan. What they mean to each other becomes harder to pin down as the roles in her family begin to shift.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2025",
+    "pages": 208,
+    "language": "English",
+    "publisher": "Fern Press",
+    "metadataSource": {
+      "label": "penguin.com.au",
+      "url": "https://www.penguin.com.au/books/audition-9781911717324"
+    },
+    "form": "Novel",
+    "themes": [
+      "Performance",
+      "Identity",
+      "Family",
+      "Secrets"
+    ],
+    "mood": [
+      "Unsettling",
+      "Spare"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2025",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2025"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "fdaec7abcb8940b999809dc05706a24e",
@@ -181,10 +561,44 @@
     "source": "2025 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
     "note": "",
-    "cover": "covers/fdaec7abcb8940b999809dc05706a24e-ae3fd582fbc8bb4d.jpg",
+    "cover": "covers/fdaec7abcb8940b999809dc05706a24e-4af8c38160ca1562.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "After dropping his daughter at college, a law professor keeps driving west. The detour gives him time to reconsider a promise he once made to himself about his marriage.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2025",
+    "pages": 256,
+    "language": "English",
+    "publisher": "Faber & Faber",
+    "metadataSource": {
+      "label": "guardianbookshop.com",
+      "url": "https://guardianbookshop.com/the-rest-of-our-lives-9780571388554/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Marriage",
+      "Travel",
+      "Family"
+    ],
+    "mood": [
+      "Wry",
+      "Reflective"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2025",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2025"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "6c4138539af94361b1fad9e0609f8d4e",
@@ -196,11 +610,45 @@
     "source": "2025 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2025",
     "note": "",
-    "cover": "covers/6c4138539af94361b1fad9e0609f8d4e-cc94be8294443d71.jpg",
+    "cover": "covers/6c4138539af94361b1fad9e0609f8d4e-cba338bc6fd0b4c4.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In the English countryside, two neighbouring couples prepare for the arrival of their first children. The great freeze of 1962–63 closes in around their very different marriages.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2024",
+    "pages": 384,
+    "language": "English",
+    "publisher": "Sceptre",
+    "metadataSource": {
+      "label": "eden.co.uk",
+      "url": "https://www.eden.co.uk/christian-books/christian-fiction/general-fiction/land-in-winter/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Marriage",
+      "Secrets",
+      "Isolation"
+    ],
+    "mood": [
+      "Atmospheric",
+      "Intimate"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2025",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2025"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "0e006b75f6754d378cf74e6a8c46c386",
@@ -211,8 +659,8 @@
     "category": "award",
     "source": "2024 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
-    "note": "",
-    "cover": "covers/0e006b75f6754d378cf74e6a8c46c386-b57d19e9a4aa4eaa.jpg",
+    "note": "Listen to the shifts in Jim’s speech. Much of the suspense comes from knowing who can hear him at any given moment.",
+    "cover": "covers/0e006b75f6754d378cf74e6a8c46c386-e1c02ee2de7d2e42.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
@@ -222,7 +670,49 @@
         "label": "2025 Pulitzer Prize for Fiction",
         "url": "https://www.pulitzer.org/winners/percival-everett"
       }
-    ]
+    ],
+    "summary": "Learning that he may be sold away from his family, Jim escapes to an island in the Mississippi. Huck Finn joins him there, and Jim takes charge of telling the story of their journey.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2024",
+    "pages": 320,
+    "language": "English",
+    "publisher": "Doubleday",
+    "metadataSource": {
+      "label": "Penguin Random House",
+      "url": "https://assetbucketpublic.7169.prh.com/9780/385/550/369/sales-assets/9780385550369_James%20TG%20241003a.pdf#page=1"
+    },
+    "form": "Novel",
+    "themes": [
+      "Slavery",
+      "Freedom",
+      "Retellings",
+      "Language"
+    ],
+    "mood": [
+      "Wry",
+      "Gripping"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2024",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2024"
+      },
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2025",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/percival-everett"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "04423dc0a53546e4b651e14bbb11506b",
@@ -234,11 +724,45 @@
     "source": "2024 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
     "note": "",
-    "cover": "covers/04423dc0a53546e4b651e14bbb11506b-2b3e18f17993aace.jpg",
+    "cover": "covers/04423dc0a53546e4b651e14bbb11506b-f748ceb79b006edb.jpg",
     "genres": [
       "Literary fiction",
       "Espionage"
-    ]
+    ],
+    "summary": "An American agent infiltrates a group of radical environmentalists in rural France. Messages from a man fascinated by Neanderthals begin to distract her from the assignment.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2024",
+    "pages": 416,
+    "language": "English",
+    "publisher": "Jonathan Cape",
+    "metadataSource": {
+      "label": "Penguin",
+      "url": "https://wp.penguin.co.uk/wp-content/uploads/2024/05/Vintage-2024-Fiction-Catalogue-Jul-Dec.pdf#page=18"
+    },
+    "form": "Novel",
+    "themes": [
+      "Espionage",
+      "Environment",
+      "Deception"
+    ],
+    "mood": [
+      "Wry",
+      "Unsettling"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2024",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2024"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "1f5a6eb2613e4e14b2763c689b524c59",
@@ -250,11 +774,46 @@
     "source": "2024 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
     "note": "",
-    "cover": "covers/1f5a6eb2613e4e14b2763c689b524c59-9e243fbcaf718291.jpg",
+    "cover": "covers/1f5a6eb2613e4e14b2763c689b524c59-5b891eb1f33e3c72.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "A soldier wounded in the First World War returns to his photography studio. Images and memories follow his family across generations as they try to make sense of absence.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 240,
+    "language": "English",
+    "publisher": "Bloomsbury",
+    "metadataSource": {
+      "label": "thenile.co.nz",
+      "url": "https://www.thenile.co.nz/books/anne-michaels/held/9781526659125"
+    },
+    "form": "Novel",
+    "themes": [
+      "War",
+      "Memory",
+      "Grief",
+      "Art"
+    ],
+    "mood": [
+      "Lyrical",
+      "Haunting"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2024",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2024"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "cd05836dbb904562a1a7ad6e99fca836",
@@ -266,11 +825,46 @@
     "source": "2024 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
     "note": "",
-    "cover": "covers/cd05836dbb904562a1a7ad6e99fca836-394b25f6a9dc88ed.jpg",
+    "cover": "covers/cd05836dbb904562a1a7ad6e99fca836-e6c902319bcf8210.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In the Netherlands in 1961, Isabel reluctantly shares her family home with her brother’s girlfriend. Their growing intimacy brings the wartime history of the house into question.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2024",
+    "pages": 272,
+    "language": "English",
+    "publisher": "Penguin",
+    "metadataSource": {
+      "label": "penguin.co.uk",
+      "url": "https://www.penguin.co.uk/books/457728/the-safekeep-by-wouden-yael-van-der/9780241999776"
+    },
+    "form": "Novel",
+    "themes": [
+      "Queer lives",
+      "Desire",
+      "Secrets",
+      "War"
+    ],
+    "mood": [
+      "Atmospheric",
+      "Intimate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2024",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2024"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "e9dda955faed40798fa3811e3d998860",
@@ -282,10 +876,45 @@
     "source": "2024 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2024",
     "note": "",
-    "cover": "covers/e9dda955faed40798fa3811e3d998860-7fefe73dfd9adf40.jpg",
+    "cover": "covers/e9dda955faed40798fa3811e3d998860-66e097bc964bc649.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "A woman retreats to a religious community on the Australian plains. A plague of mice, a visitor and a return from the past disturb the quiet she came to find.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 320,
+    "language": "English",
+    "publisher": "Hodder & Stoughton",
+    "metadataSource": {
+      "label": "foyles.co.uk",
+      "url": "https://www.foyles.co.uk/book/stone-yard-devotional/charlotte-wood/9781399724340"
+    },
+    "form": "Novel",
+    "themes": [
+      "Faith",
+      "Environment",
+      "Retreat",
+      "Memory"
+    ],
+    "mood": [
+      "Contemplative",
+      "Unsettling"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2024",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2024"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "e9afb7d161db4a5e9658cc6fba311b11",
@@ -297,11 +926,45 @@
     "source": "2024 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/jayne-anne-phillips",
     "note": "",
-    "cover": "covers/e9afb7d161db4a5e9658cc6fba311b11-66e1fdd1585cce8b.jpg",
+    "cover": "covers/e9afb7d161db4a5e9658cc6fba311b11-20fbe12dc1658619.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "After the American Civil War, a girl and her mother arrive at an asylum in West Virginia. Inside its walls, the broken threads of a family story begin to come together.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 304,
+    "language": "English",
+    "publisher": "Knopf",
+    "metadataSource": {
+      "label": "penguinrandomhouselibrary.com",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780451493330"
+    },
+    "form": "Novel",
+    "themes": [
+      "War",
+      "Mothers and daughters",
+      "Trauma"
+    ],
+    "mood": [
+      "Haunting",
+      "Atmospheric"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2024",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/jayne-anne-phillips"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "3403ea450cbd4964a4684bcee507f5cd",
@@ -313,11 +976,45 @@
     "source": "2026 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/daniel-kraus",
     "note": "",
-    "cover": "covers/3403ea450cbd4964a4684bcee507f5cd-81ecc7c364bcca51.jpg",
+    "cover": "covers/3403ea450cbd4964a4684bcee507f5cd-3c335f6c4eb5e0cb.jpg",
     "genres": [
       "Historical fiction",
       "Speculative fiction"
-    ]
+    ],
+    "summary": "Five soldiers sent into no man’s land during the First World War find a fallen angel. Getting the wounded creature out of the mud becomes a test of what each man believes.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2025",
+    "pages": 304,
+    "language": "English",
+    "publisher": "Atria Books",
+    "metadataSource": {
+      "label": "scifier.com",
+      "url": "https://scifier.com/angel-down-daniel-kraus-9781668068458/"
+    },
+    "form": "Novel",
+    "themes": [
+      "War",
+      "Faith",
+      "Survival"
+    ],
+    "mood": [
+      "Surreal",
+      "Gripping"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2026",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/daniel-kraus"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "70b30cc4a2014ec3826de85d60360cc2",
@@ -328,12 +1025,48 @@
     "category": "award",
     "source": "2024 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.nobelprize.org/prizes/literature/2024/summary/",
-    "note": "",
-    "cover": "covers/70b30cc4a2014ec3826de85d60360cc2-bb9c516a5c4d6a17.jpg",
+    "note": "Three people tell us what they see in Yeong-hye. The space between their accounts is where this unsettling novel gets its force.",
+    "cover": "covers/70b30cc4a2014ec3826de85d60360cc2-650031eb76f3b328.jpg",
     "genres": [
       "Literary fiction",
       "Fiction in translation"
-    ]
+    ],
+    "summary": "After a disturbing dream, Yeong-hye stops eating meat. Her husband, brother-in-law and sister each try to interpret a decision that grows more radical with time.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2007",
+    "pages": 192,
+    "language": "English",
+    "publisher": "Granta Books",
+    "metadataSource": {
+      "label": "theportobellobookshop.com",
+      "url": "https://www.theportobellobookshop.com/9781846276033"
+    },
+    "form": "Novel",
+    "themes": [
+      "Bodily autonomy",
+      "Family",
+      "Transformation"
+    ],
+    "mood": [
+      "Unsettling",
+      "Surreal"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2024",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2024/summary/"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "Korean",
+    "translator": "Deborah Smith"
   },
   {
     "id": "5db75c4a482846cb8bfc094844ff5b5d",
@@ -345,11 +1078,46 @@
     "source": "2024 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.nobelprize.org/prizes/literature/2024/summary/",
     "note": "",
-    "cover": "covers/5db75c4a482846cb8bfc094844ff5b5d-3b22ed1e34d38536.jpg",
+    "cover": "covers/5db75c4a482846cb8bfc094844ff5b5d-08927b3aaef53066.jpg",
     "genres": [
       "Historical fiction",
       "Fiction in translation"
-    ]
+    ],
+    "summary": "During the 1980 Gwangju uprising, a boy searches for a missing friend. Survivors and the dead bear witness to the violence and to the long years that follow.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2014",
+    "pages": 240,
+    "language": "English",
+    "publisher": "Hogarth",
+    "metadataSource": {
+      "label": "penguinrandomhouselibrary.com",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9781101906743"
+    },
+    "form": "Novel",
+    "themes": [
+      "Political violence",
+      "Grief",
+      "Memory"
+    ],
+    "mood": [
+      "Haunting",
+      "Devastating"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2024",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2024/summary/"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "Korean",
+    "translator": "Deborah Smith"
   },
   {
     "id": "bb0a17d6cdd243b8b848e4b0c057c192",
@@ -365,7 +1133,42 @@
     "genres": [
       "Literary fiction",
       "Fiction in translation"
-    ]
+    ],
+    "summary": "Rain falls on a crumbling Hungarian settlement as word spreads that a man thought dead is coming back. His neighbours have already begun plotting how to get away.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "1985",
+    "pages": 288,
+    "language": "English",
+    "publisher": "New Directions",
+    "metadataSource": {
+      "label": "bookshop.org",
+      "url": "https://bookshop.org/p/books/satantango-laszlo-krasznahorkai/010d0b98d44b2d9f?ean=9780811220897"
+    },
+    "form": "Novel",
+    "themes": [
+      "Power",
+      "Community",
+      "Deception"
+    ],
+    "mood": [
+      "Bleak",
+      "Darkly funny"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2025",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2025/summary/"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "Hungarian",
+    "translator": "George Szirtes"
   },
   {
     "id": "bc043782e308434b92d8ed6118cb5046",
@@ -377,11 +1180,46 @@
     "source": "2025 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.nobelprize.org/prizes/literature/2025/summary/",
     "note": "",
-    "cover": "covers/bc043782e308434b92d8ed6118cb5046-3210173f16b409af.jpg",
+    "cover": "covers/bc043782e308434b92d8ed6118cb5046-1d9cfbd9e6031e29.jpg",
     "genres": [
       "Literary fiction",
       "Fiction in translation"
-    ]
+    ],
+    "summary": "A travelling circus arrives in a small Hungarian town with a stuffed whale. Crowds gather, rumours spread and the town’s fragile social order begins to unravel.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "1989",
+    "pages": 320,
+    "language": "English",
+    "publisher": "New Directions",
+    "metadataSource": {
+      "label": "bookshop.org",
+      "url": "https://bookshop.org/p/books/the-melancholy-of-resistance-l-szl-krasznahorkai/e4ca4e62e655fa9d?ean=9780811215046"
+    },
+    "form": "Novel",
+    "themes": [
+      "Power",
+      "Community",
+      "Political violence"
+    ],
+    "mood": [
+      "Surreal",
+      "Unsettling"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2025",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2025/summary/"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "Hungarian",
+    "translator": "George Szirtes"
   },
   {
     "id": "afd3a905437546468a25067579ac9d0f",
@@ -393,11 +1231,46 @@
     "source": "2026 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.svenskaakademien.se/nobelpriset/2026",
     "note": "",
-    "cover": "covers/afd3a905437546468a25067579ac9d0f-b6a050a82697d858.jpg",
+    "cover": "covers/afd3a905437546468a25067579ac9d0f-c137dcc135c25f66.jpg",
     "genres": [
       "Poetry",
       "Verse novels"
-    ]
+    ],
+    "summary": "Geryon, a red-winged boy with a camera, falls for the charismatic Herakles. A figure from Greek myth grows up, travels and tries to see himself through his own lens.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "1998",
+    "pages": 160,
+    "language": "English",
+    "publisher": "Vintage",
+    "metadataSource": {
+      "label": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/24642/autobiography-of-red-by-anne-carson/9780375701290/"
+    },
+    "form": "Verse novel",
+    "themes": [
+      "Retellings",
+      "Queer lives",
+      "Art",
+      "Desire"
+    ],
+    "mood": [
+      "Lyrical",
+      "Playful"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2026",
+        "result": "Laureate",
+        "url": "https://www.svenskaakademien.se/nobelpriset/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "5a9184a1d31849f1ae9b7df18e7786f8",
@@ -409,10 +1282,44 @@
     "source": "2026 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.svenskaakademien.se/nobelpriset/2026",
     "note": "",
-    "cover": "covers/5a9184a1d31849f1ae9b7df18e7786f8-0463e05dda986924.jpg",
+    "cover": "covers/5a9184a1d31849f1ae9b7df18e7786f8-25f1c6d65d1c3c4a.jpg",
     "genres": [
       "Poetry"
-    ]
+    ],
+    "summary": "A wife revisits her marriage to a beautiful, unfaithful man in twenty-nine poetic tangos. Fragments of Keats keep intruding on her attempts to explain his hold on her.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2001",
+    "pages": 160,
+    "language": "English",
+    "publisher": "Vintage",
+    "metadataSource": {
+      "label": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/24647/the-beauty-of-the-husband-by-anne-carson/9780375707575/"
+    },
+    "form": "Poetry",
+    "themes": [
+      "Marriage",
+      "Desire",
+      "Betrayal"
+    ],
+    "mood": [
+      "Lyrical",
+      "Wry"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2026",
+        "result": "Laureate",
+        "url": "https://www.svenskaakademien.se/nobelpriset/2026"
+      }
+    ],
+    "addedAt": "2026-12-30T15:58:22+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "c3150f76ac894eaea8c06f1999522ac6",
@@ -424,11 +1331,45 @@
     "source": "2023 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2023",
     "note": "Winner of the 2023 Booker Prize.",
-    "cover": "covers/c3150f76ac894eaea8c06f1999522ac6-1b793b0b117ee498.jpg",
+    "cover": "covers/c3150f76ac894eaea8c06f1999522ac6-2934a3fa35e29538.jpg",
     "genres": [
       "Literary fiction",
       "Dystopian fiction"
-    ]
+    ],
+    "summary": "Two officers come to Eilish Stack’s door in Dublin looking for her husband, a trade unionist. As the state tightens its grip, keeping her children safe becomes a series of impossible choices.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 320,
+    "language": "English",
+    "publisher": "Oneworld",
+    "metadataSource": {
+      "label": "bloomsbury.com",
+      "url": "https://www.bloomsbury.com/au/prophet-song-9780861546459/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Authoritarianism",
+      "Family",
+      "Survival"
+    ],
+    "mood": [
+      "Gripping",
+      "Bleak"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2023",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2023"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "39d2dec07dac48e591b68b7523804897",
@@ -443,7 +1384,41 @@
     "cover": "covers/39d2dec07dac48e591b68b7523804897-31bc831cc91a3dc3.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "A woman moves to a remote northern town to care for her brother. When the animals begin to sicken, the neighbours turn their attention to the stranger in their midst.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 208,
+    "language": "English",
+    "publisher": "Granta Books",
+    "metadataSource": {
+      "label": "granta.com",
+      "url": "https://granta.com/products/study-for-obedience/?binding=hardback&isbn=9781783789931"
+    },
+    "form": "Novel",
+    "themes": [
+      "Belonging",
+      "Isolation",
+      "Power"
+    ],
+    "mood": [
+      "Unsettling",
+      "Atmospheric"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2023",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2023"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "980ded382508475c83d594a4b0e2ed98",
@@ -459,7 +1434,42 @@
     "genres": [
       "Literary fiction",
       "Short stories"
-    ]
+    ],
+    "summary": "A Jamaican family settles in Miami and tries to stay afloat through storms, recession and rivalry between two sons. Each linked story lets another version of the family surface.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2022",
+    "pages": 272,
+    "language": "English",
+    "publisher": "MCD / Farrar, Straus and Giroux",
+    "metadataSource": {
+      "label": "bookbrowse.com",
+      "url": "https://www.bookbrowse.com/more_info/index.cfm?book_number=4509"
+    },
+    "form": "Linked stories",
+    "themes": [
+      "Migration",
+      "Family",
+      "Belonging",
+      "Class"
+    ],
+    "mood": [
+      "Wry",
+      "Intimate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2023",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2023"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "62d5cd8ea14e4726acc3c6207aee9bc5",
@@ -475,7 +1485,41 @@
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "For generations, families of different backgrounds have made a home on an island off the coast of Maine. A mainland teacher’s arrival puts their independence at risk.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 221,
+    "language": "English",
+    "publisher": "W. W. Norton & Company",
+    "metadataSource": {
+      "label": "catalog.spokanelibrary.org",
+      "url": "https://catalog.spokanelibrary.org/catalog/Record/d03a827d-016a-44eb-a985-1e3614349e86"
+    },
+    "form": "Novel",
+    "themes": [
+      "Community",
+      "Displacement",
+      "Racism"
+    ],
+    "mood": [
+      "Lyrical",
+      "Melancholy"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2023",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2023"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "daf070e481054645a254efeff234bb5f",
@@ -486,12 +1530,48 @@
     "category": "award",
     "source": "2023 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2023",
-    "note": "",
-    "cover": "covers/daf070e481054645a254efeff234bb5f-4cd171a6b2fbf119.jpg",
+    "note": "The rhythm of a squash rally gives this quiet story of grief its pulse. You can almost hear the pause before the next shot.",
+    "cover": "covers/daf070e481054645a254efeff234bb5f-3c7e510de8d7d9a8.jpg",
     "genres": [
       "Literary fiction",
       "Coming-of-age fiction"
-    ]
+    ],
+    "summary": "After their mother dies, Gopi and her sisters start training at the local squash courts with their father. Eleven-year-old Gopi begins to hear a whole world in the sound of a ball hitting a wall.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 176,
+    "language": "English",
+    "publisher": "Picador",
+    "metadataSource": {
+      "label": "Pan Macmillan",
+      "url": "https://assets-eu-01.kc-usercontent.com/d554c971-bcd0-014b-bb17-d2b96b437da4/957b104b-eb30-4744-b7a3-289f15ca10a0/2023%20Pan%20Macmillan%20SPRING%20Catalogue%202023.pdf#page=118"
+    },
+    "form": "Novel",
+    "themes": [
+      "Grief",
+      "Sisters",
+      "Sport",
+      "Family"
+    ],
+    "mood": [
+      "Spare",
+      "Tender"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2023",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2023"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "2dc251b63fff495f82739de8d4cf1d67",
@@ -503,11 +1583,45 @@
     "source": "2023 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2023",
     "note": "",
-    "cover": "covers/2dc251b63fff495f82739de8d4cf1d67-b776c8fc26ae76aa.jpg",
+    "cover": "covers/2dc251b63fff495f82739de8d4cf1d67-2dad5946f8e37047.jpg",
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "An Irish car dealership is failing, and the Barnes family are pulling in four different directions. Each has a theory about when their troubles really began.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2023",
+    "pages": 656,
+    "language": "English",
+    "publisher": "Hamish Hamilton",
+    "metadataSource": {
+      "label": "griffinbooksonline.co.uk",
+      "url": "https://www.griffinbooksonline.co.uk/products/the-bee-sting"
+    },
+    "form": "Novel",
+    "themes": [
+      "Family",
+      "Secrets",
+      "Class"
+    ],
+    "mood": [
+      "Darkly funny",
+      "Expansive"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2023",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2023"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "97edf8c874104ae5bab21e60863dbd59",
@@ -523,7 +1637,42 @@
     "genres": [
       "Literary fiction",
       "Magical realism"
-    ]
+    ],
+    "summary": "War photographer Maali Almeida wakes up dead in Colombo. He has seven moons to get a hidden cache of photographs into the hands of the people he loves.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2022",
+    "pages": 400,
+    "language": "English",
+    "publisher": "Sort of Books",
+    "metadataSource": {
+      "label": "harryhartog.com.au",
+      "url": "https://www.harryhartog.com.au/products/the-seven-moons-of-maali-almeida-shehan-karunatilaka-9781914502064"
+    },
+    "form": "Novel",
+    "themes": [
+      "War",
+      "Political violence",
+      "Queer lives",
+      "Afterlife"
+    ],
+    "mood": [
+      "Darkly funny",
+      "Gripping"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "585fce9c8d7d427ebd078ae4f75d9437",
@@ -535,11 +1684,45 @@
     "source": "2022 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2022",
     "note": "",
-    "cover": "covers/585fce9c8d7d427ebd078ae4f75d9437-dc463d15d49bf189.jpg",
+    "cover": "covers/585fce9c8d7d427ebd078ae4f75d9437-97815ddb1f724839.jpg",
     "genres": [
       "Literary fiction",
       "Satire"
-    ]
+    ],
+    "summary": "In the animal nation of Jidada, a long-ruling horse is finally overthrown. The citizens’ hopes for a fresh start collide with the ambitions of the generals who took his place.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2022",
+    "pages": 416,
+    "language": "English",
+    "publisher": "Viking",
+    "metadataSource": {
+      "label": "odysseybks.com",
+      "url": "https://odysseybks.com/book/9780525561132"
+    },
+    "form": "Novel",
+    "themes": [
+      "Authoritarianism",
+      "Power",
+      "Political violence"
+    ],
+    "mood": [
+      "Satirical",
+      "Absurd"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "5691463e0fa94aa0a8243e2267b8f528",
@@ -550,12 +1733,47 @@
     "category": "award",
     "source": "2022 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2022",
-    "note": "",
+    "note": "Everett gives his detectives impeccable comic timing. The laughter catches in your throat as the case widens.",
     "cover": "covers/5691463e0fa94aa0a8243e2267b8f528-2c5546faec38c372.jpg",
     "genres": [
       "Literary fiction",
       "Satire"
-    ]
+    ],
+    "summary": "Two investigators arrive in Money, Mississippi, where a string of murders has left them with an impossible clue. The same dead man keeps turning up at different crime scenes.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 334,
+    "language": "English",
+    "publisher": "Influx Press",
+    "metadataSource": {
+      "label": "aanwinsten.ubn.ru.nl",
+      "url": "https://aanwinsten.ubn.ru.nl/index.php?class_id=99&lng=en&m=12&y=2022"
+    },
+    "form": "Novel",
+    "themes": [
+      "Racism",
+      "Political violence",
+      "Justice"
+    ],
+    "mood": [
+      "Darkly funny",
+      "Gripping"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "1348b96a5a184a1c867b46a8a39ea8a7",
@@ -571,7 +1789,41 @@
     "genres": [
       "Literary fiction",
       "Fantasy"
-    ]
+    ],
+    "summary": "A boy trades a pair of old pyjamas and a lamb’s shoulder blade to a wandering rag-and-bone man. The exchange unsettles the boundaries between his comics, his house and the world outside.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 160,
+    "language": "English",
+    "publisher": "Fourth Estate",
+    "metadataSource": {
+      "label": "bluebookballoon.blogspot.com",
+      "url": "https://bluebookballoon.blogspot.com/2022/09/review-treacle-walker-by-alan-garner.html"
+    },
+    "form": "Novella",
+    "themes": [
+      "Childhood",
+      "Folklore",
+      "Time"
+    ],
+    "mood": [
+      "Strange",
+      "Playful"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "f8a7e163bbf94c1fa18cd888f180a972",
@@ -582,12 +1834,47 @@
     "category": "award",
     "source": "2022 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2022",
-    "note": "",
+    "note": "A short read worth taking slowly. Notice how much Keegan lets us learn about the town from one man’s delivery route.",
     "cover": "covers/f8a7e163bbf94c1fa18cd888f180a972-d668ec89e058b3f8.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In the run-up to Christmas in 1985, a coal merchant makes a delivery to the local convent. What he finds there forces him to weigh his duties to his family and his neighbours.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 128,
+    "language": "English",
+    "publisher": "Grove Press",
+    "metadataSource": {
+      "label": "raincoastgroup.com",
+      "url": "https://www.raincoastgroup.com/item/9780802158741"
+    },
+    "form": "Novella",
+    "themes": [
+      "Conscience",
+      "Faith",
+      "Community"
+    ],
+    "mood": [
+      "Spare",
+      "Tender"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "a6b7e813757e4645b0f11ab87e15a282",
@@ -599,11 +1886,45 @@
     "source": "2022 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2022",
     "note": "",
-    "cover": "covers/a6b7e813757e4645b0f11ab87e15a282-a59e7f9d7f4f7c65.jpg",
+    "cover": "covers/a6b7e813757e4645b0f11ab87e15a282-06b35fe34b26b416.jpg",
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "Newly widowed, Lucy Barton agrees to accompany her first husband on a trip to Maine. A family discovery gives her fresh cause to wonder how well she ever knew him.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 256,
+    "language": "English",
+    "publisher": "Random House",
+    "metadataSource": {
+      "label": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/534452/oh-william-by-elizabeth-strout/9780812989434/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Marriage",
+      "Secrets",
+      "Grief"
+    ],
+    "mood": [
+      "Wry",
+      "Intimate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "ba9d84542d124f088be488e4dc8e3d47",
@@ -619,7 +1940,42 @@
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "A dying woman asks that the Black woman who works for her family be given the house she lives in. Four funerals mark the passing years as the family find reasons to delay.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 304,
+    "language": "English",
+    "publisher": "Chatto & Windus",
+    "metadataSource": {
+      "label": "toppingbooks.co.uk",
+      "url": "https://www.toppingbooks.co.uk/books/damon-galgut/the-promise/9781784744069/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Family",
+      "Racism",
+      "Inheritance",
+      "Power"
+    ],
+    "mood": [
+      "Wry",
+      "Bleak"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2021",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2021"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "fb81c70d84f04814953d809269b808ee",
@@ -631,10 +1987,44 @@
     "source": "2021 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2021",
     "note": "",
-    "cover": "covers/fb81c70d84f04814953d809269b808ee-795d6809452d5772.jpg",
+    "cover": "covers/fb81c70d84f04814953d809269b808ee-9abcbed0fd8483f4.jpg",
     "genres": [
       "Literary fiction"
-    ]
+    ],
+    "summary": "A phone call sends Krishan north by train to a funeral in Sri Lanka. On the journey he revisits a lost love and the traces the civil war left on those around him.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 304,
+    "language": "English",
+    "publisher": "Granta Books",
+    "metadataSource": {
+      "label": "granta.com",
+      "url": "https://granta.com/products/a-passage-north/?binding=hardback&isbn=9781783786947"
+    },
+    "form": "Novel",
+    "themes": [
+      "War",
+      "Memory",
+      "Grief"
+    ],
+    "mood": [
+      "Contemplative",
+      "Melancholy"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2021",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2021"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "519a6da6e5e842bbbf6a558cfb592cc4",
@@ -650,7 +2040,41 @@
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "A woman famous for her posts online travels the world speaking about the internet. An urgent message from her sister draws her into the intimate rhythms of caring for a baby.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 224,
+    "language": "English",
+    "publisher": "Bloomsbury",
+    "metadataSource": {
+      "label": "stanfords.co.uk",
+      "url": "https://www.stanfords.co.uk/no-one-is-talking-about-9781526629760"
+    },
+    "form": "Novel",
+    "themes": [
+      "Technology",
+      "Family",
+      "Grief"
+    ],
+    "mood": [
+      "Wry",
+      "Tender"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2021",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2021"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "9bbb892f7a25409aa4f9b871b3f4ee63",
@@ -662,11 +2086,45 @@
     "source": "2021 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2021",
     "note": "",
-    "cover": "covers/9bbb892f7a25409aa4f9b871b3f4ee63-bae7005b13fcdcc7.jpg",
+    "cover": "covers/9bbb892f7a25409aa4f9b871b3f4ee63-5d9b3e4fd28f1d9b.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In 1950s Cardiff, a Somali sailor is accused of murdering a shopkeeper. Mahmood Mattan is sure his innocence will become clear, even as the case closes around him.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 384,
+    "language": "English",
+    "publisher": "Viking",
+    "metadataSource": {
+      "label": "toppingbooks.co.uk",
+      "url": "https://www.toppingbooks.co.uk/books/nadifa-mohamed/the-fortune-men/9780241466940/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Racism",
+      "Justice",
+      "Migration"
+    ],
+    "mood": [
+      "Gripping",
+      "Devastating"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2021",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2021"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "9fc2b51ce4694b279dc9dc2b89d7aad5",
@@ -678,11 +2136,46 @@
     "source": "2021 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2021",
     "note": "",
-    "cover": "covers/9fc2b51ce4694b279dc9dc2b89d7aad5-ac58ba91653ba2c9.jpg",
+    "cover": "covers/9fc2b51ce4694b279dc9dc2b89d7aad5-16c9cbb35b418d71.jpg",
     "genres": [
       "Literary fiction",
       "Science fiction"
-    ]
+    ],
+    "summary": "A widowed astrobiologist invents distant planets for his son, who is distraught about life on Earth. An experimental treatment offers the boy a strange connection to his mother.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 288,
+    "language": "English",
+    "publisher": "Hutchinson Heinemann",
+    "metadataSource": {
+      "label": "toppingbooks.co.uk",
+      "url": "https://www.toppingbooks.co.uk/books/richard-powers/bewilderment/9781785152634/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Environment",
+      "Grief",
+      "Parenthood",
+      "Science"
+    ],
+    "mood": [
+      "Tender",
+      "Unsettling"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2021",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2021"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "b2f2426abc1147a08d68fa062d3dad59",
@@ -693,12 +2186,48 @@
     "category": "award",
     "source": "2021 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2021",
-    "note": "",
-    "cover": "covers/b2f2426abc1147a08d68fa062d3dad59-f08b8d25362a8856.jpg",
+    "note": "Read for the pleasure of following two women a lifetime apart, each making a career out of stepping into danger.",
+    "cover": "covers/b2f2426abc1147a08d68fa062d3dad59-ecb5ac365a156303.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "A pilot disappears on an attempt to fly around the world over both poles. Decades later, the actress cast to play her begins a search of her own.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 608,
+    "language": "English",
+    "publisher": "Doubleday",
+    "metadataSource": {
+      "label": "worldofbooks.com",
+      "url": "https://www.worldofbooks.com/products/great-circle-book-maggie-shipstead-9780857526809"
+    },
+    "form": "Novel",
+    "themes": [
+      "Adventure",
+      "Freedom",
+      "Performance",
+      "Disappearance"
+    ],
+    "mood": [
+      "Expansive",
+      "Gripping"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2021",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2021"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "234944d41d2346a6888b4294bf64b604",
@@ -715,7 +2244,42 @@
       "Literary fiction",
       "Coming-of-age fiction",
       "LGBTQ+ fiction"
-    ]
+    ],
+    "summary": "Growing up in and around Glasgow in the 1980s, Shuggie tries to care for his mother as her drinking worsens. Outside the house, other children are quick to notice his difference.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2020",
+    "pages": 448,
+    "language": "English",
+    "publisher": "Picador",
+    "metadataSource": {
+      "label": "uk.bookshop.org",
+      "url": "https://uk.bookshop.org/p/books/shuggie-bain-douglas-stuart/112f2e579a75f966?ean=9781529019278"
+    },
+    "form": "Novel",
+    "themes": [
+      "Addiction",
+      "Childhood",
+      "Queer lives",
+      "Class"
+    ],
+    "mood": [
+      "Tender",
+      "Devastating"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2020",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2020"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "fbb2e1dadd1a46b38365b7858df12dd0",
@@ -727,11 +2291,45 @@
     "source": "2020 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2020",
     "note": "",
-    "cover": "covers/fbb2e1dadd1a46b38365b7858df12dd0-140539d06894c7ed.jpg",
+    "cover": "covers/fbb2e1dadd1a46b38365b7858df12dd0-1054c0d2bdbb2be6.jpg",
     "genres": [
       "Literary fiction",
       "Dystopian fiction"
-    ]
+    ],
+    "summary": "To save her daughter from the polluted air of the City, Bea joins an experiment in wilderness living. The girl flourishes in a place her mother struggles to call home.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2020",
+    "pages": 416,
+    "language": "English",
+    "publisher": "Oneworld",
+    "metadataSource": {
+      "label": "booktopia.com.au",
+      "url": "https://www.booktopia.com.au/the-new-wilderness-diane-cook/book/9781786078216.html"
+    },
+    "form": "Novel",
+    "themes": [
+      "Environment",
+      "Survival",
+      "Mothers and daughters"
+    ],
+    "mood": [
+      "Unsettling",
+      "Atmospheric"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2020",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2020"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "ab0f90ea5ba74986aa477244c2968497",
@@ -743,11 +2341,45 @@
     "source": "2020 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2020",
     "note": "",
-    "cover": "covers/ab0f90ea5ba74986aa477244c2968497-e2880a4e78160d8d.jpg",
+    "cover": "covers/ab0f90ea5ba74986aa477244c2968497-859dda5ea35f1e42.jpg",
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "In post-independence Zimbabwe, Tambu is looking for work and a way back to the life she once expected. A job in tourism leads her to see her home village as a commodity.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2018",
+    "pages": 384,
+    "language": "English",
+    "publisher": "Faber & Faber",
+    "metadataSource": {
+      "label": "allenandunwin.com",
+      "url": "https://www.allenandunwin.com/browse/book/Tsitsi-Dangarembga-This-Mournable-Body-9780571355525"
+    },
+    "form": "Novel",
+    "themes": [
+      "Class",
+      "Ambition",
+      "Colonialism"
+    ],
+    "mood": [
+      "Wry",
+      "Bleak"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2020",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2020"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "4bebd065173240c3817a7f55042b83cf",
@@ -763,7 +2395,41 @@
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "As her mother’s memory falters, Antara finds herself caring for the woman whose choices shaped her difficult childhood. The two have never agreed on what happened.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 240,
+    "language": "English",
+    "publisher": "Penguin",
+    "metadataSource": {
+      "label": "penguin.com.au",
+      "url": "https://www.penguin.com.au/books/burnt-sugar-9780241989142"
+    },
+    "form": "Novel",
+    "themes": [
+      "Mothers and daughters",
+      "Memory",
+      "Art"
+    ],
+    "mood": [
+      "Intimate",
+      "Unsettling"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2020",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2020"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "5ab28fbe58174cbf83a52cf14f33504b",
@@ -779,7 +2445,41 @@
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "When Italy invades Ethiopia in 1935, Hirut goes to war alongside the family she serves. A soldier’s resemblance to the exiled emperor gives her a new role in the resistance.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 448,
+    "language": "English",
+    "publisher": "Canongate Books",
+    "metadataSource": {
+      "label": "books.google.com",
+      "url": "https://books.google.com/books/about/The_Shadow_King.html?id=rLDryAEACAAJ"
+    },
+    "form": "Novel",
+    "themes": [
+      "War",
+      "Colonialism",
+      "Resistance"
+    ],
+    "mood": [
+      "Lyrical",
+      "Expansive"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2020",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2020"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "67066d362be14485a2b13940640ef1fc",
@@ -791,12 +2491,47 @@
     "source": "2020 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2020",
     "note": "",
-    "cover": "covers/67066d362be14485a2b13940640ef1fc-5ed7fc471776a60b.jpg",
+    "cover": "covers/67066d362be14485a2b13940640ef1fc-f5d8979d75c34b79.jpg",
     "genres": [
       "Literary fiction",
       "Contemporary fiction",
       "LGBTQ+ fiction"
-    ]
+    ],
+    "summary": "Over a summer weekend, Wallace weighs whether to leave his biochemistry programme. An encounter with a friend unsettles the distance he keeps between himself and his mostly white classmates.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2020",
+    "pages": 336,
+    "language": "English",
+    "publisher": "Daunt Books",
+    "metadataSource": {
+      "label": "books.google.com",
+      "url": "https://books.google.com/books/about/Real_Life.html?id=KAomzAEACAAJ"
+    },
+    "form": "Novel",
+    "themes": [
+      "Academia",
+      "Queer lives",
+      "Racism",
+      "Desire"
+    ],
+    "mood": [
+      "Intimate",
+      "Unsettling"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2020",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2020"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "559bc6c001cb408eb8e8423e701d2f91",
@@ -808,11 +2543,45 @@
     "source": "2019 Booker Prize shortlist",
     "sourceUrl": "https://thebookerprizes.com/the-booker-library/prize-years/2019",
     "note": "Joint winner of the 2019 Booker Prize.",
-    "cover": "covers/559bc6c001cb408eb8e8423e701d2f91-583d9e059538bbe4.jpg",
+    "cover": "covers/559bc6c001cb408eb8e8423e701d2f91-fffd901fa5b1a766.jpg",
     "genres": [
       "Literary fiction",
       "Dystopian fiction"
-    ]
+    ],
+    "summary": "An aunt entrusted with Gilead’s secrets, a girl raised within its borders and a teenager in Canada give three accounts of a regime approaching a crisis.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 432,
+    "language": "English",
+    "publisher": "Chatto & Windus",
+    "metadataSource": {
+      "label": "touchebooks.com",
+      "url": "https://touchebooks.com/the-testaments-the-sequel-to-the-handmaids-tale-margaret-atwood-3/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Authoritarianism",
+      "Resistance",
+      "Secrets"
+    ],
+    "mood": [
+      "Gripping",
+      "Darkly funny"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2019",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2019"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "1185fe6ad13345b99f733d13dceebcc0",
@@ -829,7 +2598,42 @@
       "Literary fiction",
       "Contemporary fiction",
       "LGBTQ+ fiction"
-    ]
+    ],
+    "summary": "A playwright’s opening night in London is one meeting point in a web of twelve lives. Friends, lovers and relatives tell overlapping stories of being Black and British across generations.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 452,
+    "language": "English",
+    "publisher": "Hamish Hamilton",
+    "metadataSource": {
+      "label": "bibliotheek.nl",
+      "url": "https://www.bibliotheek.nl/catalogus/titel.425804259.html/girl--woman--other/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Queer lives",
+      "Friendship",
+      "Identity",
+      "Family"
+    ],
+    "mood": [
+      "Expansive",
+      "Playful"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2019",
+        "result": "Winner",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2019"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "3b966d65a88f489c988e75e26a930a89",
@@ -845,7 +2649,41 @@
     "genres": [
       "Literary fiction",
       "Contemporary fiction"
-    ]
+    ],
+    "summary": "An Ohio mother bakes pies to sell and thinks about her children, old songs, illness and the news. A mountain lion searching for her cubs occasionally breaks into the flow of thought.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 1030,
+    "language": "English",
+    "publisher": "Galley Beggar Press",
+    "metadataSource": {
+      "label": "books.google.com",
+      "url": "https://books.google.com/books/about/Ducks_Newburyport.html?hl=en&id=XvM6wQEACAAJ&output=html_text"
+    },
+    "form": "Novel",
+    "themes": [
+      "Parenthood",
+      "Anxiety",
+      "Environment"
+    ],
+    "mood": [
+      "Wry",
+      "Expansive"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2019",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2019"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "09409c90063e4fefb341ad45af3dd6ad",
@@ -861,7 +2699,42 @@
     "genres": [
       "Literary fiction",
       "Magical realism"
-    ]
+    ],
+    "summary": "A poultry farmer falls in love with a woman whose family finds him unworthy. His guardian spirit tells the story of the journey he makes to Cyprus to change his prospects.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 528,
+    "language": "English",
+    "publisher": "Little, Brown",
+    "metadataSource": {
+      "label": "foyles.co.uk",
+      "url": "https://www.foyles.co.uk/book/an-orchestra-of-minorities/chigozie-obioma/9781408710807"
+    },
+    "form": "Novel",
+    "themes": [
+      "Love",
+      "Migration",
+      "Folklore",
+      "Class"
+    ],
+    "mood": [
+      "Lyrical",
+      "Tragic"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2019",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2019"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "e08f069ca7374444ac85476b8e2a0ac0",
@@ -877,7 +2750,41 @@
     "genres": [
       "Literary fiction",
       "Satire"
-    ]
+    ],
+    "summary": "A travelling salesman raised on television sets off across America to woo a talk-show host. The novelist inventing his quest has family troubles of his own.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 416,
+    "language": "English",
+    "publisher": "Jonathan Cape",
+    "metadataSource": {
+      "label": "litintranslation.com",
+      "url": "https://litintranslation.com/books/salman-rushdie--quichotte"
+    },
+    "form": "Novel",
+    "themes": [
+      "Retellings",
+      "Travel",
+      "Technology"
+    ],
+    "mood": [
+      "Satirical",
+      "Playful"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2019",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2019"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "7d645009d2d949a2b12203611dc660d2",
@@ -893,7 +2800,41 @@
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In the minutes after her murder, Tequila Leila remembers her life through tastes and smells. Across Istanbul, the five friends she chose as family are looking for her.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 312,
+    "language": "English",
+    "publisher": "Viking",
+    "metadataSource": {
+      "label": "abebooks.com",
+      "url": "https://www.abebooks.com/9780241293867/Minutes-Seconds-Strange-MINT-DOUBLE-0241293863/plp"
+    },
+    "form": "Novel",
+    "themes": [
+      "Friendship",
+      "Memory",
+      "Violence"
+    ],
+    "mood": [
+      "Lyrical",
+      "Tender"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Booker Prize",
+        "year": "2019",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2019"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "e888b4553c8a4f20bbdfc260ed2f31e9",
@@ -905,7 +2846,7 @@
     "source": "2023 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/hernan-diaz",
     "note": "Co-winner of the 2023 Pulitzer Prize for Fiction.",
-    "cover": "covers/e888b4553c8a4f20bbdfc260ed2f31e9-c548d4fd7a4ae97f.jpg",
+    "cover": "covers/e888b4553c8a4f20bbdfc260ed2f31e9-0f2f02e8fadd6c2d.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
@@ -915,7 +2856,48 @@
         "label": "2022 Booker Prize longlist",
         "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
       }
-    ]
+    ],
+    "summary": "A novel, a financier’s memoir, a writer’s recollections and a private journal tell competing stories about a Wall Street fortune and the marriage behind it.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2022",
+    "pages": 416,
+    "language": "English",
+    "publisher": "Riverhead Books",
+    "metadataSource": {
+      "label": "penguinrandomhouseretail.com",
+      "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780593420317"
+    },
+    "form": "Novel",
+    "themes": [
+      "Wealth",
+      "Marriage",
+      "Power",
+      "Deception"
+    ],
+    "mood": [
+      "Wry",
+      "Intricate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2023",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/hernan-diaz"
+      },
+      {
+        "name": "Booker Prize",
+        "year": "2022",
+        "result": "Longlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2022"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "5fbe0a62a3ad4740842320abc4905eb4",
@@ -927,11 +2909,46 @@
     "source": "2023 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/barbara-kingsolver",
     "note": "Co-winner of the 2023 Pulitzer Prize for Fiction.",
-    "cover": "covers/5fbe0a62a3ad4740842320abc4905eb4-4b80c66112a7935a.jpg",
+    "cover": "covers/5fbe0a62a3ad4740842320abc4905eb4-0ad9e4f974bd5d0d.jpg",
     "genres": [
       "Literary fiction",
       "Coming-of-age fiction"
-    ]
+    ],
+    "summary": "Born in a trailer in the mountains of Virginia, Demon tells his own story of foster homes, football and the opioid crisis. Dickens’s David Copperfield finds a new home in Appalachia.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2022",
+    "pages": 560,
+    "language": "English",
+    "publisher": "Harper",
+    "metadataSource": {
+      "label": "target.com",
+      "url": "https://www.target.com/p/-/A-86081999"
+    },
+    "form": "Novel",
+    "themes": [
+      "Retellings",
+      "Addiction",
+      "Childhood",
+      "Class"
+    ],
+    "mood": [
+      "Wry",
+      "Gripping"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2023",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/barbara-kingsolver"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "d764df229a7c493aa7a4f1a8d422b95b",
@@ -943,12 +2960,46 @@
     "source": "2022 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/joshua-cohen",
     "note": "",
-    "cover": "covers/d764df229a7c493aa7a4f1a8d422b95b-d6682062f08e97e6.jpg",
+    "cover": "covers/d764df229a7c493aa7a4f1a8d422b95b-a66d6e42ab9868a6.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction",
       "Satire"
-    ]
+    ],
+    "summary": "At a small American college in 1959, historian Ruben Blum is asked to assess a visiting Israeli scholar. The candidate arrives with his entire family in tow.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2021",
+    "pages": 248,
+    "language": "English",
+    "publisher": "New York Review Books",
+    "metadataSource": {
+      "label": "prhinternationalsales.com",
+      "url": "https://prhinternationalsales.com/book/?isbn=9781681376073"
+    },
+    "form": "Novel",
+    "themes": [
+      "Academia",
+      "Identity",
+      "History"
+    ],
+    "mood": [
+      "Satirical",
+      "Absurd"
+    ],
+    "pace": "Brisk",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2022",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/joshua-cohen"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "2434d41f764a4a8bbbf9ab7c17222223",
@@ -964,7 +3015,41 @@
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "In 1950s North Dakota, a night watchman studies a congressional proposal that threatens his tribe’s treaty rights. His niece heads to Minneapolis in search of her missing sister.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2020",
+    "pages": 464,
+    "language": "English",
+    "publisher": "Harper",
+    "metadataSource": {
+      "label": "bookshop.org",
+      "url": "https://bookshop.org/p/books/the-night-watchman-a-novel-louise-erdrich/ead0ff251a87ebd9?ean=9780062671189"
+    },
+    "form": "Novel",
+    "themes": [
+      "Community",
+      "Resistance",
+      "Disappearance"
+    ],
+    "mood": [
+      "Expansive",
+      "Tender"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2021",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/louise-erdrich"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "d35c11fbfa1c4d25970d769962ca97c5",
@@ -976,11 +3061,47 @@
     "source": "2020 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/colson-whitehead",
     "note": "",
-    "cover": "covers/d35c11fbfa1c4d25970d769962ca97c5-8ee0cedb9d683d71.jpg",
+    "cover": "covers/d35c11fbfa1c4d25970d769962ca97c5-60fefe1b772b6339.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "An unexpected ride lands Elwood Curtis in a Florida reform school in the 1960s. His new friend Turner has very different ideas about how to survive the brutality inside.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019",
+    "pages": 224,
+    "language": "English",
+    "publisher": "Doubleday",
+    "metadataSource": {
+      "label": "penguinrandomhouselibrary.com",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780385537070"
+    },
+    "form": "Novel",
+    "themes": [
+      "Racism",
+      "Justice",
+      "Friendship"
+    ],
+    "mood": [
+      "Spare",
+      "Devastating"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2020",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/colson-whitehead"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English",
+    "translator": "",
+    "editorPick": false
   },
   {
     "id": "c5210aa161064981a7c6edc3fce8c5fa",
@@ -991,8 +3112,8 @@
     "category": "award",
     "source": "2019 Pulitzer Prize for Fiction",
     "sourceUrl": "https://www.pulitzer.org/winners/richard-powers",
-    "note": "",
-    "cover": "covers/c5210aa161064981a7c6edc3fce8c5fa-8353ebf5b3d006d6.jpg",
+    "note": "Start with the story of a family photographing a chestnut tree. By the time those photographs begin to move, a human lifetime looks startlingly short.",
+    "cover": "covers/c5210aa161064981a7c6edc3fce8c5fa-3b0c0867e70b523f.jpg",
     "genres": [
       "Literary fiction",
       "Climate fiction"
@@ -1002,7 +3123,49 @@
         "label": "2018 Booker Prize shortlist",
         "url": "https://thebookerprizes.com/the-booker-library/prize-years/2018"
       }
-    ]
+    ],
+    "summary": "A chestnut photographed for generations, a scientist studying how trees communicate and a group of forest defenders are among the lives that converge in this novel of the woods.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2018",
+    "pages": 512,
+    "language": "English",
+    "publisher": "W. W. Norton & Company",
+    "metadataSource": {
+      "label": "wwnorton.co.uk",
+      "url": "https://wwnorton.co.uk/books/9780393635522-the-overstory"
+    },
+    "form": "Novel",
+    "themes": [
+      "Environment",
+      "Resistance",
+      "Science",
+      "Connection"
+    ],
+    "mood": [
+      "Expansive",
+      "Contemplative"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Pulitzer Prize for Fiction",
+        "year": "2019",
+        "result": "Winner",
+        "url": "https://www.pulitzer.org/winners/richard-powers"
+      },
+      {
+        "name": "Booker Prize",
+        "year": "2018",
+        "result": "Shortlist",
+        "url": "https://thebookerprizes.com/the-booker-library/prize-years/2018"
+      }
+    ],
+    "editorPick": true,
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   },
   {
     "id": "b2cfba3a412147fc8f714270e33f8d6a",
@@ -1014,11 +3177,47 @@
     "source": "2023 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.nobelprize.org/prizes/literature/2023/summary/",
     "note": "Translated from Norwegian by Damion Searls.",
-    "cover": "covers/b2cfba3a412147fc8f714270e33f8d6a-e09f116607654fe1.jpg",
+    "cover": "covers/b2cfba3a412147fc8f714270e33f8d6a-ad42112423c5d305.jpg",
     "genres": [
       "Literary fiction",
       "Fiction in translation"
-    ]
+    ],
+    "summary": "On the Norwegian coast, a painter named Asle thinks about another painter who shares his name. Over the days before Christmas, memories of their divergent lives slip into the present.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2019–2021",
+    "pages": 667,
+    "language": "English",
+    "publisher": "Transit Books",
+    "metadataSource": {
+      "label": "ci.nii.ac.jp",
+      "url": "https://ci.nii.ac.jp/ncid/BD0514881X"
+    },
+    "form": "Novel",
+    "themes": [
+      "Art",
+      "Faith",
+      "Memory",
+      "Identity"
+    ],
+    "mood": [
+      "Contemplative",
+      "Lyrical"
+    ],
+    "pace": "Unhurried",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2023",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2023/summary/"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "Norwegian",
+    "translator": "Damion Searls"
   },
   {
     "id": "3b7053af64f54497963cbd9806384d11",
@@ -1030,11 +3229,46 @@
     "source": "2022 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.nobelprize.org/prizes/literature/2022/summary/",
     "note": "Translated from French by Alison L. Strayer.",
-    "cover": "covers/3b7053af64f54497963cbd9806384d11-bb4881ec6f6dc8ce.jpg",
+    "cover": "covers/3b7053af64f54497963cbd9806384d11-7725a1b92aa24285.jpg",
     "genres": [
       "Memoir",
       "Nonfiction in translation"
-    ]
+    ],
+    "summary": "Family photographs, advertising slogans and the rituals of meals chart one woman’s life in France from the 1940s into the twenty-first century. A generation ages alongside her.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2008",
+    "pages": 256,
+    "language": "English",
+    "publisher": "Seven Stories Press",
+    "metadataSource": {
+      "label": "sevenstories.com",
+      "url": "https://www.sevenstories.com/books/4032-the-years"
+    },
+    "form": "Memoir",
+    "themes": [
+      "Memory",
+      "History",
+      "Class"
+    ],
+    "mood": [
+      "Reflective",
+      "Intimate"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2022",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2022/summary/"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "French",
+    "translator": "Alison L. Strayer"
   },
   {
     "id": "85cd3a2b76744ac7b7949610a8bc7735",
@@ -1046,10 +3280,44 @@
     "source": "2021 Nobel Prize in Literature laureate",
     "sourceUrl": "https://www.nobelprize.org/prizes/literature/2021/summary/",
     "note": "",
-    "cover": "covers/85cd3a2b76744ac7b7949610a8bc7735-3fe0f4a507af9d07.jpg",
+    "cover": "covers/85cd3a2b76744ac7b7949610a8bc7735-dfe89ca450bc3d54.jpg",
     "genres": [
       "Literary fiction",
       "Historical fiction"
-    ]
+    ],
+    "summary": "Two young men are drawn into the German colonial army in East Africa. Their journeys take them away from home and into the lives of people learning to live with the war’s aftermath.",
+    "summarySource": {
+      "label": "Editorial summary",
+      "url": ""
+    },
+    "firstPublished": "2020",
+    "pages": 320,
+    "language": "English",
+    "publisher": "Riverhead Books",
+    "metadataSource": {
+      "label": "penguinrandomhouse.com",
+      "url": "https://www.penguinrandomhouse.com/books/711635/afterlives-by-abdulrazak-gurnah/9780593541890/"
+    },
+    "form": "Novel",
+    "themes": [
+      "Colonialism",
+      "War",
+      "Homecoming"
+    ],
+    "mood": [
+      "Intimate",
+      "Melancholy"
+    ],
+    "pace": "Measured",
+    "recognitions": [
+      {
+        "name": "Nobel Prize in Literature",
+        "year": "2021",
+        "result": "Laureate",
+        "url": "https://www.nobelprize.org/prizes/literature/2021/summary/"
+      }
+    ],
+    "addedAt": "2026-12-30T16:35:05+00:00",
+    "originalLanguage": "English"
   }
 ]

@@ -16,13 +16,14 @@ from catalogue import (
     AVAILABILITY, BOOKS, ROOT, fetch_published_availability, merge_published_availability,
     now, read_json, update_book, write_bytes, write_json,
 )
+from fetch_covers import find_better_cover
 from goodreads_metadata import goodreads_cover
 from hkpl_search import make_session
 from isbn_metadata import COVERS, canonical_isbn, lookup_isbn, open_library_cover
 
 
 SITE_FILES = {"/", "/index.html", "/books.json", "/availability.json",
-              "/assets/site.css", "/assets/app.js", "/assets/editor.js"}
+              "/assets/site.css", "/assets/app.js", "/assets/editor.js", "/assets/editor.css"}
 LOCK = Lock()
 COVER_PATH = re.compile(r"covers/[a-zA-Z0-9_-]+\.jpe?g", re.IGNORECASE)
 MANAGED_COVER = re.compile(r"covers/[a-f0-9]{32}-[a-f0-9]{16}\.jpg")
@@ -38,9 +39,10 @@ def validated_book(data, books):
         raise FormError("Expected a book.")
     fields = {"id": 32, "title": 300, "author": 300, "isbn": 40, "year": 30,
               "category": 20, "source": 200, "sourceUrl": 1500, "note": 1000, "cover": 1500}
-    book = {}
+    previous = next((row for row in books if row["id"] == data.get("id")), None)
+    book = dict(previous or {})
     for key, limit in fields.items():
-        value = data.get(key, "")
+        value = data.get(key, book.get(key, ""))
         if not isinstance(value, str) or len(value.strip()) > limit:
             raise FormError(f"Check the {key} field.")
         book[key] = value.strip()
@@ -58,18 +60,105 @@ def validated_book(data, books):
         if any(row["id"] != book["id"] and row.get("isbn") == isbn for row in books):
             raise FormError("This ISBN is already in the catalogue.")
         book["isbn"] = isbn
-    previous = next((row for row in books if row["id"] == book["id"]), None)
     if book["id"] and previous is None:
         raise FormError("This book is no longer in the catalogue.")
     if book["cover"] and (not previous or book["cover"] != previous.get("cover")):
         raise FormError("Select or import the cover image before saving.")
     book["id"] = book["id"] or uuid4().hex
+    if not previous:
+        book["addedAt"] = now()
+    for key, limit in {"summary": 6000, "language": 80, "originalLanguage": 80, "translator": 300,
+                       "pace": 80, "form": 100,
+                       "publisher": 300, "firstPublished": 30}.items():
+        if key in data:
+            value = data[key]
+            if not isinstance(value, str) or len(value.strip()) > limit:
+                raise FormError(f"Check the {key} field.")
+            book[key] = value.strip()
+    for key in ("summarySource", "metadataSource"):
+        if key in data:
+            source = validated_attribution(data[key])
+            if source:
+                book[key] = source
+            else:
+                book.pop(key, None)
+    if "pages" in data:
+        pages = data["pages"]
+        if pages in (None, ""):
+            book.pop("pages", None)
+        elif type(pages) is int and 0 < pages <= 100000:
+            book["pages"] = pages
+        else:
+            raise FormError("Enter a positive page count.")
+    for key in ("themes", "mood"):
+        if key in data:
+            book[key] = validated_labels(data[key], key)
+    if "recognitions" in data:
+        book["recognitions"] = validated_recognitions(data["recognitions"])
+    if "editorPick" in data:
+        if type(data["editorPick"]) is not bool:
+            raise FormError("Check the editor pick field.")
+        book["editorPick"] = data["editorPick"]
     book["genres"] = validated_genres(data.get("genres", previous.get("genres", []) if previous else []), books)
     previous_sources = previous.get("additionalSources", []) if previous else []
     sources = validated_sources(data.get("additionalSources", previous_sources), book["source"])
     if sources:
         book["additionalSources"] = sources
+    else:
+        book.pop("additionalSources", None)
     return book
+
+
+def validated_attribution(value):
+    if value is None:
+        return None
+    if not isinstance(value, dict):
+        raise FormError("Check the metadata source.")
+    label, url = value.get("label", ""), value.get("url", "")
+    if not isinstance(label, str) or not isinstance(url, str):
+        raise FormError("Check the metadata source.")
+    label, url = label.strip(), url.strip()
+    if not label and not url:
+        return None
+    if not label or len(label) > 200 or len(url) > 1500:
+        raise FormError("Enter a source name and optional HTTPS link.")
+    validate_source_url(url)
+    return {"label": label, "url": url}
+
+
+def validated_labels(values, field):
+    if not isinstance(values, list) or len(values) > 20:
+        raise FormError(f"Use up to 20 {field} labels.")
+    labels = {}
+    for value in values:
+        if not isinstance(value, str):
+            raise FormError(f"Check the {field} labels.")
+        label = " ".join(value.split())
+        if len(label) > 80 or "," in label:
+            raise FormError(f"Use up to 80 characters per {field} label.")
+        if label:
+            labels.setdefault(label.casefold(), label)
+    return list(labels.values())
+
+
+def validated_recognitions(values):
+    if not isinstance(values, list) or len(values) > 20:
+        raise FormError("Use up to 20 recognitions.")
+    result = []
+    for value in values:
+        if not isinstance(value, dict):
+            raise FormError("Check the recognition fields.")
+        row = {}
+        for key, limit in {"name": 200, "year": 4, "result": 100, "url": 1500}.items():
+            field = value.get(key, "")
+            if not isinstance(field, str) or len(field.strip()) > limit:
+                raise FormError("Check the recognition fields.")
+            row[key] = field.strip()
+        if not row["name"] or (row["year"] and not re.fullmatch(r"[0-9]{4}", row["year"])):
+            raise FormError("Enter a recognition name and optional four-digit year.")
+        validate_source_url(row["url"])
+        result.append(row)
+    return result
 
 
 def validate_source_url(value):
@@ -190,9 +279,11 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.local_request():
             return self.send_error(404)
         if path == "/api/editor":
-            return self.send_json(200, {"enabled": True})
+            return self.send_json(200, {"enabled": True, "schemaVersion": 2})
         if path == "/api/cover":
             return self.send_provider_cover(query)
+        if path == "/api/cover/search":
+            return self.search_covers(query)
         if path != "/api/isbn":
             return self.send_error(404)
         try:
@@ -210,7 +301,7 @@ class Handler(SimpleHTTPRequestHandler):
         if not result:
             return self.send_json(404, {"error": "No matching edition. You can enter the details manually."})
         metadata = result["metadata"]
-        if result["provider"] == "Open Library" and metadata.get("cover"):
+        if metadata.get("cover") and not metadata["cover"].startswith("https://"):
             metadata["cover"] = f"{COVERS}/b/{metadata['cover']}-L.jpg?default=false"
         return self.send_json(200, {**result, "isbn": isbn})
 
@@ -229,6 +320,34 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(image)))
         self.end_headers()
         self.wfile.write(image)
+
+    def search_covers(self, query):
+        try:
+            values = parse_qs(query, keep_blank_values=True, max_num_fields=3)
+            isbn, = values["isbn"]
+            width, = values["width"]
+            height, = values["height"]
+        except (KeyError, ValueError):
+            return self.send_json(400, {"error": "Invalid cover search."})
+        isbn = canonical_isbn(isbn)
+        if not isbn:
+            return self.send_json(400, {"error": "Enter a valid ISBN-10 or ISBN-13."})
+        if not all(re.fullmatch(r"[0-9]{1,5}", value) for value in (width, height)):
+            return self.send_json(400, {"error": "Invalid cover dimensions."})
+        current_size = (int(width), int(height))
+        if max(current_size) > 65535 or bool(current_size[0]) != bool(current_size[1]):
+            return self.send_json(400, {"error": "Invalid cover dimensions."})
+        try:
+            match = find_better_cover(isbn, current_size=current_size)
+        except (OSError, ValueError) as error:
+            self.log_error("Cover search unavailable: %s", error)
+            return self.send_json(502, {"error": "Cover search is unavailable. Try again or import an image."})
+        if not match:
+            return self.send_json(200, {"cover": None})
+        return self.send_json(200, {"cover": {
+            "image": base64.b64encode(match.image).decode("ascii"),
+            "width": match.width, "height": match.height, "source": match.source,
+        }})
 
     def do_POST(self):
         if not self.local_request() or self.path not in {"/api/book", "/api/delete", "/api/refresh", "/api/sync-availability"}:

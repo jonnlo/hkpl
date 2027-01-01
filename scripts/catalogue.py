@@ -66,17 +66,38 @@ def fetch_published_availability():
     return snapshot
 
 
+def timestamp(value):
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return parsed.replace(tzinfo=timezone.utc) if parsed.tzinfo is None else parsed
+    except (AttributeError, TypeError, ValueError):
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+
 def merge_published_availability(books, saved, published):
     results = dict(saved.get("books", {}))
     matched = False
     for book in books:
         row = published["books"].get(book["id"])
         if isinstance(row, dict) and row.get("identity") == identity(book):
-            results[book["id"]] = row
+            local = results.get(book["id"], {})
+            if not isinstance(local, dict) or local.get("identity") != identity(book):
+                local = {}
+            local_time, remote_time = timestamp(local.get("checkedAt")), timestamp(row.get("checkedAt"))
+            if remote_time < local_time:
+                if row.get("lastAttemptFailed") and not row.get("checkedAt") and timestamp(published.get("updatedAt")) >= local_time:
+                    results[book["id"]] = {**local, "lastAttemptFailed": True}
+                continue
+            if remote_time == local_time and local:
+                results[book["id"]] = {**local, "lastAttemptFailed": bool(
+                    local.get("lastAttemptFailed") or row.get("lastAttemptFailed"))}
+            else:
+                results[book["id"]] = row
             matched = True
     return {
         **saved,
-        "updatedAt": published.get("updatedAt") if matched else saved.get("updatedAt"),
+        "updatedAt": max((saved.get("updatedAt"), published.get("updatedAt") if matched else None),
+                         key=timestamp),
         "books": results,
     }
 

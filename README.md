@@ -1,14 +1,23 @@
-# HKPL Reading List
+# HKPL Reading Room
 
-A read-only catalogue of your picks with the latest checked Hong Kong Public Libraries print availability. Browse all picks or show available copies, then filter by library branch, recommendation source, or genre. Search by title, author, ISBN, or genre.
+[Open the reading room](https://jonnlo.github.io/hkpl/). This independent reading list pairs a curated catalogue with the latest recorded print holdings from Hong Kong Public Libraries (HKPL). The public site reads local JSON and cover images. It does not query book providers or the library as you browse.
 
-[Open the live HKPL Reading List](https://jonnlo.github.io/hkpl/).
+## Find a book
 
-## Add and edit books
+- **Discover** features books available to borrow, themed shelves, editor picks, prize lists and rotating recommendations. **View all** opens the shelf in Browse.
+- **Browse** starts with **At HKPL**, which includes matched editions even when all copies are out. **Available** requires a copy at the last successful check. **All** also includes books without a match or a successful check. The detailed filters separate these cases.
+- Search by title, author, ISBN, genre or theme. Select several options within a filter to include any of them. Different filters work together. Branch filters use available copies at the selected branches. Switch between covers, a compact grid and a list with call numbers.
+- **Collections** groups titles by interest and recognition. A prize for an author, such as the Nobel Prize in Literature, is identified by the laureate result. A single book can appear on multiple lists.
+- Open a book for its summary, editorial note, edition details, branch breakdown and related reading. Share the address of a book or a filtered shelf. Browser Back returns to your previous view.
+- **Saved** keeps your bookmarks, recent books and preferred branches in this browser's local storage. They stay on this device and browser profile. Clearing site data clears those choices. A shared URL does not transfer your saved list.
 
-On macOS, open **Start Local Editor.command**. The first launch installs the two Python dependencies in a local virtual environment. It opens the editor on [127.0.0.1:8766](http://127.0.0.1:8766/).
+## Add and edit books locally
 
-To start it from the terminal with Python 3.9 or newer:
+For future agents and maintainers, see the [book curation workflow](docs/curation-workflow.md) for researching books, enriching metadata, adding collections and verifying changes.
+
+On macOS, open **Start Local Editor.command**. The first launch installs the dependencies in a virtual environment and opens [127.0.0.1:8766](http://127.0.0.1:8766/). Restart the Python server after updating the editor so it understands the new fields.
+
+To start from a terminal with Python 3.9 or newer, run these commands from the repository root.
 
 ```sh
 python3 -m venv .venv
@@ -16,30 +25,42 @@ python3 -m venv .venv
 .venv/bin/python scripts/local_server.py
 ```
 
-1. Select **Add book**. Enter an ISBN and select **Look up ISBN**, or enter the details manually.
-2. Review the edition and choose a recommendation category. Enter the award name, year and result, or a BookTok creator or list as the source. Use **Additional recommendation sources** to show the same book under several prize lists. You can also add a link and a short note in your own words.
-3. Add optional genres separated by commas, such as `Literary fiction, Historical fiction`. Keep genre names consistent so readers can browse across recommendation sources.
-4. Select **Save book**. This writes the entry to `books.json` and saves the cover, if present, in `covers/`. Select **Check HKPL** on its card to check availability immediately on your Mac.
-5. Commit and push `books.json` and any changes in `covers/` to `main` to update the hosted catalogue. The Actions workflow checks new and changed books on pushes.
+1. Open **Manage** and choose **Add book**, or open a book and choose **Edit**. Enter an ISBN-10 or ISBN-13 and select **Look up ISBN**. You can also enter details manually. Lookup fills empty fields and leaves existing text and covers alone.
+2. Review the edition and recommendation. The primary source and additional sources identify the lists or people who recommended it. Enter genres separated by commas.
+3. Use **Manage → Review metadata gaps** to find incomplete entries. Open **Description and discovery details** to review the summary, its source, publication data, themes, mood, pace, form and recognition. Each recognition has its own name, year, result and optional link. The summary describes the book. **Why I picked it** is a separate editorial note. Select **Editor pick** to feature the book on Discover.
+4. Select **Find better cover** to look for a higher-resolution image for the ISBN. Review the preview and its dimensions. Choose **Undo cover change** to restore the previous preview, or upload or import a verified publisher image. For new books, complete the [required cover step](docs/curation-workflow.md#required-cover-step-for-every-new-book).
+5. Choose **Save book** to write the reviewed entry to `books.json`. Covers are resized and saved as versioned JPEGs in `covers/`. Open the book and choose **Check HKPL** for an immediate local check.
+6. Review your changes before publishing. Pushing `books.json` and cover changes to `main` triggers the Pages workflow. Saving locally does not publish a book.
 
-The ISBN lookup validates ISBN-10 and ISBN-13 and tries Open Library first. If it cannot supply metadata, the local editor tries the existing unofficial Goodreads lookup and verifies the edition ISBN. Goodreads can change or restrict the endpoint and its [terms](https://www.goodreads.com/about/terms) exclude automated extraction from the standard license. The manual entry fields and Goodreads book links work independently of lookup.
+For terminal use, run `.venv/bin/python scripts/fetch_covers.py ISBN`. Add `--output /path/to/new-cover.jpg` to export a JPEG for review and import. The same command accepts catalogue ISBNs and ISBNs for books you are adding. See the [cover-fetching workflow](docs/curation-workflow.md#fetch-a-cover-from-the-terminal).
 
-ISBN lookup previews the edition cover when available. You can replace it with a file or import an HTTPS image link. If the image host blocks imports, use a file instead. Saving the book writes a resized JPEG and stores its relative path in `cover`, for example `covers/<book-id>-<version>.jpg`. Genres are stored as an array of strings, for example `"genres": ["Literary fiction", "Historical fiction"]`. Both fields are optional.
+### Metadata and provenance
 
-The editor uses the existing ISBN provider code from [jon’s books](https://github.com/jonnlo/jons-books), and the catalogue parser and availability views build on the local HKPL checker.
+The editor tries Goodreads first when authorized, then fills missing fields from Open Library. Open Library checks the edition description first, then the work description. Provider responses are cached in memory in 15-minute windows. Goodreads links work independently of lookup. Operators with permission for automated access and reuse can enable Goodreads persistently by creating the ignored file `.hkpl-goodreads-authorized` in the repository root. Without that file, lookup defaults to Open Library. The environment variable `HKPL_GOODREADS_AUTHORIZED` overrides the local file: set it to `1` to enable Goodreads or `0` to disable it for that process. Review [Goodreads terms](https://www.goodreads.com/about/terms) and your permissions before importing or publishing descriptions and images.
+
+The initial 65 entries have original short editorial summaries. `summarySource` identifies the description separately from the edition reference in `metadataSource`. Page counts come from edition listings and can differ from the matched HKPL print copy. Language describes the listed edition. The original-language filter distinguishes translated works, which also have translator credits. Themes, moods and pace are editorial judgements. `addedAt` uses the first Git commit containing each existing book ID. New entries use the local server's save time.
 
 ## Refresh availability
 
+The checker looks up an exact ISBN first and can fall back to a title and author match. It tracks one print edition per book. When the ISBN differs, the book page identifies the matched edition. Always follow the catalogue link to confirm current holdings and reservations.
+
 - **Test HKPL access** checks three known titles for print matches and branch counts from a GitHub-hosted runner.
-- **Refresh HKPL reading list** runs daily at about **5:23 a.m. Hong Kong time**, on changes to the catalogue or application, and via **Run workflow**. The daily and manual runs check every title. A failed check preserves the last successful result for the same edition. Previously available titles remain in the availability view, which is labelled **Available at last check** if any of those results are older than 36 hours or a recheck failed. A warning and last-known badges distinguish these results from fresh checks, including their saved branch holdings and previous check time.
-- The refresh workflow stores its snapshot on `hkpl-data` and saves an `hkpl-static-site` artifact. Keep `books.json` on `main`. Local changes to `availability.json` are for preview.
-- Opening or reloading the local editor syncs availability for matching book editions from the deployed GitHub Pages site. Local additions and edition edits keep their own checks. If Pages is unreachable, the editor shows the saved local results.
-- For a manual local batch check, run `.venv/bin/python scripts/refresh.py`. With `--changed-only`, it checks additions, edits and prior failures.
+- **Refresh HKPL reading list** runs daily at about **5:23 a.m. Hong Kong time**, on relevant pushes and through **Run workflow**. Daily and manual runs check every title. A failed check preserves the previous result only when title, author and ISBN still match. A failed recheck or an age over 36 hours marks the last known result. A book without a prior successful check remains unchecked.
+- The workflow stores its snapshot on `hkpl-data` and saves an `hkpl-static-site` artifact. Keep `books.json` on `main`. Local changes to `availability.json` are for preview.
+- On startup the local editor syncs the published snapshot for matching editions. Use **Manage → Sync from Pages** to repeat that sync. If the site is unreachable, the local results remain available.
+- For a local batch check, run `.venv/bin/python scripts/refresh.py`. Add `--changed-only` to check additions, edition changes and previous failures.
 
-The checker looks up the exact ISBN first and tries matching the title and author if the ISBN has no print match. It shows one print edition per book. The record link opens HKPL for current holdings and reservations.
+## Test and preview
 
-## Static hosting
+Run the offline checks from the repository root with Node.js and the Python environment above.
 
-This repository contains the local editor, book catalogue, and GitHub Pages build. The refresh workflow stages the public files and deploys them through GitHub Actions. Pages uses **Settings → Pages → GitHub Actions** as its publishing source. See [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+```sh
+node --test tests/*.test.cjs
+.venv/bin/python -m unittest discover -s tests -p 'test_*.py'
+```
 
-The hosted site requires only HTML, CSS, JavaScript, the two JSON files, and any cover images. To preview a downloaded artifact, run `python3 -m http.server 8000 --bind 127.0.0.1` inside the extracted directory and visit [localhost:8000](http://localhost:8000/).
+The refresh workflow stages `index.html`, `assets/app.js`, `assets/site.css`, the two JSON files and local covers. The editor scripts, its stylesheet and the Python service stay local. Keep GitHub Pages set to **Settings → Pages → GitHub Actions**. See [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+To preview a downloaded artifact, run `python3 -m http.server 8000 --bind 127.0.0.1` inside the extracted directory and visit [localhost:8000](http://localhost:8000/).
+
+The ISBN provider code builds on [jon’s books](https://github.com/jonnlo/jons-books). The catalogue parser and holdings views build on the local HKPL checker.
