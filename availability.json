@@ -9,7 +9,7 @@
         "9781800812949"
       ],
       "checkedAt": "2026-12-31T01:45:43+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "b79bd065bdf440a5835437b0206dd132": {
       "status": "missing",
@@ -19,7 +19,7 @@
         "9781035086955"
       ],
       "checkedAt": "2026-12-31T01:45:52+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "82f0e86f459940f7852340c1f8dfe5ce": {
       "status": "missing",
@@ -29,7 +29,7 @@
         "9780241814307"
       ],
       "checkedAt": "2026-12-31T01:45:56+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "5acec0b62e8047a5a37d2c7196443ebd": {
       "status": "available",
@@ -57,7 +57,7 @@
         "9781529901795"
       ],
       "checkedAt": "2026-12-31T01:46:02+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "3b58884dc6e440daafb4dfb1c9a8e92e": {
       "status": "missing",
@@ -67,7 +67,7 @@
         "9780241714409"
       ],
       "checkedAt": "2026-12-31T01:46:06+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "16c61b6a559143c5bdf2dbc2a6e6b72a": {
       "status": "missing",
@@ -77,7 +77,7 @@
         "9781399826112"
       ],
       "checkedAt": "2026-12-31T01:46:09+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "fb32e69d14a243beb5d7fce235cadc66": {
       "status": "missing",
@@ -87,7 +87,7 @@
         "9781803513867"
       ],
       "checkedAt": "2026-12-31T01:46:15+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "9a59398653d243e78170ccd7eed2b277": {
       "status": "unavailable",
@@ -102,7 +102,7 @@
         "9780224099783"
       ],
       "checkedAt": "2026-12-31T01:46:17+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "e7fe43e8f58149afb9649827add32c3a": {
       "status": "missing",
@@ -112,7 +112,7 @@
         "9781787335127"
       ],
       "checkedAt": "2026-12-31T01:46:24+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "35665a09619843e8876f2b74fc37d663": {
       "status": "available",
@@ -148,7 +148,7 @@
         "9780241770825"
       ],
       "checkedAt": "2026-12-31T01:46:26+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "dfbd2c7ba0ba4789aa0c40352b072864": {
       "status": "available",
@@ -180,7 +180,7 @@
         "9781911717324"
       ],
       "checkedAt": "2026-12-31T01:46:27+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "fdaec7abcb8940b999809dc05706a24e": {
       "status": "available",
@@ -232,7 +232,7 @@
         "9780571388554"
       ],
       "checkedAt": "2026-12-31T01:46:29+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "6c4138539af94361b1fad9e0609f8d4e": {
       "status": "available",
@@ -284,7 +284,7 @@
         "9781529354270"
       ],
       "checkedAt": "2026-12-31T01:46:33+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "0e006b75f6754d378cf74e6a8c46c386": {
       "status": "available",
@@ -316,7 +316,7 @@
         "9780385550369"
       ],
       "checkedAt": "2026-12-31T01:46:35+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "04423dc0a53546e4b651e14bbb11506b": {
       "status": "available",
@@ -348,7 +348,7 @@
         "9781787331747"
       ],
       "checkedAt": "2026-12-31T01:46:38+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "1f5a6eb2613e4e14b2763c689b524c59": {
       "status": "available",
@@ -384,7 +384,7 @@
         "9781526659125"
       ],
       "checkedAt": "2026-12-31T01:46:40+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "cd05836dbb904562a1a7ad6e99fca836": {
       "status": "unavailable",
@@ -399,7 +399,7 @@
         "9780241999776"
       ],
       "checkedAt": "2026-12-31T01:46:43+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "e9dda955faed40798fa3811e3d998860": {
       "status": "available",
@@ -431,7 +431,7 @@
         "9781399724340"
       ],
       "checkedAt": "2026-12-31T01:46:45+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "e9afb7d161db4a5e9658cc6fba311b11": {
       "status": "missing",
@@ -441,7 +441,7 @@
         "9780451493330"
       ],
       "checkedAt": "2026-12-31T01:46:54+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "3403ea450cbd4964a4684bcee507f5cd": {
       "status": "available",
@@ -481,7 +481,7 @@
         "9781668068458"
       ],
       "checkedAt": "2026-12-31T01:46:59+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "70b30cc4a2014ec3826de85d60360cc2": {
       "status": "available",
@@ -533,7 +533,7 @@
         "9781846276033"
       ],
       "checkedAt": "2026-12-31T01:47:00+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "5db75c4a482846cb8bfc094844ff5b5d": {
       "status": "available",
@@ -561,7 +561,7 @@
         "9781101906743"
       ],
       "checkedAt": "2026-12-31T01:47:02+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "bb0a17d6cdd243b8b848e4b0c057c192": {
       "status": "available",
@@ -581,7 +581,7 @@
         "9780811220897"
       ],
       "checkedAt": "2026-12-31T01:47:06+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "bc043782e308434b92d8ed6118cb5046": {
       "status": "available",
@@ -601,7 +601,7 @@
         "9780811215046"
       ],
       "checkedAt": "2026-12-31T01:47:12+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "afd3a905437546468a25067579ac9d0f": {
       "status": "missing",
@@ -611,7 +611,7 @@
         "9780375701290"
       ],
       "checkedAt": "2026-12-31T01:47:17+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "5a9184a1d31849f1ae9b7df18e7786f8": {
       "status": "unavailable",
@@ -626,7 +626,7 @@
         "9780375707575"
       ],
       "checkedAt": "2026-12-31T01:47:25+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "c3150f76ac894eaea8c06f1999522ac6": {
       "status": "available",
@@ -654,7 +654,7 @@
         "9780861546459"
       ],
       "checkedAt": "2026-12-31T01:47:29+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "39d2dec07dac48e591b68b7523804897": {
       "status": "missing",
@@ -664,7 +664,7 @@
         "9781783789931"
       ],
       "checkedAt": "2026-12-31T01:47:38+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "980ded382508475c83d594a4b0e2ed98": {
       "status": "available",
@@ -708,7 +708,7 @@
         "9780374605988"
       ],
       "checkedAt": "2026-12-31T01:47:40+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "62d5cd8ea14e4726acc3c6207aee9bc5": {
       "status": "available",
@@ -732,7 +732,7 @@
         "9781324036296"
       ],
       "checkedAt": "2026-12-31T01:47:48+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "daf070e481054645a254efeff234bb5f": {
       "status": "available",
@@ -760,7 +760,7 @@
         "9781529094626"
       ],
       "checkedAt": "2026-12-31T01:47:53+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "2dc251b63fff495f82739de8d4cf1d67": {
       "status": "available",
@@ -780,7 +780,7 @@
         "9780241353950"
       ],
       "checkedAt": "2026-12-31T01:47:56+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "97edf8c874104ae5bab21e60863dbd59": {
       "status": "available",
@@ -800,7 +800,7 @@
         "9781914502064"
       ],
       "checkedAt": "2026-12-31T01:47:59+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "585fce9c8d7d427ebd078ae4f75d9437": {
       "status": "available",
@@ -820,7 +820,7 @@
         "9780525561132"
       ],
       "checkedAt": "2026-12-31T01:48:01+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "5691463e0fa94aa0a8243e2267b8f528": {
       "status": "available",
@@ -840,7 +840,7 @@
         "9781914391170"
       ],
       "checkedAt": "2026-12-31T01:48:03+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "1348b96a5a184a1c867b46a8a39ea8a7": {
       "status": "available",
@@ -884,7 +884,7 @@
         "9780008477790"
       ],
       "checkedAt": "2026-12-31T01:48:04+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "f8a7e163bbf94c1fa18cd888f180a972": {
       "status": "available",
@@ -904,7 +904,7 @@
         "9780802158741"
       ],
       "checkedAt": "2026-12-31T01:48:06+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "a6b7e813757e4645b0f11ab87e15a282": {
       "status": "available",
@@ -984,7 +984,7 @@
         "9780812989434"
       ],
       "checkedAt": "2026-12-31T01:48:08+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "ba9d84542d124f088be488e4dc8e3d47": {
       "status": "available",
@@ -1020,7 +1020,7 @@
         "9781784744069"
       ],
       "checkedAt": "2026-12-31T01:48:09+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "fb81c70d84f04814953d809269b808ee": {
       "status": "available",
@@ -1060,7 +1060,7 @@
         "9781783786947"
       ],
       "checkedAt": "2026-12-31T01:48:11+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "519a6da6e5e842bbbf6a558cfb592cc4": {
       "status": "available",
@@ -1096,7 +1096,7 @@
         "9781526629760"
       ],
       "checkedAt": "2026-12-31T01:48:14+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "9bbb892f7a25409aa4f9b871b3f4ee63": {
       "status": "available",
@@ -1136,7 +1136,7 @@
         "9780241466940"
       ],
       "checkedAt": "2026-12-31T01:48:16+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "9fc2b51ce4694b279dc9dc2b89d7aad5": {
       "status": "available",
@@ -1176,7 +1176,7 @@
         "9781785152634"
       ],
       "checkedAt": "2026-12-31T01:48:18+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "b2f2426abc1147a08d68fa062d3dad59": {
       "status": "available",
@@ -1220,7 +1220,7 @@
         "9780857526809"
       ],
       "checkedAt": "2026-12-31T01:48:26+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "234944d41d2346a6888b4294bf64b604": {
       "status": "available",
@@ -1292,7 +1292,7 @@
         "9781529019278"
       ],
       "checkedAt": "2026-12-31T01:48:28+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "fbb2e1dadd1a46b38365b7858df12dd0": {
       "status": "available",
@@ -1332,7 +1332,7 @@
         "9781786078216"
       ],
       "checkedAt": "2026-12-31T01:48:30+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "ab0f90ea5ba74986aa477244c2968497": {
       "status": "available",
@@ -1368,7 +1368,7 @@
         "9780571355525"
       ],
       "checkedAt": "2026-12-31T01:48:33+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "4bebd065173240c3817a7f55042b83cf": {
       "status": "available",
@@ -1400,7 +1400,7 @@
         "9780241989142"
       ],
       "checkedAt": "2026-12-31T01:48:37+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "5ab28fbe58174cbf83a52cf14f33504b": {
       "status": "available",
@@ -1436,7 +1436,7 @@
         "9781838851163"
       ],
       "checkedAt": "2026-12-31T01:48:41+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "67066d362be14485a2b13940640ef1fc": {
       "status": "available",
@@ -1476,7 +1476,7 @@
         "9781911547747"
       ],
       "checkedAt": "2026-12-31T01:48:46+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "559bc6c001cb408eb8e8423e701d2f91": {
       "status": "available",
@@ -1532,7 +1532,7 @@
         "9781784742324"
       ],
       "checkedAt": "2026-12-31T01:48:48+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "1185fe6ad13345b99f733d13dceebcc0": {
       "status": "available",
@@ -1572,7 +1572,7 @@
         "9780241364901"
       ],
       "checkedAt": "2026-12-31T01:48:50+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "3b966d65a88f489c988e75e26a930a89": {
       "status": "available",
@@ -1624,7 +1624,7 @@
         "9781910296967"
       ],
       "checkedAt": "2026-12-31T01:48:53+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "09409c90063e4fefb341ad45af3dd6ad": {
       "status": "missing",
@@ -1634,7 +1634,7 @@
         "9781408710807"
       ],
       "checkedAt": "2026-12-31T01:49:00+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "e08f069ca7374444ac85476b8e2a0ac0": {
       "status": "available",
@@ -1698,7 +1698,7 @@
         "9781787331914"
       ],
       "checkedAt": "2026-12-31T01:49:02+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "7d645009d2d949a2b12203611dc660d2": {
       "status": "available",
@@ -1738,7 +1738,7 @@
         "9780241293867"
       ],
       "checkedAt": "2026-12-31T01:49:06+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "e888b4553c8a4f20bbdfc260ed2f31e9": {
       "status": "available",
@@ -1782,7 +1782,7 @@
         "9780593420317"
       ],
       "checkedAt": "2026-12-31T01:49:07+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "5fbe0a62a3ad4740842320abc4905eb4": {
       "status": "available",
@@ -1850,7 +1850,7 @@
         "9780063251922"
       ],
       "checkedAt": "2026-12-31T01:49:09+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "d764df229a7c493aa7a4f1a8d422b95b": {
       "status": "available",
@@ -1886,7 +1886,7 @@
         "9781681376073"
       ],
       "checkedAt": "2026-12-31T01:49:11+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "2434d41f764a4a8bbbf9ab7c17222223": {
       "status": "available",
@@ -1934,7 +1934,7 @@
         "9780062671189"
       ],
       "checkedAt": "2026-12-31T01:49:12+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "d35c11fbfa1c4d25970d769962ca97c5": {
       "status": "available",
@@ -1990,7 +1990,7 @@
         "9780385537070"
       ],
       "checkedAt": "2026-12-31T01:49:17+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "c5210aa161064981a7c6edc3fce8c5fa": {
       "status": "available",
@@ -2022,7 +2022,7 @@
         "9780393635522"
       ],
       "checkedAt": "2026-12-31T01:49:19+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "b2cfba3a412147fc8f714270e33f8d6a": {
       "status": "missing",
@@ -2032,7 +2032,7 @@
         "9781945492679"
       ],
       "checkedAt": "2026-12-31T01:49:22+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "3b7053af64f54497963cbd9806384d11": {
       "status": "available",
@@ -2064,7 +2064,7 @@
         "9781609807870"
       ],
       "checkedAt": "2026-12-31T01:49:24+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     },
     "85cd3a2b76744ac7b7949610a8bc7735": {
       "status": "available",
@@ -2096,7 +2096,7 @@
         "9780593541890"
       ],
       "checkedAt": "2026-12-31T01:49:29+00:00",
-      "lastAttemptFailed": false
+      "lastAttemptFailed": true
     }
   }
 }
