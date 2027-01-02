@@ -190,7 +190,7 @@ Open [the local editor](http://127.0.0.1:8766/). Under Manage, choose Add book, 
 1. Enter the ISBN and select Look up ISBN.
 2. Verify the returned edition and fill recommendation details.
 3. Open Description and discovery details. Review the summary, provenance, structured metadata, tags and any recognitions.
-4. Complete the required cover step below. Use **Find better cover**, review the jacket and its pixel dimensions, then keep it or choose an image from the publisher.
+4. Complete the required cover step below. Use **Find cover options** to review the jackets and their pixel dimensions before choosing one.
 5. Save the book. Use its detail page to check it appears correctly.
 6. Use Check HKPL to obtain a local availability result if the library is reachable.
 
@@ -198,11 +198,11 @@ The editor creates the ID and addition timestamp and validates the submitted fie
 
 ### Required cover step for every new book
 
-Find and attach the highest-resolution cover available for the selected ISBN, including during batch additions. Aim for at least 600 px wide after import. Start with the publisher’s edition page or press assets, then run **Find better cover** in the editor or use `scripts/fetch_covers.py` to check supported providers. Verify the jacket visually against the edition and use an image you can publish. If no suitable high-resolution image is available, use the best verified edition cover available and record the gap and sources checked. Leave the cover empty if the edition has no usable image.
+Find a clean jacket for the book, including during batch additions. Aim for at least 600 px wide after import. Start with the publisher’s edition page or press assets, then use **Find cover options** in the editor or run `scripts/fetch_covers.py` to check supported providers. Verify the jacket visually and use an image you can publish. When the available images are small, use the best verified jacket and record the gap and sources checked. Leave the cover empty if there is no usable image.
 
-For an existing entry, **Find better cover** compares candidates with the image in the preview. The editor stages an improvement for review, and **Undo cover change** restores the previous preview. **Save book** writes the reviewed image. You can also upload a file or import a direct HTTPS image URL.
+**Find cover options** shows usable jackets with their source and dimensions, including smaller images. Choose a jacket to preview it, use **Undo cover change** to restore the previous preview, or use **Save book** to keep the selection. You can also upload a file or import a direct HTTPS image URL.
 
-The search checks Open Library and Penguin Random House, plus Goodreads when authorized. It compares the dimensions of the JPEG that would actually be saved, after fitting it within 800 × 1200 pixels. For an existing image, a candidate must improve each dimension by at least 5% and increase pixel area by at least 25%.
+When authorized, the search starts with verified Goodreads title and author matches. The preview labels same-work matches, which can show a different edition. Goodreads, Hachette UK, Penguin Random House, Open Library and Google Books also supply ISBN-based results. Hachette UK uses the image from the verified edition page. Google Books uses the cover thumbnail from its Dynamic Links service and requires no API key. The editor shows the dimensions of the JPEG that would actually be saved, after fitting it within 800 × 1200 pixels. Review the options for photographed books and promotional graphics. Automatic searches from the command line or batch tools still favor Goodreads jackets at least 600 pixels wide. When comparing with an existing image, the command-line search requires each dimension to improve by at least 5% and pixel area to increase by at least 25%.
 
 ### Fetch a cover from the terminal
 

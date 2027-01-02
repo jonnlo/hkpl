@@ -15,6 +15,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import fetch_covers as covers
 
 ISBN = "9780140328721"
+google_books_provider = covers._google_books
+hachette_uk_provider = covers._hachette_uk
 
 
 def artwork(width, height):
@@ -32,6 +34,12 @@ class CoverTests(unittest.TestCase):
         env = patch.dict(os.environ, {"HKPL_GOODREADS_AUTHORIZED": "0"})
         env.start()
         self.addCleanup(env.stop)
+        provider = patch.object(covers, "_google_books", return_value=[])
+        provider.start()
+        self.addCleanup(provider.stop)
+        provider = patch.object(covers, "_hachette_uk", return_value=[])
+        provider.start()
+        self.addCleanup(provider.stop)
 
     def test_normalization_and_dimensions(self):
         data = artwork(1600, 2400)
@@ -72,12 +80,45 @@ class CoverTests(unittest.TestCase):
              patch.object(covers, "_prh", side_effect=OSError("offline")):
             self.assertIsNone(covers.find_better_cover(ISBN))
         with patch.object(covers, "_open_library", side_effect=OSError("offline")), \
-             patch.object(covers, "_prh", side_effect=ValueError("bad redirect")):
+             patch.object(covers, "_prh", side_effect=ValueError("bad redirect")), \
+             patch.object(covers, "_hachette_uk", side_effect=OSError("offline")), \
+             patch.object(covers, "_google_books", side_effect=OSError("offline")):
             with self.assertRaises(OSError):
                 covers.find_better_cover(ISBN)
         with patch.object(covers, "_open_library", return_value=[(artwork(1200, 1800), "OL", "ol")]), \
              patch.object(covers, "_prh", return_value=[]):
             self.assertIsNone(covers.find_better_cover(ISBN, current_size=(900, 1350)))
+
+    def test_google_books_returns_cover_for_the_requested_isbn(self):
+        key = f"ISBN:{ISBN}"
+        url = "http://books.google.com/books/content?id=Book_123&printsec=frontcover&img=1&zoom=5"
+        def response(bib_key, image_url):
+            return ("hkplCover(" + json.dumps({key: {"bib_key": bib_key, "thumbnail_url": image_url}}) + ");").encode()
+
+        image = artwork(128, 192)
+        with patch.object(covers, "_get", side_effect=[response(key, url), image]) as get:
+            options = google_books_provider(ISBN)
+            self.assertEqual(options, [(image, "Google Books", url.replace("http:", "https:", 1))])
+            self.assertEqual(get.call_count, 2)
+        for bib_key, image_url in (("ISBN:9780306406157", url), (key, url.replace("books.google.com", "example.org"))):
+            with patch.object(covers, "_get", return_value=response(bib_key, image_url)) as get:
+                self.assertEqual(google_books_provider(ISBN), [])
+                get.assert_called_once()
+
+    def test_hachette_uses_the_verified_edition_image(self):
+        edition = f"https://www.hachette.co.uk/titles/an-author/a-book/{ISBN}/"
+        image_url = "https://www.hachette.co.uk/wp-content/uploads/2019/01/jacket.jpg"
+        page = f'<meta property="og:url" content="{edition}"><meta property="og:image" content="{image_url}">'
+        image = artwork(720, 1080)
+        with patch.object(covers, "_get", side_effect=[page.encode(), image]) as get:
+            self.assertEqual(hachette_uk_provider(ISBN), [(image, "Hachette UK", image_url)])
+            self.assertIn(f"/?s={ISBN}", get.call_args_list[0].args[0])
+        for untrusted in (page.replace(ISBN, "9780306406157"), page.replace(image_url, "https://example.org/jacket.jpg")):
+            with patch.object(covers, "_get", return_value=untrusted.encode()) as get:
+                self.assertEqual(hachette_uk_provider(ISBN), [])
+                get.assert_called_once()
+        self.assertTrue(covers._safe_redirect(edition, "hachette-page", ISBN))
+        self.assertFalse(covers._safe_redirect(edition.replace(ISBN, "9780306406157"), "hachette-page", ISBN))
 
     def test_validation_and_legacy_dimensions(self):
         with patch.object(covers, "_open_library", return_value=[]) as ol, \
@@ -100,6 +141,42 @@ class CoverTests(unittest.TestCase):
         edition = {"isbn_13": [ISBN], "key": "/books/OL123M"}
         with patch.object(covers, "_get", return_value=json.dumps(edition).encode()):
             self.assertIn("/olid/OL123M-L.jpg", covers._open_library_candidates(ISBN)[0])
+
+    def test_high_resolution_goodreads_work_cover_has_priority(self):
+        url = "https://images.gr-assets.com/books/123i/456.jpg"
+        with patch.object(covers.goodreads_metadata, "authorized", return_value=True), \
+             patch.object(covers, "_goodreads", return_value=[(artwork(750, 1125), "Goodreads", "exact")]) as exact, \
+             patch.object(covers.goodreads_metadata, "iter_work_covers", return_value=[url]) as work, \
+             patch.object(covers.goodreads_metadata, "goodreads_cover", return_value=artwork(650, 950)), \
+             patch.object(covers, "_open_library") as open_library, \
+             patch.object(covers, "_prh") as publisher:
+            result = covers.find_better_cover(ISBN, title="A book", author="Author")
+        work.assert_called_once_with("A book", "Author")
+        exact.assert_not_called()
+        open_library.assert_not_called()
+        publisher.assert_not_called()
+        self.assertEqual(result.source, "Goodreads (same work)")
+
+    def test_small_goodreads_cover_leaves_room_for_larger_fallback(self):
+        with patch.object(covers.goodreads_metadata, "authorized", return_value=True), \
+             patch.object(covers, "_goodreads", return_value=[(artwork(300, 450), "Goodreads", "gr")]), \
+             patch.object(covers, "_open_library", return_value=[(artwork(750, 1125), "Open Library", "ol")]), \
+             patch.object(covers, "_prh", return_value=[]):
+            result = covers.find_better_cover(ISBN)
+        self.assertEqual(result.source, "Open Library")
+
+    def test_review_options_include_smaller_distinct_covers(self):
+        small = artwork(200, 300)
+        large = artwork(720, 1080)
+        with patch.object(covers.goodreads_metadata, "authorized", return_value=True), \
+             patch.object(covers, "_goodreads", return_value=[(small, "Goodreads", "gr")]), \
+             patch.object(covers, "_prh", return_value=[(large, "Penguin Random House", "prh")]), \
+             patch.object(covers, "_open_library", return_value=[(small, "Open Library", "ol")]):
+            options = covers.find_cover_options(ISBN)
+            result = covers.find_better_cover(ISBN, current_size=(314, 500))
+        self.assertEqual([(c.source, c.width) for c in options],
+                         [("Goodreads", 200), ("Penguin Random House", 720)])
+        self.assertEqual(result.source, "Penguin Random House")
 
     def test_redirects_are_restricted(self):
         redirects = covers.ProviderRedirects("ol-cover", ISBN)

@@ -18,6 +18,7 @@ const sortNames = {
   title: 'Title A–Z', 'title-desc': 'Title Z–A', author: 'Author A–Z', shuffle: 'Shuffle', relevance: 'Relevance',
 };
 let books = [];
+let rankedCollections = [];
 let snapshot = {};
 let editor = null;
 let snapshotLoadFailed = false;
@@ -265,6 +266,8 @@ function bookCard(book, layout = 'grid', eager = false, scope = route) {
   const heading = node('h3');
   const title = bookLink(book, 'book-title');
   title.textContent = book.title;
+  const rank = scope?.collection && rankedCollections.find(c => c.id === scope.collection)?.ranks.get(book.id);
+  if (rank) heading.append(node('span', `#${rank} `, 'collection-rank'));
   heading.append(title);
   info.append(heading, node('p', book.author || '', 'author'));
   const cardStatus = scope?.view === 'browse' && scope.filters?.branch?.length && statusKind(status) === 'available'
@@ -321,7 +324,7 @@ function awardRecords(book) {
   });
 }
 function collections() {
-  const result = [time2026, ...interestDefinitions];
+  const result = [time2026, ...rankedCollections, ...interestDefinitions];
   const awards = [...new Set(books.flatMap(b => awardRecords(b).map(a => a.name)).filter(Boolean))].sort();
   for (const name of awards) result.push({
     id: 'award:' + name, name, description: 'Explore recognized books from the ' + name + '.',
@@ -504,6 +507,10 @@ function sortedBooks(list, r) {
   const publication = b => b.year || '';
   const copies = b => statusKind(getStatus(b)) === 'available' ? scopedCount(getStatus(b), r) : 0;
   const branches = b => scopedLocations(getStatus(b), r).length;
+  if (r.sort === 'curated') {
+    const ranks = rankedCollections.find(c => c.id === r.collection)?.ranks;
+    if (ranks) return [...list].sort((a, b) => ranks.get(a.id) - ranks.get(b.id));
+  }
   if (r.sort === 'shuffle') return shuffled(list, r.seed);
   const scores = b => {
     const q = r.q.toLowerCase().trim();
@@ -790,8 +797,8 @@ function renderCollections() {
   root.append(heading);
   const all = collections();
   for (const [title, list] of [
-    ['Reading lists', all.filter(c => c === time2026)],
-    ['By theme', all.filter(c => c !== time2026 && !c.id.startsWith('award:') && c.id !== 'booker-2024')],
+    ['Reading lists', all.filter(c => c === time2026 || c.ranks)],
+    ['By theme', all.filter(c => c !== time2026 && !c.ranks && !c.id.startsWith('award:') && c.id !== 'booker-2024')],
     ['By award', all.filter(c => c.id.startsWith('award:') || c.id === 'booker-2024')],
   ]) {
     if (!list.length) continue;
@@ -1016,13 +1023,24 @@ function render() {
     : (route.view === 'discover' ? 'HKPL Reading Room' : route.view[0].toUpperCase() + route.view.slice(1) + ' · HKPL Reading Room');
 }
 async function load() {
-  const [bookResponse, snapshotResponse] = await Promise.all([
+  const [bookResponse, snapshotResponse, collectionResponse] = await Promise.all([
     fetch('books.json', { cache: 'no-cache' }),
     fetch('availability.json', { cache: 'no-cache' }).catch(() => null),
+    fetch('collections.json', { cache: 'no-cache' }).catch(() => null),
   ]);
   if (!bookResponse.ok) throw new Error('Could not load books');
   books = await bookResponse.json();
   if (!Array.isArray(books)) throw new Error('Invalid books');
+  rankedCollections = [];
+  try {
+    if (collectionResponse?.ok) {
+      const definitions = (await collectionResponse.json()).collections;
+      rankedCollections = definitions.filter(c => c.type === 'ranked' && c.visible !== false).map(c => {
+        const ranks = new Map(c.members.map(m => [m.bookId, m.rank]));
+        return { id: c.id, name: c.title, description: c.description, ranks, match: b => ranks.has(b.id) };
+      });
+    }
+  } catch { /* The rest of the catalogue can load without reading lists. */ }
   try {
     if (!snapshotResponse?.ok) throw new Error('Could not load availability');
     snapshot = await snapshotResponse.json();

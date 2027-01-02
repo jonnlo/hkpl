@@ -1,4 +1,4 @@
-"""Find a larger edition cover on demand. Run with --help for the standalone CLI.
+"""Find a larger book cover on demand. Run with --help for the standalone CLI.
 
 Only documented, fixed provider endpoints are requested. No catalogue files are
 modified. Provider images are decoded and normalized before comparison.
@@ -7,6 +7,7 @@ modified. Provider images are decoded and normalized before comparison.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import io
 import json
 import math
@@ -15,11 +16,12 @@ import sys
 import warnings
 from dataclasses import dataclass
 from http.client import HTTPException
+from html.parser import HTMLParser
 from pathlib import Path
 from threading import Lock
 from time import monotonic, sleep
 from urllib.error import HTTPError
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from PIL import Image, ImageOps, ImageStat, UnidentifiedImageError
@@ -29,6 +31,7 @@ from isbn_metadata import USER_AGENT, canonical_isbn, isbn10_equivalent
 
 MAX_WIDTH = 800
 MAX_HEIGHT = 1200
+PREFERRED_WIDTH = 600
 MAX_JPEG_BYTES = 2 * 1024 * 1024
 MAX_DOWNLOAD_BYTES = 8 * 1024 * 1024
 MAX_METADATA_BYTES = 2 * 1024 * 1024
@@ -38,6 +41,9 @@ OL_COVERS = "https://covers.openlibrary.org"
 PRH = "https://images.randomhouse.com"
 PRH_LARGE_FORMATS = ("d/", "m/", "700jpg/")
 PRH_COVER_QUERY = "alt=none&quality=90"
+GOOGLE_BOOKS = "https://books.google.com/books"
+GOOGLE_BOOKS_CALLBACK = "hkplCover"
+HACHETTE_UK = "https://www.hachette.co.uk"
 _ol_lock = Lock()
 _last_ol_request = 0.0
 
@@ -152,6 +158,8 @@ def _safe_redirect(url, provider, isbn):
         return (parts.netloc in {"images.randomhouse.com", "images.penguinrandomhouse.com"}
                 and parts.path in {f"/cover/{variant}{isbn}" for variant in (*PRH_LARGE_FORMATS, "")}
                 and parts.query in ("", PRH_COVER_QUERY))
+    if provider == "hachette-page":
+        return _hachette_edition(url, isbn)
     return False
 
 
@@ -209,6 +217,9 @@ def _get(url, provider, isbn, limit, accept):
         with build_opener(redirects).open(request, timeout=8) as response:
             content_type = response.headers.get_content_type()
             if (accept == "application/json" and content_type != "application/json"
+                    or accept == "text/html" and content_type != "text/html"
+                    or accept == "application/javascript" and content_type not in (
+                        "application/javascript", "text/javascript")
                     or accept == "image/*" and not content_type.startswith("image/")):
                 return None
             data = response.read(limit + 1)
@@ -282,65 +293,163 @@ def _prh(isbn):
     return _download_candidates([default], "prh", isbn, "Penguin Random House")
 
 
+def _hachette_edition(url, isbn):
+    parts = urlsplit(url)
+    return (parts.scheme == "https" and parts.netloc == "www.hachette.co.uk"
+            and not parts.query and not parts.fragment
+            and bool(re.fullmatch(rf"/titles/[a-z0-9-]+/[a-z0-9-]+/{isbn}/?", parts.path)))
+
+
+class HachetteEditionMetadata(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.values = {}
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "meta":
+            attributes = dict(attrs)
+            name = attributes.get("property")
+            if name in ("og:url", "og:image"):
+                self.values.setdefault(name, attributes.get("content") or "")
+
+
+def _hachette_uk(isbn):
+    page = _get(f"{HACHETTE_UK}/?s={isbn}", "hachette-page", isbn, MAX_METADATA_BYTES, "text/html")
+    if not page:
+        return []
+    metadata = HachetteEditionMetadata()
+    metadata.feed(page.decode("utf-8", errors="replace"))
+    if not _hachette_edition(metadata.values.get("og:url", ""), isbn):
+        return []
+    url = metadata.values.get("og:image", "")
+    parts = urlsplit(url)
+    if (parts.scheme != "https" or parts.netloc != "www.hachette.co.uk" or parts.fragment
+            or not re.fullmatch(r"/wp-content/uploads/[0-9]{4}/[0-9]{2}/[\w.-]+\.(?:jpe?g|png|webp)", parts.path, re.I)):
+        return []
+    return _download_candidates([url], "hachette-cover", isbn, "Hachette UK")
+
+
+def _google_books(isbn):
+    bib_key = f"ISBN:{isbn}"
+    query = urlencode({"jscmd": "viewapi", "bibkeys": bib_key, "callback": GOOGLE_BOOKS_CALLBACK})
+    response = _get(f"{GOOGLE_BOOKS}?{query}", "google-books", isbn,
+                    MAX_METADATA_BYTES, "application/javascript")
+    if response is None:
+        return []
+    # Dynamic Links wraps JSON in a named callback. Parse the data without executing it.
+    text = response.decode("utf-8").strip()
+    wrapper = re.fullmatch(rf"{GOOGLE_BOOKS_CALLBACK}\((.*)\);?", text, flags=re.DOTALL)
+    if not wrapper:
+        raise ValueError("Unexpected Google Books response")
+    records = json.loads(wrapper[1])
+    if not isinstance(records, dict):
+        raise ValueError("Invalid Google Books records")
+    record = records.get(bib_key) or {}
+    if not isinstance(record, dict) or record.get("bib_key") != bib_key:
+        return []
+    url = record.get("thumbnail_url")
+    if not isinstance(url, str):
+        return []
+    parts = urlsplit(url)
+    if (parts.scheme not in ("http", "https") or parts.netloc != "books.google.com"
+            or parts.path not in ("/books", "/books/content") or parts.fragment):
+        return []
+    params = parse_qs(parts.query, max_num_fields=10)
+    if (not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", params.get("id", [""])[0])
+            or params.get("img") != ["1"]):
+        return []
+    cover_url = urlunsplit(parts._replace(scheme="https"))
+    return _download_candidates([cover_url], "google-books-cover", isbn, "Google Books")
+
+
 def _goodreads(isbn):
     # The existing provider enforces operator authorization and exact ISBN match.
     metadata = goodreads_metadata.GoodreadsProvider().lookup(isbn)
     url = goodreads_metadata.safe_cover((metadata or {}).get("cover"))
-    if not url:
-        return []
-    try:
-        data = goodreads_metadata.goodreads_cover(url)
-    except HTTPError as error:
-        if error.code in (404, 410):
-            return []
-        raise
-    return [(data, "Goodreads", url)] if data else []
+    return _download_goodreads(url, "Goodreads")
 
 
-def find_better_cover(isbn, *, current_size=(0, 0)) -> CoverResult | None:
-    """Find the best normalized cover for this ISBN; never writes files.
+def _download_goodreads(url, source):
+    for candidate in goodreads_metadata.cover_url_variants(url):
+        try:
+            data = goodreads_metadata.goodreads_cover(candidate)
+        except HTTPError as error:
+            if error.code in (404, 410):
+                continue
+            raise
+        if data:
+            return [(data, source, candidate)]
+    return []
 
-    Raises ValueError for invalid inputs and OSError if every attempted provider
-    fails unexpectedly. Missing or unusable covers are treated as no match.
-    """
+
+def _iter_cover_candidates(isbn, title, author):
     if not isinstance(isbn, str) or not (isbn := canonical_isbn(isbn)):
         raise ValueError("Enter a valid ISBN-10 or ISBN-13")
+    providers = []
+    if goodreads_metadata.authorized():
+        if title and author:
+            def goodreads_work(_isbn):
+                for url in goodreads_metadata.iter_work_covers(title, author):
+                    yield from _download_goodreads(url, "Goodreads (same work)")
+            providers.append(goodreads_work)
+        providers.append(_goodreads)
+    providers.extend((_hachette_uk, _prh, _open_library, _google_books))
+    failures = []
+    attempted_urls = set()
+    image_hashes = set()
+    for provider in providers:
+        try:
+            for data, source, url in provider(isbn):
+                if url in attempted_urls:
+                    continue
+                attempted_urls.add(url)
+                normalized = normalize_cover(data)
+                if not normalized:
+                    continue
+                image, width, height = normalized
+                digest = hashlib.sha256(image).digest()
+                if digest in image_hashes:
+                    continue
+                image_hashes.add(digest)
+                yield CoverResult(image, width, height, source, url)
+        except (OSError, ValueError, HTTPException) as error:
+            failures.append(error)
+    if not image_hashes and len(failures) == len(providers):
+        raise OSError("All cover providers failed. Try again later.") from failures[0]
+
+
+def find_cover_options(isbn, *, title="", author="") -> list[CoverResult]:
+    """Return distinct usable covers in provider order for manual review."""
+    return list(_iter_cover_candidates(isbn, title, author))
+
+
+def find_better_cover(isbn, *, current_size=(0, 0), title="", author="") -> CoverResult | None:
+    """Find a resolution upgrade, preferring qualifying Goodreads covers."""
     if (not isinstance(current_size, (tuple, list)) or len(current_size) != 2
             or any(type(value) is not int or not 0 <= value <= 65535 for value in current_size)
             or (current_size[0] == 0) != (current_size[1] == 0)):
         raise ValueError("Invalid current cover dimensions")
-    providers = [_open_library, _prh]
-    if goodreads_metadata.authorized():
-        providers.append(_goodreads)
     best = None
-    failures = []
-    for provider in providers:
-        try:
-            candidates = provider(isbn)
-        except (OSError, ValueError, HTTPException) as error:
-            failures.append(error)
+    for result in _iter_cover_candidates(isbn, title, author):
+        if not materially_better((result.width, result.height), current_size):
             continue
-        for data, source, url in candidates:
-            normalized = normalize_cover(data)
-            if not normalized:
-                continue
-            image, width, height = normalized
-            if not materially_better((width, height), current_size):
-                continue
-            if best is None or width * height > best.width * best.height:
-                best = CoverResult(image, width, height, source, url)
-    if len(failures) == len(providers):
-        raise OSError("All cover providers failed. Try again later.") from failures[0]
+        if result.source.startswith("Goodreads") and result.width >= PREFERRED_WIDTH:
+            return result
+        if best is None or result.width * result.height > best.width * best.height:
+            best = result
     return best
 
 
-def _catalogue_size(catalogue, isbn):
-    """Read the matching local cover without allowing paths outside covers/."""
+def _catalogue_book(catalogue, isbn):
     records = json.loads(catalogue.read_text(encoding="utf-8"))
     if not isinstance(records, list):
         raise ValueError("Expected a catalogue list")
-    book = next((record for record in records if isinstance(record, dict)
-                 and canonical_isbn(str(record.get("isbn", ""))) == isbn), None)
+    return next((record for record in records if isinstance(record, dict)
+                 and canonical_isbn(str(record.get("isbn", ""))) == isbn), {})
+
+
+def _catalogue_size(catalogue, book):
+    """Read the matching local cover without allowing paths outside covers/."""
     if not book or not book.get("cover"):
         return (0, 0)
     cover = book["cover"]
@@ -368,15 +477,20 @@ def main(argv=None):
     parser.add_argument("--catalogue", type=Path, default=Path(__file__).resolve().parents[1] / "books.json",
                         help="Catalogue to check for the current cover (default: repository books.json)")
     parser.add_argument("--current", type=Path, help="Compare against this image instead of the catalogue")
+    parser.add_argument("--title", help="Book title for Goodreads work lookup (defaults to the matching catalogue record)")
+    parser.add_argument("--author", help="Book author for Goodreads work lookup (defaults to the matching catalogue record)")
     parser.add_argument("--output", type=Path, help="Write the selected JPEG to a new file; otherwise preview only")
     args = parser.parse_args(argv)
     isbn = canonical_isbn(args.isbn)
     if not isbn:
         parser.error("Enter a valid ISBN-10 or ISBN-13")
     try:
+        book = _catalogue_book(args.catalogue, isbn) if args.catalogue.exists() else {}
         current = (_file_dimensions(args.current) if args.current else
-                   _catalogue_size(args.catalogue, isbn) if args.catalogue.exists() else (0, 0))
-        result = find_better_cover(isbn, current_size=current)
+                   _catalogue_size(args.catalogue, book))
+        title, author = args.title or book.get("title"), args.author or book.get("author")
+        identity = {"title": title, "author": author} if title and author else {}
+        result = find_better_cover(isbn, current_size=current, **identity)
         if result is None:
             print(json.dumps({"isbn": isbn, "current": current, "status": "no_better_cover"}))
             return 1

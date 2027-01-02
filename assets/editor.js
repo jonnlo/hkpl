@@ -236,6 +236,12 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
   let undoCover;
   let coverRequest = null;
   let coverRevision = 0;
+  let pickerEdition = '';
+  let pickerIdentity = '';
+  const coverPicker = node('section', '', 'cover-picker');
+  coverPicker.hidden = true;
+  coverPicker.setAttribute('aria-label', 'Cover options');
+  coverMessage.after(coverPicker);
   let busy = false;
   let refreshingId = '';
 
@@ -253,13 +259,93 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
   function cancelCover() {
     coverRequest?.controller.abort();
     coverRequest = null;
+    clearCoverPicker();
     refreshControls();
   }
 
-  async function stageCover(prepare, { failure, pending = 'Preparing cover…', edition = '', keepPrevious = false } = {}) {
+  function clearCoverPicker() {
+    pickerEdition = '';
+    pickerIdentity = '';
+    coverPicker.hidden = true;
+    coverPicker.replaceChildren();
+  }
+
+  function coverIdentity() {
+    return JSON.stringify([form.elements.title.value.trim(), form.elements.author.value.trim()]);
+  }
+
+  function invalidateCoverIdentity() {
+    const identity = coverIdentity();
+    if (coverRequest?.identity !== undefined && coverRequest.identity !== identity) {
+      cancelCover();
+      coverMessage.textContent = '';
+    } else if (pickerIdentity && pickerIdentity !== identity) {
+      clearCoverPicker();
+      coverMessage.textContent = '';
+    }
+  }
+
+  function showCoverPicker(candidates, edition, identity) {
+    clearCoverPicker();
+    if (!candidates.length) return;
+    pickerEdition = edition;
+    pickerIdentity = identity;
+    coverPicker.append(node('h3', 'Cover options'), node('p', 'Choose a jacket to preview it. Your current cover stays in place until you use a cover.', 'field-message'));
+    const grid = node('div', '', 'cover-picker-grid');
+    const preview = node('div', '', 'cover-option-preview');
+    preview.hidden = true;
+    const previewImage = node('img');
+    previewImage.alt = 'Selected jacket preview';
+    const previewLabel = node('p', '', 'field-message');
+    const use = node('button', 'Use this cover', 'button');
+    use.type = 'button';
+    let selected = null;
+    use.addEventListener('click', () => {
+      if (!selected) return;
+      const { candidate, label } = selected;
+      cancelCover();
+      coverRevision++;
+      if (undoCover === undefined) undoCover = coverUpload;
+      coverUpload = { image: candidate.image, edition };
+      coverMessage.textContent = `${label}. Review the cover and save to keep it.`;
+      updateCover();
+      coverUndo.focus();
+    });
+    preview.append(previewImage, previewLabel, use);
+    for (const candidate of candidates) {
+      const button = node('button', '', 'cover-option');
+      button.type = 'button';
+      const image = node('img');
+      image.src = `data:image/jpeg;base64,${candidate.image}`;
+      image.alt = '';
+      const label = `${candidate.source} · ${candidate.width} × ${candidate.height} px`;
+      button.append(image, node('span', label));
+      button.setAttribute('aria-label', `Preview ${label}`);
+      button.setAttribute('aria-pressed', 'false');
+      button.addEventListener('click', () => {
+        selected = { candidate, label };
+        for (const option of grid.children) option.setAttribute('aria-pressed', String(option === button));
+        previewImage.src = image.src;
+        previewLabel.textContent = label;
+        preview.hidden = false;
+      });
+      grid.append(button);
+    }
+    const dismiss = node('button', 'Close cover options', 'text-button');
+    dismiss.type = 'button';
+    dismiss.addEventListener('click', () => {
+      clearCoverPicker();
+      coverMessage.textContent = 'Cover options closed. Current cover unchanged.';
+      coverFind.focus();
+    });
+    coverPicker.append(grid, preview, dismiss);
+    coverPicker.hidden = false;
+  }
+
+  async function stageCover(prepare, { failure, pending = 'Preparing cover…', edition = '', identity } = {}) {
     cancelCover();
     coverRevision++;
-    const request = { controller: new AbortController(), edition };
+    const request = { controller: new AbortController(), edition, identity };
     coverRequest = request;
     coverMessage.textContent = pending;
     updateCover();
@@ -268,8 +354,7 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
       const { image, message } = await prepare(request.controller.signal);
       if (coverRequest !== request) return;
       if (image) {
-        if (!keepPrevious) undoCover = undefined;
-        else if (undoCover === undefined) undoCover = coverUpload;
+        undoCover = undefined;
         coverUpload = { image, edition };
       }
       coverMessage.textContent = message || 'Cover ready. Save the book to keep it.';
@@ -277,7 +362,8 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
       if (coverRequest === request) coverMessage.textContent = failure || error.message;
     } finally {
       if (coverRequest === request) {
-        cancelCover();
+        coverRequest = null;
+        refreshControls();
         updateCover();
       }
     }
@@ -423,19 +509,23 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
       isbn.focus();
       return;
     }
+    const identity = coverIdentity();
+    const [title, author] = JSON.parse(identity);
     stageCover(async signal => {
       const [width, height] = cover.getAttribute('src')
         ? await cover.decode().then(() => [cover.naturalWidth, cover.naturalHeight], () => [0, 0])
         : [0, 0];
-      const query = new URLSearchParams({ isbn: value, width, height });
-      const { cover: candidate } = await jsonRequest(`api/cover/search?${query}`, undefined, signal);
-      if (!candidate) return { message: 'No higher-resolution cover found for this ISBN.' };
-      return {
-        image: candidate.image,
-        message: `${candidate.source} · ${candidate.width} × ${candidate.height} px. Review the cover and save to keep it.`,
-      };
-    }, { edition: normalizedIsbn(value), pending: 'Looking for a higher-resolution cover…', keepPrevious: true });
+      const query = new URLSearchParams({ isbn: value, width, height, options: '1',
+        title, author });
+      const { covers = [] } = await jsonRequest(`api/cover/search?${query}`, undefined, signal);
+      if (signal.aborted) return {};
+      showCoverPicker(covers, normalizedIsbn(value), identity);
+      return { message: covers.length ? 'Choose a cover to preview.' : 'No cover options found for this book.' };
+    }, { edition: normalizedIsbn(value), identity, pending: 'Looking for cover options…' });
   });
+  for (const field of [form.elements.title, form.elements.author]) {
+    field.addEventListener('input', invalidateCoverIdentity);
+  }
   coverUndo.addEventListener('click', () => {
     cancelCover();
     coverRevision++;
@@ -472,6 +562,7 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
     cancelLookup();
     isbnMessage.textContent = '';
     const edition = normalizedIsbn(isbn.value);
+    if (pickerEdition && edition !== pickerEdition) clearCoverPicker();
     if (importedIsbn && edition !== importedIsbn) {
       for (const [key, value] of Object.entries(importedFields)) {
         if (form.elements[key].value === value) form.elements[key].value = '';
@@ -524,6 +615,7 @@ export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
         form.elements[key].value = value;
         importedFields[key] = form.elements[key].value;
       }
+      invalidateCoverIdentity();
       const attributions = {
         summarySource: result.origins?.summary || result.metadata.summarySource,
         metadataSource: importAttribution(values, result.origins || {}),

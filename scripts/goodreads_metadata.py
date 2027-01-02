@@ -3,6 +3,7 @@
 import json
 import os
 import re
+import unicodedata
 from datetime import datetime, timezone
 from functools import lru_cache
 from html.parser import HTMLParser
@@ -134,6 +135,114 @@ def goodreads_cover(url):
         limit = 8 * 1024 * 1024
         image = response.read(limit + 1)
         return image if image.startswith(b"\xff\xd8\xff") and len(image) <= limit else None
+
+
+def _normalized_name(value):
+    value = unicodedata.normalize("NFKC", text_value(value)).casefold()
+    return " ".join(re.findall(r"[^\W_]+", value, re.UNICODE))
+
+
+def _same_work_title(left, right):
+    """Allow a subtitle on one record when the complete main title agrees."""
+    left, right = text_value(left), text_value(right)
+    if not left or not right:
+        return False
+    if _normalized_name(left) == _normalized_name(right):
+        return True
+    # Two different subtitles may identify different works.
+    if (":" in left) == (":" in right):
+        return False
+    return _normalized_name(left.split(":", 1)[0]) == _normalized_name(right.split(":", 1)[0])
+
+
+def _book_page_cover(html, book_id, title, author):
+    """Read only the main edition on a Goodreads page and verify its identity."""
+    page = BookPage()
+    page.feed(html)
+    for kind, raw in page.scripts:
+        if kind != "__NEXT_DATA__":
+            continue
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            continue
+        state = object_value(object_value(object_value(data).get("props")).get("pageProps")).get("apolloState")
+        state = object_value(state)
+
+        def resolve(value):
+            value = object_value(value)
+            ref = value.get("__ref")
+            return object_value(state.get(ref)) if isinstance(ref, str) else value
+
+        root = object_value(state.get("ROOT_QUERY"))
+        book = next((resolve(value) for key, value in root.items() if key.startswith("getBookByLegacyId(")), {})
+        if not book:
+            canonical = re.search(r"^https://www\.goodreads\.com/book/show/([0-9]+)(?:[.\-/?#]|$)", page.canonical)
+            if canonical and canonical[1] == book_id:
+                book = next((value for key, value in state.items() if key.startswith("Book:")
+                             and isinstance(value, dict) and str(value.get("legacyId")) == book_id), {})
+        if not book or (book.get("legacyId") is not None and str(book["legacyId"]) != book_id):
+            continue
+        if not _same_work_title(book.get("title"), title):
+            continue
+        primary = object_value(book.get("primaryContributorEdge"))
+        name = resolve(primary.get("node")).get("name")
+        if not _normalized_name(name) or _normalized_name(name) != _normalized_name(author):
+            continue
+        url = safe_cover(book.get("imageUrl"))
+        if url:
+            return url
+    return None
+
+
+def cover_url_variants(url):
+    # Goodreads serves size variants of the same image with an _SX/_SY suffix.
+    if not safe_cover(url):
+        return ()
+    larger = re.sub(r"_S[XY][0-9]{1,4}_\.jpe?g$", "_SY1200_.jpg", url, flags=re.IGNORECASE)
+    return tuple(dict.fromkeys((safe_cover(larger) or url, url)))
+
+
+def iter_work_covers(title, author):
+    """Yield covers for verified same-title, same-author editions when authorized.
+
+    This lookup is separate from the exact-ISBN metadata provider.
+    """
+    require_authorization()
+    title, author = text_value(title), text_value(author)
+    if not _normalized_name(title) or not _normalized_name(author):
+        return
+    window = int(monotonic() // 900)
+    base = title.split(":", 1)[0]
+    queries = dict.fromkeys((f"{base} {author}", base))
+    seen = set()
+    yielded = set()
+    for query in queries:
+        raw = goodreads_page("/book/auto_complete?" + urlencode({"format": "json", "q": query}), window)
+        if raw is None:
+            continue
+        candidates = json.loads(raw)
+        if not isinstance(candidates, list):
+            raise ValueError("Unexpected Goodreads discovery response")
+        for candidate in candidates[:6]:
+            candidate = object_value(candidate)
+            book_id = str(candidate.get("bookId", ""))
+            if not re.fullmatch(r"[0-9]{1,15}", book_id) or book_id in seen:
+                continue
+            if not _same_work_title(candidate.get("title"), title):
+                continue
+            candidate_author = candidate.get("authorName") or object_value(candidate.get("author")).get("name")
+            if candidate_author and _normalized_name(candidate_author) != _normalized_name(author):
+                continue
+            seen.add(book_id)
+            html = goodreads_page(f"/book/show/{book_id}.xml", window)
+            if html:
+                url = _book_page_cover(html, book_id, title, author)
+                if url and url not in yielded:
+                    yielded.add(url)
+                    yield url
+                    if len(yielded) >= 3:
+                        return
 
 
 def parse_goodreads(html, isbn):

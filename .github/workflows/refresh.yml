@@ -12,6 +12,7 @@ on:
       - assets/**
       - covers/**
       - books.json
+      - collections.json
       - scripts/**
       - requirements.txt
       - .github/workflows/refresh.yml
@@ -76,7 +77,7 @@ jobs:
       - name: Stage the static site
         run: |
           mkdir -p _site/assets
-          cp index.html books.json availability.json _site/
+          cp index.html books.json collections.json availability.json _site/
           cp assets/site.css assets/app.js _site/assets/
           if [[ -d covers ]]; then
             mkdir -p _site/covers

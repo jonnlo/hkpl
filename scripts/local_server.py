@@ -18,13 +18,13 @@ from catalogue import (
     AVAILABILITY, BOOKS, ROOT, fetch_published_availability, identity, merge_published_availability,
     now, read_json, update_book, write_bytes, write_json,
 )
-from fetch_covers import find_better_cover
+from fetch_covers import find_better_cover, find_cover_options
 from goodreads_metadata import goodreads_cover
 from hkpl_search import make_session
 from isbn_metadata import COVERS, canonical_isbn, lookup_isbn, open_library_cover
 
 
-SITE_FILES = {"/", "/index.html", "/books.json", "/availability.json",
+SITE_FILES = {"/", "/index.html", "/books.json", "/availability.json", "/collections.json",
               "/assets/site.css", "/assets/app.js", "/assets/editor.js", "/assets/editor.css"}
 LOCK = Lock()
 COVER_PATH = re.compile(r"covers/[a-zA-Z0-9_-]+\.jpe?g", re.IGNORECASE)
@@ -380,10 +380,17 @@ class Handler(SimpleHTTPRequestHandler):
 
     def search_covers(self, query):
         try:
-            values = parse_qs(query, keep_blank_values=True, max_num_fields=3)
+            values = parse_qs(query, keep_blank_values=True, max_num_fields=6)
             isbn, = values["isbn"]
             width, = values["width"]
             height, = values["height"]
+            title, = values.get("title", [""])
+            author, = values.get("author", [""])
+            options, = values.get("options", ["0"])
+            if options not in ("0", "1"):
+                raise ValueError("Invalid cover search mode.")
+            if max(len(title), len(author)) > 300:
+                raise ValueError("Cover search identity is too long.")
         except (KeyError, ValueError):
             return self.send_json(400, {"error": "Invalid cover search."})
         isbn = canonical_isbn(isbn)
@@ -395,16 +402,22 @@ class Handler(SimpleHTTPRequestHandler):
         if max(current_size) > 65535 or bool(current_size[0]) != bool(current_size[1]):
             return self.send_json(400, {"error": "Invalid cover dimensions."})
         try:
-            match = find_better_cover(isbn, current_size=current_size)
+            identity = {"title": title, "author": author} if title and author else {}
+            if options == "1":
+                matches = find_cover_options(isbn, **identity)
+                return self.send_json(200, {"covers": [self.cover_candidate(match) for match in matches]})
+            match = find_better_cover(isbn, current_size=current_size, **identity)
         except (OSError, ValueError) as error:
             self.log_error("Cover search unavailable: %s", error)
             return self.send_json(502, {"error": "Cover search is unavailable. Try again or import an image."})
-        if not match:
-            return self.send_json(200, {"cover": None})
-        return self.send_json(200, {"cover": {
+        return self.send_json(200, {"cover": self.cover_candidate(match) if match else None})
+
+    @staticmethod
+    def cover_candidate(match):
+        return {
             "image": base64.b64encode(match.image).decode("ascii"),
             "width": match.width, "height": match.height, "source": match.source,
-        }})
+        }
 
     def do_POST(self):
         routes = {"/api/book", "/api/delete", "/api/refresh", "/api/refresh-all", "/api/sync-availability"}

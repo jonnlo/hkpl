@@ -1,0 +1,418 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "hkpl-adult-fiction-2025",
+      "title": "HKPL Top 100 Most Borrowed Books 2025 — Adult Fiction",
+      "description": "",
+      "sourceUrl": "https://www.hkpl.gov.hk/en/collections/top-100-most-borrowed/2025/en-adult-lending-fiction.html",
+      "group": "reading",
+      "type": "ranked",
+      "visible": true,
+      "featured": "none",
+      "coverBookIds": [],
+      "members": [
+        {
+          "bookId": "a4d3ac38e8734956ad5e03e361f64080",
+          "rank": 1
+        },
+        {
+          "bookId": "bce3123e985246ad99dfdff10186e8d2",
+          "rank": 2
+        },
+        {
+          "bookId": "54528bcb36794f6ca4b9fbb27e0ba2f5",
+          "rank": 3
+        },
+        {
+          "bookId": "9b12334c4ac2491ba041b67be052d5ff",
+          "rank": 4
+        },
+        {
+          "bookId": "3c81061733ea4161a9b4eda671f9904a",
+          "rank": 5
+        },
+        {
+          "bookId": "269d5b7977ff411a8742dfde8e04689d",
+          "rank": 6
+        },
+        {
+          "bookId": "89fda3a4a5524decb91907214bbf9763",
+          "rank": 7
+        },
+        {
+          "bookId": "c6645f276f3d41c69a0a8c7118a81b23",
+          "rank": 8
+        },
+        {
+          "bookId": "f3279b310a3541c3a17a3971e13899ff",
+          "rank": 9
+        },
+        {
+          "bookId": "3873bbe222cf4ca6a75a3649f00c8c1c",
+          "rank": 10
+        },
+        {
+          "bookId": "b47ab7f288c542068ed67bc0d473b40d",
+          "rank": 11
+        },
+        {
+          "bookId": "835252d8346746d0a0aac18b857d35fd",
+          "rank": 12
+        },
+        {
+          "bookId": "f766ea2a6a21440fadbfeb957a1c8cde",
+          "rank": 13
+        },
+        {
+          "bookId": "cbb8009bed0e460daf2b5261039a710c",
+          "rank": 14
+        },
+        {
+          "bookId": "6393c2575773426fa13b5f87bae4e5bf",
+          "rank": 15
+        },
+        {
+          "bookId": "13416ebb6b404f248ad58d93cd2e8046",
+          "rank": 16
+        },
+        {
+          "bookId": "7eb3e5d4e31e40ca903c109a31521bfb",
+          "rank": 17
+        },
+        {
+          "bookId": "ea3c2dfdee67466b9c2400c8f54395d5",
+          "rank": 18
+        },
+        {
+          "bookId": "07955018651d48dfac27561616601431",
+          "rank": 19
+        },
+        {
+          "bookId": "a865c6cef9ef490fa1659c956c1d789a",
+          "rank": 20
+        },
+        {
+          "bookId": "05acec36385f4630a2aaeee83bbcc3a4",
+          "rank": 21
+        },
+        {
+          "bookId": "be6214a3cb864813956391b776b59797",
+          "rank": 22
+        },
+        {
+          "bookId": "37658f8eb92f4e728083131aa1b4a903",
+          "rank": 23
+        },
+        {
+          "bookId": "a72d53172ffa4b50a000a7cf64dd907e",
+          "rank": 24
+        },
+        {
+          "bookId": "d9398c3cbf904c378ac48f434dbf4cef",
+          "rank": 25
+        },
+        {
+          "bookId": "901d2aeea78a4cc1a4cd71348d526068",
+          "rank": 26
+        },
+        {
+          "bookId": "a52c02a0e7384bfd965881e790266520",
+          "rank": 27
+        },
+        {
+          "bookId": "5f28ba50eb814926b8bce5c0a9db28ac",
+          "rank": 28
+        },
+        {
+          "bookId": "c6e226bc77114b19b3f289a419ae4c74",
+          "rank": 29
+        },
+        {
+          "bookId": "8e8548de9b06411ba0c65f732909b900",
+          "rank": 30
+        },
+        {
+          "bookId": "b39f77050c7c4d1abdcee96ba9404b70",
+          "rank": 31
+        },
+        {
+          "bookId": "d5a819bbd67849f9a3f5a7b65e567b42",
+          "rank": 32
+        },
+        {
+          "bookId": "7263b988013d4e0db275f6e5283d8fde",
+          "rank": 33
+        },
+        {
+          "bookId": "ed797927df544cf5b00624a00b1ce0c2",
+          "rank": 34
+        },
+        {
+          "bookId": "0efba1aa50f14f2ca40bb5428646b6f2",
+          "rank": 35
+        },
+        {
+          "bookId": "c72afff627d941ae94becd2da91931c0",
+          "rank": 36
+        },
+        {
+          "bookId": "bda9984eedd94492b02a5bbf437a63f9",
+          "rank": 37
+        },
+        {
+          "bookId": "c656e16915684f059c8dd8850cbaf8f9",
+          "rank": 38
+        },
+        {
+          "bookId": "88344031c5b543f8a36663e98c645df4",
+          "rank": 39
+        },
+        {
+          "bookId": "7050c8fb8173483cb72ec7efdd6ab191",
+          "rank": 40
+        },
+        {
+          "bookId": "5022dd4d4a27465195098261662b1534",
+          "rank": 41
+        },
+        {
+          "bookId": "e0e642d42cc54b538e1b8b9237ca9ee1",
+          "rank": 42
+        },
+        {
+          "bookId": "66522c6639944526be6de6207f7c2e72",
+          "rank": 43
+        },
+        {
+          "bookId": "682fb9cd932f4bca8f19649056104bed",
+          "rank": 44
+        },
+        {
+          "bookId": "eeaa825fcc7140fbbd86168d740f3912",
+          "rank": 45
+        },
+        {
+          "bookId": "d018c1b08936473981a8f4a9737da590",
+          "rank": 46
+        },
+        {
+          "bookId": "666e3ee7df43445e98e48916e2b77253",
+          "rank": 47
+        },
+        {
+          "bookId": "66553f13e0dd45b0829aacb995a71616",
+          "rank": 48
+        },
+        {
+          "bookId": "7218a798019e42ae87dbcc26472a1bee",
+          "rank": 49
+        },
+        {
+          "bookId": "26d465e450a94668855e1dbbe0270345",
+          "rank": 50
+        },
+        {
+          "bookId": "5597bd02698d47c2b0226b45a481d3c6",
+          "rank": 51
+        },
+        {
+          "bookId": "57ed6cdafd12412b9d9c8fae8be5684c",
+          "rank": 52
+        },
+        {
+          "bookId": "5c516bde83fb4f0da90faa9812892472",
+          "rank": 53
+        },
+        {
+          "bookId": "c88c5f75a72b4763968cbdbb46e77d64",
+          "rank": 54
+        },
+        {
+          "bookId": "53ab61e4eef248e18841cfff1d53f833",
+          "rank": 55
+        },
+        {
+          "bookId": "3b404647f7df447ea5929886da7b2715",
+          "rank": 56
+        },
+        {
+          "bookId": "28472e99817941fe95361f4ed007474e",
+          "rank": 57
+        },
+        {
+          "bookId": "926c9624ce484ae5bca2c66b523f8619",
+          "rank": 58
+        },
+        {
+          "bookId": "d090abaf4c43459282faa0ecc09bcbde",
+          "rank": 59
+        },
+        {
+          "bookId": "1f11c48ef0334e078664c120ffd6c10b",
+          "rank": 60
+        },
+        {
+          "bookId": "dfc77265de88405186804b3f6f00bf60",
+          "rank": 61
+        },
+        {
+          "bookId": "e869eecd08944c4da7621e298390f80f",
+          "rank": 62
+        },
+        {
+          "bookId": "42e15314799d4de2a2afafa011aac7b0",
+          "rank": 63
+        },
+        {
+          "bookId": "44a2a7ec947f4b8c9fc2094989f0b234",
+          "rank": 64
+        },
+        {
+          "bookId": "397a943ab0ec4815a774aee96a329724",
+          "rank": 65
+        },
+        {
+          "bookId": "ada75c3d7ad5491b99a67a1166f78285",
+          "rank": 66
+        },
+        {
+          "bookId": "e30a6e976ab14f43835e92c70953cdb8",
+          "rank": 67
+        },
+        {
+          "bookId": "2e3bde9471bf40a1a3384acba968aa68",
+          "rank": 68
+        },
+        {
+          "bookId": "5ae6f7f2255f44efb77adffa4b095a8f",
+          "rank": 69
+        },
+        {
+          "bookId": "6e198f100bbd4c0f9950c19f463f39f4",
+          "rank": 70
+        },
+        {
+          "bookId": "ebefd99436154444af9e055f35008461",
+          "rank": 71
+        },
+        {
+          "bookId": "d81a5263c0b2495799a35bc03e24fb3e",
+          "rank": 72
+        },
+        {
+          "bookId": "f1f2e0b77c8d4ae383dcd5d84acfdcde",
+          "rank": 73
+        },
+        {
+          "bookId": "3969ebacec2248d0a2b3700fe752d4c0",
+          "rank": 74
+        },
+        {
+          "bookId": "b6604e960fcd49078a2b773a2fb23b87",
+          "rank": 75
+        },
+        {
+          "bookId": "ffccec45b21a4abab1650b8788c20bdd",
+          "rank": 76
+        },
+        {
+          "bookId": "e17e3f41a7654352b6ac778eb58670df",
+          "rank": 77
+        },
+        {
+          "bookId": "27f82dda066b41b28aee5ce0c3e12002",
+          "rank": 78
+        },
+        {
+          "bookId": "91dc73d5504a4cb5824b014e4c287738",
+          "rank": 79
+        },
+        {
+          "bookId": "8bf2e92a4ca14180b0a8321999ed4735",
+          "rank": 80
+        },
+        {
+          "bookId": "13b32e2b8c394011a9d2be537c20c3db",
+          "rank": 81
+        },
+        {
+          "bookId": "d1c1aa48815140ffa475800848b2776e",
+          "rank": 82
+        },
+        {
+          "bookId": "eec8468278964c51831adefa678b3ce8",
+          "rank": 83
+        },
+        {
+          "bookId": "6a77803b6cb94ff99b95718c70c4ecdf",
+          "rank": 84
+        },
+        {
+          "bookId": "49ceb204eac74bec8a06e758dc391717",
+          "rank": 85
+        },
+        {
+          "bookId": "6974563f92ef4a28b359f4738be5382c",
+          "rank": 86
+        },
+        {
+          "bookId": "e292fca569e44908b3e1ceb2b79ce83c",
+          "rank": 87
+        },
+        {
+          "bookId": "342b7d953686404ab0ae68d280059b19",
+          "rank": 88
+        },
+        {
+          "bookId": "4fc73ceae6e6411caadb4dea686feb17",
+          "rank": 89
+        },
+        {
+          "bookId": "5653b83c7c7a498fbb287fc737d38d1e",
+          "rank": 90
+        },
+        {
+          "bookId": "042b9ee06caa4b2797cc9ed05df2450e",
+          "rank": 91
+        },
+        {
+          "bookId": "9765bbbe996d4f63a3a9f2daaa980503",
+          "rank": 92
+        },
+        {
+          "bookId": "2157e3f1cd494f8aa388b7f5a330318b",
+          "rank": 93
+        },
+        {
+          "bookId": "ff01b135efea4cb189d12ec854382a42",
+          "rank": 94
+        },
+        {
+          "bookId": "764449822df84e3d995835a5267ac970",
+          "rank": 95
+        },
+        {
+          "bookId": "2bc049d4c82945f8b020b4c2866c37aa",
+          "rank": 96
+        },
+        {
+          "bookId": "536b1e3fea934fd8b932d77b20ace699",
+          "rank": 97
+        },
+        {
+          "bookId": "75a9135ce57e4d4e8caf9476f169fbad",
+          "rank": 98
+        },
+        {
+          "bookId": "50cb8aeffa1d4f908937fe72d6a9d40a",
+          "rank": 99
+        },
+        {
+          "bookId": "6eabd57e731e41a4850af75d590c6357",
+          "rank": 100
+        }
+      ]
+    }
+  ]
+}

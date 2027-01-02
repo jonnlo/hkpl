@@ -20,6 +20,23 @@
 .cover-controls > label:not(:first-child) { margin-top: 8px; }
 .import-row { display: flex; gap: 8px; margin-top: 5px; }
 .cover-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.cover-picker { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.cover-picker[hidden] { display: none; }
+.cover-picker h3 { margin: 0; font-size: 1rem; }
+.cover-picker-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(95px, 1fr)); gap: 8px; margin: 10px 0; }
+.cover-option {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 8px; border: 1px solid var(--line); border-radius: 5px;
+  background: var(--surface, #fffdf7); color: var(--ink); cursor: pointer;
+  font: inherit; font-size: .75rem; text-align: center; overflow-wrap: anywhere;
+}
+.cover-option img { width: 100%; height: 110px; object-fit: contain; }
+.cover-option:hover { border-color: var(--green); }
+.cover-option[aria-pressed="true"] { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+.cover-option:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.cover-option-preview { margin: 10px 0; padding: 10px; border: 1px solid var(--line); border-radius: 5px; }
+.cover-option-preview img { display: block; max-width: 100%; max-height: 300px; object-fit: contain; }
+.cover-option-preview .button { margin-top: 8px; }
 
 
 .discovery-editor {

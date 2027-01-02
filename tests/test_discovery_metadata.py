@@ -36,6 +36,24 @@ class MetadataTests(unittest.TestCase):
                 goodreads_metadata.goodreads_cover("https://example.org/cover.jpg")
             network.assert_not_called()
 
+    def test_work_cover_verifies_the_main_book_title_and_author(self):
+        title = "The Great Dune Trilogy"
+        url = "https://images.gr-assets.com/books/123i/456.jpg"
+        state = {
+            "ROOT_QUERY": {"getBookByLegacyId({})": {"__ref": "Book:1"}},
+            "Book:1": {"legacyId": 1, "title": title, "imageUrl": url,
+                       "primaryContributorEdge": {"node": {"__ref": "Contributor:1"}}},
+            "Contributor:1": {"name": "Frank Herbert"},
+        }
+        html = '<script id="__NEXT_DATA__">' + json.dumps({
+            "props": {"pageProps": {"apolloState": state}},
+        }) + "</script>"
+        self.assertEqual(goodreads_metadata._book_page_cover(
+            html, "1", title + ": Dune, Dune Messiah, Children of Dune", "Frank Herbert"), url)
+        self.assertIsNone(goodreads_metadata._book_page_cover(
+            html, "1", "The Second Great Dune Trilogy", "Frank Herbert"))
+        self.assertIsNone(goodreads_metadata._book_page_cover(html, "1", title, "Brian Herbert"))
+
     def test_local_goodreads_authorization_and_environment_override(self):
         with TemporaryDirectory() as directory, \
              patch.object(goodreads_metadata, "AUTHORIZATION_FILE", Path(directory) / ".hkpl-goodreads-authorized"):
@@ -140,6 +158,17 @@ class MetadataTests(unittest.TestCase):
             search.return_value = None
             handler.search_covers("isbn=9780140328721&width=0&height=0")
             handler.send_json.assert_called_with(200, {"cover": None})
+
+    def test_cover_search_options_return_smaller_covers_for_review(self):
+        handler = object.__new__(local_server.Handler)
+        handler.send_json = Mock()
+        result = CoverResult(b"preview", 200, 300, "Goodreads", "https://example.org/cover.jpg")
+        with patch.object(local_server, "find_cover_options", return_value=[result]) as search:
+            handler.search_covers("isbn=9780140328721&width=314&height=500&title=Book&author=Author&options=1")
+        search.assert_called_once_with("9780140328721", title="Book", author="Author")
+        handler.send_json.assert_called_once_with(200, {"covers": [{
+            "image": "cHJldmlldw==", "width": 200, "height": 300, "source": "Goodreads",
+        }]})
 
     def test_edit_preserves_existing_fields_and_manual_metadata(self):
         original = {"id": "a" * 32, "title": "Book", "author": "Author", "category": "other",
