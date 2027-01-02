@@ -303,6 +303,11 @@ const interestDefinitions = [
   })),
   { id: 'contemporary', name: 'Contemporary lives', description: 'Literary stories of the present day.', match: b => genresOf(b).some(g => /contemporary/i.test(g)) },
 ];
+const time2026 = {
+  id: 'time-2026', name: 'TIME’s 100 Must-Read Books of 2026',
+  description: 'Fiction, nonfiction and poetry selected by TIME.',
+  match: book => recommendations(book).some(source => source.label === 'TIME’s 100 Must-Read Books of 2026'),
+};
 function awardRecords(book) {
   if (recognitions(book).length) return recognitions(book);
   return recommendations(book).flatMap(({ label = '', url = '' }) => {
@@ -316,7 +321,7 @@ function awardRecords(book) {
   });
 }
 function collections() {
-  const result = [...interestDefinitions];
+  const result = [time2026, ...interestDefinitions];
   const awards = [...new Set(books.flatMap(b => awardRecords(b).map(a => a.name)).filter(Boolean))].sort();
   for (const name of awards) result.push({
     id: 'award:' + name, name, description: 'Explore recognized books from the ' + name + '.',
@@ -785,9 +790,11 @@ function renderCollections() {
   root.append(heading);
   const all = collections();
   for (const [title, list] of [
-    ['By theme', all.filter(c => !c.id.startsWith('award:') && c.id !== 'booker-2024')],
+    ['Reading lists', all.filter(c => c === time2026)],
+    ['By theme', all.filter(c => c !== time2026 && !c.id.startsWith('award:') && c.id !== 'booker-2024')],
     ['By award', all.filter(c => c.id.startsWith('award:') || c.id === 'booker-2024')],
   ]) {
+    if (!list.length) continue;
     const section = node('section', '', 'discovery-section');
     section.append(sectionHeading('', title));
     const grid = node('div', '', 'collection-grid');
@@ -1102,6 +1109,14 @@ async function setupLocalEditor() {
       metadataGaps = module.metadataGaps;
     }
     byId('add-book').addEventListener('click', closeManage);
+    if (config.batchAvailability && module.setupBatchAvailability) {
+      const checkAll = node('button', 'Check all books', 'button');
+      checkAll.type = 'button';
+      const feedback = node('p');
+      feedback.setAttribute('role', 'status');
+      byId('sync-availability').before(checkAll, feedback);
+      module.setupBatchAvailability(checkAll, feedback, load);
+    }
     byId('sync-availability').textContent = 'Sync from Pages';
     byId('sync-availability').addEventListener('click', async () => {
       const feedback = byId('manage-feedback');

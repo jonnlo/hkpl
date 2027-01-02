@@ -8,7 +8,7 @@ A practical reference for agents adding books, extending collections or maintain
 2. Compare candidates against existing titles and ISBNs.
 3. Resolve suitable editions, fetch metadata and review descriptions.
 4. Find, verify and attach a high-resolution cover for each new book. Record any cover gaps.
-5. Add or merge records, including tags and source attribution.
+5. Add or merge records with source attribution and any reviewed tags.
 6. Check collection membership and feature selection.
 7. Refresh HKPL availability where reachable, preserving last-known results.
 8. Validate the JSON, run tests and preview the relevant pages.
@@ -19,7 +19,7 @@ A practical reference for agents adding books, extending collections or maintain
 HKPL Reading Room helps readers discover worthwhile books and find their print copies at Hong Kong Public Libraries. The catalogue is intentionally curated. Its existing emphasis is literary award selections, with room for BookTok recommendations, independent reading lists, nonfiction and other sources when relevant to the requested collection.
 
 - Start with the user's reading interest or the reason for the collection. A meaningful selection can be more useful than a large list of loosely related titles.
-- Give each book a clear reason for inclusion, accurate edition information, a useful synopsis and browsing tags.
+- Give each book a clear reason for inclusion and accurate edition information. Use suitable source descriptions and reviewed browsing tags where available.
 - Use availability to help readers choose what to borrow. Keep worthwhile books that are currently loaned out, unmatched or awaiting a check.
 - Include a variety of perspectives, authors, publication years and reading experiences as appropriate for the collection. Avoid adding titles simply to reach a quota.
 - Treat the user's existing edits and curation decisions as part of the project. Preserve them unless changing them is within the requested task.
@@ -34,7 +34,7 @@ Read the current files before editing. Catalogue contents and UI implementation 
 | `covers/` | Bundled book cover JPEGs, referenced by relative paths. |
 | `assets/app.js` | Collection definitions, Browse filters, Discover shelves, book details and related-book ranking. |
 | `assets/editor.js` | Local editor form, metadata lookup, cover preparation and metadata gap review. |
-| `scripts/isbn_metadata.py` | ISBN validation, Open Library lookup and provider orchestration. |
+| `scripts/isbn_metadata.py`, `scripts/fetch_metadata.py` | ISBN validation, provider lookup and batch metadata reports. |
 | `scripts/fetch_covers.py` | Exact-ISBN cover search and reviewable JPEG export. |
 | `scripts/goodreads_metadata.py` | Goodreads metadata lookup when authorized. |
 | `scripts/local_server.py` | Local book add/edit validation, cover storage and individual availability checks. |
@@ -73,7 +73,7 @@ Prefer a print edition appropriate for the readership, generally using the publi
 
 ### Metadata provider order
 
-The local editor uses `lookup_isbn()`. In this checkout, the user has enabled authorized Goodreads access. Use this existing lookup, which tries Goodreads first and fills missing fields from Open Library. Open Library checks the edition description and falls back to the work description.
+The local editor and batch script use `lookup_isbn()` to fetch edition metadata and existing descriptions. When Goodreads access is authorized, the lookup tries Goodreads first and fills missing fields from Open Library. Open Library checks the edition description and falls back to the work description.
 
 - Authorization is local to this checkout through the ignored `.hkpl-goodreads-authorized` file. `HKPL_GOODREADS_AUTHORIZED=1` enables it for a process and `0` disables it. In a checkout without either authorization setting, the lookup defaults to Open Library.
 - Reuse the existing provider clients, ISBN matching, caching and rate limits. Do not fetch from providers in the public browser or deployment workflow.
@@ -145,22 +145,19 @@ This is a partial record to illustrate the format. Retain the other fields. Keep
 
 For informal lists, use `source` and `additionalSources` without inventing an award recognition.
 
-## 5. Write useful summaries and discovery tags
+## 5. Review descriptions and curate discovery details
 
 ### Summary
 
-The synopsis should help a reader decide whether to open or borrow the book. A well-chosen 2–4 sentences is usually enough.
+Use the editor or batch script to fetch descriptions. Keep a suitable description and its `summarySource` when reuse is permitted. Leave the summary blank if the available descriptions are missing or unsuitable.
 
-- Lead with the character, subject, setting, central situation or question.
-- Add a concrete detail that distinguishes the book. For nonfiction, explain the argument or subject and scope.
-- Avoid major spoilers, generic praise, fabricated plot details and copied marketing lists of endorsements.
-- Prefer clear, concise prose. Preserve a distinctive premise without overexplaining.
-- When an authorized Goodreads or Open Library description is suitable, retain its correct provider attribution. If unavailable or unsuitable, write an original synopsis grounded in verified sources.
-- Use `{"label": "Editorial summary", "url": ""}` for original editorial summaries, consistent with the current catalogue. Do not label a paraphrase or original editorial synopsis as a provider's description. Keep the underlying source reference when useful.
+Create new editorial summaries only when explicitly requested. Keep them concise, grounded in verified sources and free of major spoilers. Attribute them as `{"label": "Editorial summary", "url": ""}` and keep the underlying source reference when useful.
 
 ### Editorial notes and featured picks
 
 `note` can explain why a work belongs on the shelf, what to notice while reading or who might enjoy it. Keep it distinct from the summary.
+
+AI is optional for curation, such as proposing a shortlist, suggesting tags or drafting a requested editorial note. Review those suggestions before saving them.
 
 For featured picks, set `editorPick: true` selectively. A specific note is especially helpful here. Do not claim the user has read, enjoyed or personally recommended a title unless that is known. Preserve the user's existing notes.
 
@@ -220,7 +217,16 @@ The script compares with the current JPEG if that ISBN already appears in `books
 
 ### Batch additions
 
-For larger curated lists, agents may update the JSON directly or use the existing Python helpers where practical. Preserve the existing object structure, IDs, catalogue ordering and all unrelated fields. Prefer appending new records and merging additions into existing records. Use `uuid.uuid4().hex` for new IDs and `catalogue.now()` for addition timestamps. Use `catalogue.write_json()` for atomic JSON writes. Re-read the catalogue if other edits may have happened during research.
+Once suitable print ISBNs have been identified, fetch metadata and descriptions for the batch. Pass ISBNs as arguments or use a UTF-8 text file with one ISBN per line.
+
+```sh
+.venv/bin/python scripts/fetch_metadata.py 9780525561132 9780140328721
+.venv/bin/python scripts/fetch_metadata.py --file /tmp/isbns.txt > /tmp/hkpl-metadata.json
+```
+
+The report contains one lookup per distinct valid ISBN, with the original provider metadata and field attribution. A `found` entry can still have gaps, including a missing summary. Entries marked `invalid_isbn`, `not_found` or `unavailable` need follow-up. The command returns status 1 if any lookup is unresolved and still prints the full report. Review the report, match candidates against the catalogue and merge useful fields into the appropriate records.
+
+For larger curated lists, maintainers may update the JSON directly or use the existing Python helpers. Preserve the existing object structure, IDs, catalogue ordering and all unrelated fields. Prefer appending new records and merging additions into existing records. Use `uuid.uuid4().hex` for new IDs and `catalogue.now()` for addition timestamps. Use `catalogue.write_json()` for atomic JSON writes. Re-read the catalogue if other edits may have happened during research.
 
 Validate new candidates with `local_server.validated_book(data, books)` using an empty ID and cover for a new record. The validator treats arbitrary incoming cover paths as invalid because the editor uses `coverUpload` to create managed files. For programmatic imports, prepare the cover via `local_server.prepare_cover()` after validation, or use the editor. Do not save a path until its image exists.
 

@@ -92,6 +92,36 @@ export async function jsonRequest(path, data, signal) {
   return result;
 }
 
+export function setupBatchAvailability(control, feedback, load) {
+  async function check(start = false) {
+    control.disabled = true;
+    if (start) feedback.textContent = 'Starting HKPL check…';
+    let running = false;
+    try {
+      const job = await jsonRequest('api/refresh-all', start ? {} : undefined);
+      running = job.phase === 'running';
+      const processed = job.succeeded + job.failed + job.skipped;
+      if (running) {
+        const message = `Checking HKPL… ${processed} of ${job.total} processed.`;
+        if (feedback.textContent !== message) feedback.textContent = message;
+        setTimeout(check, 1500);
+      } else if (job.phase !== 'idle') {
+        const outcome = `${job.succeeded} saved, ${job.failed} failed.`;
+        const skipped = job.skipped ? ` Skipped ${job.skipped} due to catalogue changes.` : '';
+        const prefix = job.phase === 'failed' ? `Check stopped after ${processed} of ${job.total} books. ` : '';
+        feedback.textContent = prefix + outcome + skipped;
+        await load();
+      }
+    } catch (error) {
+      feedback.textContent = error.message;
+    } finally {
+      control.disabled = running;
+    }
+  }
+  control.addEventListener('click', () => check(true));
+  check();
+}
+
 export function setupEditor({ node, load, setStatus, safeUrl, coverUrl }) {
   const dialog = byId('editor');
   const form = byId('editor-form');

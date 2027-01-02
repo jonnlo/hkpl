@@ -4,16 +4,18 @@ import argparse
 import base64
 import hashlib
 import json
+import logging
 import re
 import webbrowser
 from binascii import Error as Base64Error
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from threading import Lock, Timer
+from threading import Lock, Thread, Timer
+from time import sleep
 from urllib.parse import parse_qs, urlsplit
 from uuid import uuid4
 
 from catalogue import (
-    AVAILABILITY, BOOKS, ROOT, fetch_published_availability, merge_published_availability,
+    AVAILABILITY, BOOKS, ROOT, fetch_published_availability, identity, merge_published_availability,
     now, read_json, update_book, write_bytes, write_json,
 )
 from fetch_covers import find_better_cover
@@ -237,6 +239,59 @@ def cover_file(relative):
     return path if path.resolve() == path else None
 
 
+def save_availability(book_id, result):
+    snapshot = read_json(AVAILABILITY)
+    previous = snapshot["books"].get(book_id, {})
+    if result["lastAttemptFailed"] and previous.get("identity") == result["identity"]:
+        result = {**previous, "lastAttemptFailed": True}
+    snapshot["books"][book_id] = result
+    if result.get("checkedAt") and not result["lastAttemptFailed"]:
+        snapshot["updatedAt"] = now()
+    write_json(AVAILABILITY, snapshot)
+    return result
+
+
+class AvailabilityBatch:
+    def __init__(self):
+        self.status = {"phase": "idle", "total": 0, "succeeded": 0, "failed": 0, "skipped": 0}
+
+    def progress(self):
+        with LOCK:
+            return dict(self.status)
+
+    def start(self):
+        with LOCK:
+            if self.status["phase"] != "running":
+                books = read_json(BOOKS)
+                Thread(target=self.run, args=(books,), daemon=True).start()
+                self.status = {"phase": "running", "total": len(books),
+                               "succeeded": 0, "failed": 0, "skipped": 0}
+            return dict(self.status)
+
+    def run(self, books):
+        phase = "finished"
+        try:
+            with make_session() as session:
+                for index, book in enumerate(books):
+                    if index:
+                        sleep(1)
+                    result = update_book(session, book, {})
+                    with LOCK:
+                        current = next((row for row in read_json(BOOKS) if row["id"] == book["id"]), None)
+                        if current is None or identity(current) != result["identity"]:
+                            self.status["skipped"] += 1
+                        else:
+                            save_availability(book["id"], result)
+                            outcome = "failed" if result["lastAttemptFailed"] else "succeeded"
+                            self.status[outcome] += 1
+        except Exception:
+            logging.exception("Could not complete the availability batch")
+            phase = "failed"
+        finally:
+            with LOCK:
+                self.status["phase"] = phase
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
@@ -279,7 +334,9 @@ class Handler(SimpleHTTPRequestHandler):
         if not self.local_request():
             return self.send_error(404)
         if path == "/api/editor":
-            return self.send_json(200, {"enabled": True, "schemaVersion": 2})
+            return self.send_json(200, {"enabled": True, "schemaVersion": 2, "batchAvailability": True})
+        if path == "/api/refresh-all":
+            return self.send_json(200, self.server.availability_batch.progress())
         if path == "/api/cover":
             return self.send_provider_cover(query)
         if path == "/api/cover/search":
@@ -350,7 +407,8 @@ class Handler(SimpleHTTPRequestHandler):
         }})
 
     def do_POST(self):
-        if not self.local_request() or self.path not in {"/api/book", "/api/delete", "/api/refresh", "/api/sync-availability"}:
+        routes = {"/api/book", "/api/delete", "/api/refresh", "/api/refresh-all", "/api/sync-availability"}
+        if not self.local_request() or self.path not in routes:
             return self.send_error(404)
         if self.headers.get_content_type() != "application/json":
             return self.send_error(415)
@@ -367,6 +425,8 @@ class Handler(SimpleHTTPRequestHandler):
                 raise FormError("Expected a book.")
             if self.path == "/api/sync-availability":
                 return self.sync_availability()
+            if self.path == "/api/refresh-all":
+                return self.send_json(202, self.server.availability_batch.start())
             with LOCK:
                 result = self.mutate(data)
             return self.send_json(200, result)
@@ -430,14 +490,11 @@ class Handler(SimpleHTTPRequestHandler):
             self.remove_unused_cover(book.get("cover", ""), remaining)
             return {"deleted": True}
 
-        snapshot = read_json(AVAILABILITY)
+        if self.server.availability_batch.status["phase"] == "running":
+            raise FormError("An HKPL check for all books is already running.")
         with make_session() as session:
-            result = update_book(session, book, snapshot["books"].get(book["id"], {}))
-        snapshot["books"][book["id"]] = result
-        if result.get("checkedAt") and not result.get("lastAttemptFailed"):
-            snapshot["updatedAt"] = now()
-        write_json(AVAILABILITY, snapshot)
-        return result
+            result = update_book(session, book, {})
+        return save_availability(book["id"], result)
 
     def remove_unused_cover(self, relative, books):
         if not relative or not MANAGED_COVER.fullmatch(relative) or any(row.get("cover") == relative for row in books):
@@ -456,6 +513,7 @@ def main():
     parser.add_argument("--open", action="store_true")
     args = parser.parse_args()
     with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
+        server.availability_batch = AvailabilityBatch()
         url = f"http://127.0.0.1:{server.server_port}/"
         print(f"Local editor: {url}", flush=True)
         if args.open:

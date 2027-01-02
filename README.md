@@ -36,7 +36,11 @@ For terminal use, run `.venv/bin/python scripts/fetch_covers.py ISBN`. Add `--ou
 
 ### Metadata and provenance
 
-The editor tries Goodreads first when authorized, then fills missing fields from Open Library. Open Library checks the edition description first, then the work description. Provider responses are cached in memory in 15-minute windows. Goodreads links work independently of lookup. Operators with permission for automated access and reuse can enable Goodreads persistently by creating the ignored file `.hkpl-goodreads-authorized` in the repository root. Without that file, lookup defaults to Open Library. The environment variable `HKPL_GOODREADS_AUTHORIZED` overrides the local file: set it to `1` to enable Goodreads or `0` to disable it for that process. Review [Goodreads terms](https://www.goodreads.com/about/terms) and your permissions before importing or publishing descriptions and images.
+The editor and batch lookup fetch existing descriptions and edition metadata. They try Goodreads first when authorized, then fill missing fields from Open Library. Open Library checks the edition description first, then the work description. Provider responses are cached in memory in 15-minute windows. Goodreads links work independently of lookup. Operators with permission for automated access and reuse can enable Goodreads persistently by creating the ignored file `.hkpl-goodreads-authorized` in the repository root. Without that file, lookup defaults to Open Library. The environment variable `HKPL_GOODREADS_AUTHORIZED` overrides the local file. Set it to `1` to enable Goodreads or `0` to disable it for that process. Review your permissions before importing or publishing descriptions and images. [Goodreads terms](https://www.goodreads.com/about/terms)
+
+Use a suitable provider description with attribution where available. Books can be saved with a blank summary. AI is optional for curation tasks such as suggesting shelves, tags or featured picks.
+
+For a batch of ISBNs, run `.venv/bin/python scripts/fetch_metadata.py --file /path/to/isbns.txt`. The script writes JSON to standard output for review. See the [batch workflow](docs/curation-workflow.md#batch-additions) for the input format and lookup results.
 
 The initial 65 entries have original short editorial summaries. `summarySource` identifies the description separately from the edition reference in `metadataSource`. Page counts come from edition listings and can differ from the matched HKPL print copy. Language describes the listed edition. The original-language filter distinguishes translated works, which also have translator credits. Themes, moods and pace are editorial judgements. `addedAt` uses the first Git commit containing each existing book ID. New entries use the local server's save time.
 
@@ -44,6 +48,7 @@ The initial 65 entries have original short editorial summaries. `summarySource` 
 
 The checker looks up an exact ISBN first and can fall back to a title and author match. It tracks one print edition per book. When the ISBN differs, the book page identifies the matched edition. Always follow the catalogue link to confirm current holdings and reservations.
 
+- **Manage → Check all books** starts a local check for the entire catalogue. The menu shows progress, and the editor saves each result to `availability.json` as it comes in. Keep the local server running while the check finishes.
 - **Test HKPL access** checks three known titles for print matches and branch counts from a GitHub-hosted runner.
 - **Refresh HKPL reading list** runs daily at about **5:23 a.m. Hong Kong time**, on relevant pushes and through **Run workflow**. Daily and manual runs check every title. A failed check preserves the previous result only when title, author and ISBN still match. A failed recheck or an age over 36 hours marks the last known result. A book without a prior successful check remains unchecked.
 - The workflow stores its snapshot on `hkpl-data` and saves an `hkpl-static-site` artifact. Keep `books.json` on `main`. Local changes to `availability.json` are for preview.

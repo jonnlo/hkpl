@@ -1,9 +1,12 @@
+import io
+import json
 import os
 import sys
 import unittest
+from contextlib import redirect_stdout
 from tempfile import TemporaryDirectory
 from pathlib import Path
-from unittest.mock import Mock, patch
+from unittest.mock import ANY, Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import goodreads_metadata
@@ -11,6 +14,7 @@ import isbn_metadata
 import local_server
 import catalogue
 from fetch_covers import CoverResult
+import fetch_metadata
 
 
 class MetadataTests(unittest.TestCase):
@@ -94,6 +98,30 @@ class MetadataTests(unittest.TestCase):
         self.assertEqual(result["metadataSource"]["url"], "https://openlibrary.org/books/OL1M")
         self.assertEqual((result["pages"], result["publisher"], result["language"]), (123, "Publisher", "English"))
 
+    def test_batch_metadata_reports_partial_results_and_keeps_description_provenance(self):
+        source = {"label": "Open Library", "url": "https://openlibrary.org/works/OL2W"}
+        found = {"provider": "Open Library", "metadata": {"summary": "Description", "summarySource": source},
+                 "origins": {"summary": source}}
+        without_summary = {"provider": "Open Library", "metadata": {"title": "Book"}, "origins": {}}
+        output = io.StringIO()
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "isbns.txt"
+            path.write_text("\n0-14-032872-6\n9780525561132\ninvalid\n9780141439518\n9780140449136\n",
+                            encoding="utf-8")
+            with patch.object(fetch_metadata, "lookup_isbn",
+                              side_effect=[found, OSError("provider offline"), None, without_summary]) as lookup, \
+                 redirect_stdout(output):
+                status = fetch_metadata.main(["9780140328721", "--file", str(path)])
+        self.assertEqual(status, 1)
+        self.assertEqual([call.args[0] for call in lookup.call_args_list],
+                         ["9780140328721", "9780525561132", "9780141439518", "9780140449136"])
+        report = json.loads(output.getvalue())
+        self.assertEqual([row["status"] for row in report],
+                         ["found", "unavailable", "invalid_isbn", "not_found", "found"])
+        self.assertEqual(report[0]["origins"]["summary"], source)
+        self.assertEqual(report[0]["metadata"]["summary"], "Description")
+        self.assertNotIn("summary", report[-1]["metadata"])
+
     def test_cover_search_returns_preview_and_validates_inputs(self):
         handler = object.__new__(local_server.Handler)
         handler.send_json = Mock()
@@ -164,6 +192,55 @@ class MetadataTests(unittest.TestCase):
                                             "originalLanguage": "French", "translator": "Translator"}, [])
         edited = local_server.validated_book({"id": book["id"], "title": "New"}, [book])
         self.assertEqual((edited["originalLanguage"], edited["translator"]), ("French", "Translator"))
+
+
+class AvailabilityBatchTests(unittest.TestCase):
+    def test_batch_saves_incrementally_and_preserves_current_results(self):
+        books = [
+            {"id": "1", "title": "First", "author": "Author"},
+            {"id": "2", "title": "Second", "author": "Author"},
+            {"id": "3", "title": "Third", "author": "Author"},
+        ]
+        with TemporaryDirectory() as directory:
+            books_file = Path(directory) / "books.json"
+            availability_file = Path(directory) / "availability.json"
+            catalogue.write_json(books_file, books)
+            catalogue.write_json(availability_file, {"books": {}, "updatedAt": None})
+
+            def lookup(session, book):
+                if book["id"] == "1":
+                    return {"status": "missing"}
+                saved = catalogue.read_json(availability_file)
+                self.assertEqual(saved["books"]["1"]["status"], "missing")
+                if book["id"] == "2":
+                    # A Pages sync can supply a newer result while this lookup is running.
+                    saved["books"]["2"] = {"identity": catalogue.identity(book), "status": "available",
+                                           "count": 3, "checkedAt": "2027-01-01T12:00:00+00:00"}
+                    catalogue.write_json(availability_file, saved)
+                    raise ValueError("HKPL unavailable")
+                edited = [*books[:2], {**book, "title": "Updated third book"}]
+                catalogue.write_json(books_file, edited)
+                return {"status": "missing"}
+
+            with patch.multiple(local_server, BOOKS=books_file, AVAILABILITY=availability_file), \
+                 patch.object(local_server, "Thread") as worker, \
+                 patch.object(local_server, "make_session"), patch.object(local_server, "sleep"), \
+                 patch.object(catalogue, "lookup_book", side_effect=lookup) as checker:
+                batch = local_server.AvailabilityBatch()
+                self.assertEqual(batch.start(), batch.start())
+                worker.assert_called_once()
+                task = worker.call_args.kwargs
+                task["target"](*task["args"])
+
+            checker.assert_called_with(ANY, books[2])
+            self.assertEqual(checker.call_count, 3)
+            self.assertEqual(batch.progress(), {"phase": "finished", "total": 3,
+                                               "succeeded": 1, "failed": 1, "skipped": 1})
+            saved = catalogue.read_json(availability_file)
+            self.assertTrue(saved["updatedAt"])
+            self.assertEqual(saved["books"]["2"]["count"], 3)
+            self.assertTrue(saved["books"]["2"]["lastAttemptFailed"])
+            self.assertNotIn("3", saved["books"])
 
 
 if __name__ == "__main__":
