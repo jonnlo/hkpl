@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:06:21+00:00",
+  "updatedAt": "2027-01-02T06:15:05+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -8,8 +8,8 @@
         "M. John Harrison",
         "9781800812949"
       ],
-      "checkedAt": "2026-12-31T01:45:43+00:00",
-      "lastAttemptFailed": true
+      "checkedAt": "2027-01-02T06:03:48+00:00",
+      "lastAttemptFailed": false
     },
     "b79bd065bdf440a5835437b0206dd132": {
       "status": "missing",
@@ -18,8 +18,8 @@
         "Douglas Stuart",
         "9781035086955"
       ],
-      "checkedAt": "2026-12-31T01:45:52+00:00",
-      "lastAttemptFailed": true
+      "checkedAt": "2027-01-02T06:03:54+00:00",
+      "lastAttemptFailed": false
     },
     "82f0e86f459940f7852340c1f8dfe5ce": {
       "status": "missing",
@@ -28,8 +28,8 @@
         "Elizabeth Strout",
         "9780241814307"
       ],
-      "checkedAt": "2026-12-31T01:45:56+00:00",
-      "lastAttemptFailed": true
+      "checkedAt": "2027-01-02T06:04:00+00:00",
+      "lastAttemptFailed": false
     },
     "5acec0b62e8047a5a37d2c7196443ebd": {
       "status": "available",
@@ -56,8 +56,8 @@
         "Samantha Harvey",
         "9781529901795"
       ],
-      "checkedAt": "2026-12-31T01:46:02+00:00",
-      "lastAttemptFailed": true
+      "checkedAt": "2027-01-02T06:04:08+00:00",
+      "lastAttemptFailed": false
     },
     "3b58884dc6e440daafb4dfb1c9a8e92e": {
       "status": "missing",
@@ -66,8 +66,8 @@
         "Marlon James",
         "9780241714409"
       ],
-      "checkedAt": "2026-12-31T01:46:06+00:00",
-      "lastAttemptFailed": true
+      "checkedAt": "2027-01-02T06:04:11+00:00",
+      "lastAttemptFailed": false
     },
     "16c61b6a559143c5bdf2dbc2a6e6b72a": {
       "status": "missing",
@@ -2108,6 +2108,1818 @@
         "9780593541890"
       ],
       "checkedAt": "2027-01-02T02:06:20+00:00",
+      "lastAttemptFailed": false
+    },
+    "e76968e61acc4436ac1ceb87b56b465f": {
+      "status": "missing",
+      "identity": [
+        "America, A Love Story",
+        "Camille T. Dungy",
+        "9780819502261"
+      ],
+      "checkedAt": "2027-01-02T06:04:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "d26ddbee19514bb3aac25a87bfa11fb4": {
+      "status": "missing",
+      "identity": [
+        "American Hagwon",
+        "Min Jin Lee",
+        "9781538752036"
+      ],
+      "checkedAt": "2027-01-02T06:04:21+00:00",
+      "lastAttemptFailed": false
+    },
+    "29fc10e6fe6a46edb0e8e251f7ed774b": {
+      "status": "missing",
+      "identity": [
+        "American Han",
+        "Lisa Lee",
+        "9781643757254"
+      ],
+      "checkedAt": "2027-01-02T06:04:26+00:00",
+      "lastAttemptFailed": false
+    },
+    "be098041e7114ca0aa6249fef539a03c": {
+      "status": "missing",
+      "identity": [
+        "American Scoundrel",
+        "Kai Bird with Susan Goldmark",
+        "9781668031575"
+      ],
+      "checkedAt": "2027-01-02T06:04:29+00:00",
+      "lastAttemptFailed": false
+    },
+    "d3172ac8f1b446989385bdca648a1bbd": {
+      "status": "missing",
+      "identity": [
+        "Backtalker",
+        "Kimberlé Williams Crenshaw",
+        "9781982181000"
+      ],
+      "checkedAt": "2027-01-02T06:04:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "8d80f7cb9f6546a183ae623e29c7a9e3": {
+      "status": "missing",
+      "identity": [
+        "Brawler",
+        "Lauren Groff",
+        "9780593418420"
+      ],
+      "checkedAt": "2027-01-02T06:04:39+00:00",
+      "lastAttemptFailed": false
+    },
+    "04d27ff7308e4cceb94ed03839289086": {
+      "status": "missing",
+      "identity": [
+        "The Calamity Club",
+        "Kathryn Stockett",
+        "9781954118812"
+      ],
+      "checkedAt": "2027-01-02T06:04:42+00:00",
+      "lastAttemptFailed": false
+    },
+    "3c57522dfda645e9926cb2806e1f771a": {
+      "status": "missing",
+      "identity": [
+        "The Castle",
+        "Jon Ronson",
+        "9781594634208"
+      ],
+      "checkedAt": "2027-01-02T06:04:49+00:00",
+      "lastAttemptFailed": false
+    },
+    "9592498193084a158dadc1dbc552190a": {
+      "status": "missing",
+      "identity": [
+        "Catch the Devil",
+        "Pamela Colloff",
+        "9780593230862"
+      ],
+      "checkedAt": "2027-01-02T06:04:54+00:00",
+      "lastAttemptFailed": false
+    },
+    "9aca5898c4ac46dc998e6c67ee1404ff": {
+      "status": "missing",
+      "identity": [
+        "Cool Machine",
+        "Colson Whitehead",
+        "9780385550505"
+      ],
+      "checkedAt": "2027-01-02T06:04:59+00:00",
+      "lastAttemptFailed": false
+    },
+    "a5b06c8f3bba489e8869b33855b47e02": {
+      "status": "missing",
+      "identity": [
+        "Crossing the Wine-Dark Sea",
+        "Emily Wilson",
+        "9781324099406"
+      ],
+      "checkedAt": "2027-01-02T06:05:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "14bf2a3221d04badb53b361cfe0cfb61": {
+      "status": "missing",
+      "identity": [
+        "Days of Love and Rage",
+        "Anand Gopal",
+        "9781668062173"
+      ],
+      "checkedAt": "2027-01-02T06:05:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "96b9653e5533470fa98fc2f33a3ed21d": {
+      "status": "missing",
+      "identity": [
+        "Dèy",
+        "Edwidge Danticat",
+        "9780593803523"
+      ],
+      "checkedAt": "2027-01-02T06:05:14+00:00",
+      "lastAttemptFailed": false
+    },
+    "da9706948a8547fba1a903c0865c1aa0": {
+      "status": "missing",
+      "identity": [
+        "Dispatches from Rural America",
+        "Wendell Berry",
+        "9781640098572"
+      ],
+      "checkedAt": "2027-01-02T06:05:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "7d847f6dba744184806d4dce6583a4a8": {
+      "status": "missing",
+      "identity": [
+        "Eating Ashes",
+        "Brenda Navarro",
+        "9781324096085"
+      ],
+      "checkedAt": "2027-01-02T06:05:23+00:00",
+      "lastAttemptFailed": false
+    },
+    "3fdb5ddb1d3340c089fb64534d46948d": {
+      "status": "missing",
+      "identity": [
+        "Etna",
+        "Paul Yoon",
+        "9781668020821"
+      ],
+      "checkedAt": "2027-01-02T06:05:31+00:00",
+      "lastAttemptFailed": false
+    },
+    "1a0c51ae7a4b4ed3974a88f0d68d444e": {
+      "status": "missing",
+      "identity": [
+        "Exit Party",
+        "Emily St. John Mandel",
+        "9780593321461"
+      ],
+      "checkedAt": "2027-01-02T06:05:35+00:00",
+      "lastAttemptFailed": false
+    },
+    "e9809ceae3f24acf9bc0d2f1c6802660": {
+      "status": "missing",
+      "identity": [
+        "Fallow",
+        "Sarah Anderson",
+        "9780374621148"
+      ],
+      "checkedAt": "2027-01-02T06:05:40+00:00",
+      "lastAttemptFailed": false
+    },
+    "eda501552bb54b9cb68b41f3473b6571": {
+      "status": "missing",
+      "identity": [
+        "Famesick",
+        "Lena Dunham",
+        "9780593129326"
+      ],
+      "checkedAt": "2027-01-02T06:05:46+00:00",
+      "lastAttemptFailed": false
+    },
+    "2b85b81b4bfe421c8fa1917d82e9ed7c": {
+      "status": "missing",
+      "identity": [
+        "Fear and Fury",
+        "Heather Ann Thompson",
+        "9780593702093"
+      ],
+      "checkedAt": "2027-01-02T06:05:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "160399e1873f4fae8d360d2d4b38d28f": {
+      "status": "missing",
+      "identity": [
+        "The Fine Art of Lying",
+        "Alexandra Andrews",
+        "9780063472075"
+      ],
+      "checkedAt": "2027-01-02T06:05:57+00:00",
+      "lastAttemptFailed": false
+    },
+    "8c8b6b4473c14e7cb40762d518512fad": {
+      "status": "missing",
+      "identity": [
+        "Freely Frayed",
+        "Don Mee Choi",
+        "9798891060463"
+      ],
+      "checkedAt": "2027-01-02T06:06:00+00:00",
+      "lastAttemptFailed": false
+    },
+    "76c00e2000b44879b2d8b609b2a7c2c4": {
+      "status": "missing",
+      "identity": [
+        "Fruit Fly",
+        "Josh Silver",
+        "9798892426374"
+      ],
+      "checkedAt": "2027-01-02T06:06:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "f5f6fb33ee6a4e8c97c5b9bd0f6aa546": {
+      "identity": [
+        "Go Gentle",
+        "Maria Semple",
+        "9798217176632"
+      ],
+      "lastAttemptFailed": true
+    },
+    "bb0d57e3dd9b4a55a0e1fb42d0839b9a": {
+      "status": "missing",
+      "identity": [
+        "Good People",
+        "Patmeena Sabit",
+        "9780593801062"
+      ],
+      "checkedAt": "2027-01-02T06:06:16+00:00",
+      "lastAttemptFailed": false
+    },
+    "8083c13152b44c4f91701d46bd41fd83": {
+      "status": "missing",
+      "identity": [
+        "Half His Age",
+        "Jennette McCurdy",
+        "9780593723739"
+      ],
+      "checkedAt": "2027-01-02T06:06:19+00:00",
+      "lastAttemptFailed": false
+    },
+    "568d6be99aad42f5a8d756b4b5fe4051": {
+      "status": "missing",
+      "identity": [
+        "Horses",
+        "Jake Skeets",
+        "9781639551521"
+      ],
+      "checkedAt": "2027-01-02T06:06:25+00:00",
+      "lastAttemptFailed": false
+    },
+    "74c75420429146878908ce23e8813a7f": {
+      "status": "missing",
+      "identity": [
+        "How to Look Away",
+        "Daniel Peña",
+        "9780593596395"
+      ],
+      "checkedAt": "2027-01-02T06:06:30+00:00",
+      "lastAttemptFailed": false
+    },
+    "98b7b8737ca54bbba844ec100c682700": {
+      "status": "missing",
+      "identity": [
+        "How to Rule the World",
+        "Theo Baker",
+        "9780593832837"
+      ],
+      "checkedAt": "2027-01-02T06:06:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "65380384827e4f9290170e460b1404b5": {
+      "status": "missing",
+      "identity": [
+        "Hunger and Thirst",
+        "Claire Fuller",
+        "9781963108729"
+      ],
+      "checkedAt": "2027-01-02T06:06:39+00:00",
+      "lastAttemptFailed": false
+    },
+    "b0795bea1ba249bb9c0bb4b0b1274dc5": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3805397&fromLocationLink=false&theme=WEB",
+      "callNumber": "364.1532092 PEL",
+      "matchedIsbn": "9781847928962",
+      "identity": [
+        "A Hymn to Life",
+        "Gisèle Pelicot",
+        "9798217181322"
+      ],
+      "checkedAt": "2027-01-02T06:06:42+00:00",
+      "lastAttemptFailed": false
+    },
+    "c6323f0787f248a2b7fe108b2cfa1ecd": {
+      "status": "missing",
+      "identity": [
+        "I Choose My Beginning",
+        "Nadia Murad",
+        "9781668097052"
+      ],
+      "checkedAt": "2027-01-02T06:06:45+00:00",
+      "lastAttemptFailed": false
+    },
+    "ca14b967f2324b34a4c568503138785a": {
+      "status": "missing",
+      "identity": [
+        "In the Days of My Youth I Was Told What It Means to Be a Man",
+        "Tom Junod",
+        "9780375400391"
+      ],
+      "checkedAt": "2027-01-02T06:06:49+00:00",
+      "lastAttemptFailed": false
+    },
+    "00fef993b89b4493ad29ca864d333b99": {
+      "status": "missing",
+      "identity": [
+        "It Will Come Back to You",
+        "Sigrid Nunez",
+        "9798217179152"
+      ],
+      "checkedAt": "2027-01-02T06:06:55+00:00",
+      "lastAttemptFailed": false
+    },
+    "9b07f38e22c14fa8ad5bf9a30276035b": {
+      "status": "missing",
+      "identity": [
+        "Keeper of My Kin",
+        "Ada Ferrer",
+        "9781668025659"
+      ],
+      "checkedAt": "2027-01-02T06:06:58+00:00",
+      "lastAttemptFailed": false
+    },
+    "cb9b282e42c84ae5bae563d35d6eeed8": {
+      "status": "missing",
+      "identity": [
+        "Kin",
+        "Tayari Jones",
+        "9780525659181"
+      ],
+      "checkedAt": "2027-01-02T06:07:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "6707f91f473b4b379433775bd02b3fa8": {
+      "status": "missing",
+      "identity": [
+        "Land",
+        "Maggie O'Farrell",
+        "9780593320648"
+      ],
+      "checkedAt": "2027-01-02T06:07:10+00:00",
+      "lastAttemptFailed": false
+    },
+    "a58f6bf83d4441098357cd23c74b502c": {
+      "status": "missing",
+      "identity": [
+        "Last Night in Brooklyn",
+        "Xochitl Gonzalez",
+        "9781250372031"
+      ],
+      "checkedAt": "2027-01-02T06:07:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "0e30312dd02f4ca69966dfa8fa8f3d84": {
+      "status": "missing",
+      "identity": [
+        "Let the Poets Govern",
+        "Camonghne Felix",
+        "9780593242148"
+      ],
+      "checkedAt": "2027-01-02T06:07:21+00:00",
+      "lastAttemptFailed": false
+    },
+    "4bdedfab43af4002a9f3a828da9b405b": {
+      "status": "missing",
+      "identity": [
+        "Life of M",
+        "Rachel Cusk",
+        "9780374618384"
+      ],
+      "checkedAt": "2027-01-02T06:07:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "1875f8af956e4f66be7ed9108934c5cc": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3794984&fromLocationLink=false&theme=WEB",
+      "callNumber": "364.152 KEE",
+      "matchedIsbn": "9781035056293",
+      "identity": [
+        "London Falling",
+        "Patrick Radden Keefe",
+        "9780385548533"
+      ],
+      "checkedAt": "2027-01-02T06:07:30+00:00",
+      "lastAttemptFailed": false
+    },
+    "a21005a80364497083d5dba02c88ca04": {
+      "status": "missing",
+      "identity": [
+        "Lost Lambs",
+        "Madeline Cash",
+        "9780374619237"
+      ],
+      "checkedAt": "2027-01-02T06:07:35+00:00",
+      "lastAttemptFailed": false
+    },
+    "a02921f8edf748ad97bf6041483e3e8b": {
+      "status": "missing",
+      "identity": [
+        "Luna, Phoenix, Queen",
+        "Julie Orringer",
+        "9798217207886"
+      ],
+      "checkedAt": "2027-01-02T06:07:38+00:00",
+      "lastAttemptFailed": false
+    },
+    "bcf1e9a677dc4ec3806684e24e68e8e5": {
+      "status": "missing",
+      "identity": [
+        "Mazywood",
+        "Tananarive Due",
+        "9781668075142"
+      ],
+      "checkedAt": "2027-01-02T06:07:42+00:00",
+      "lastAttemptFailed": false
+    },
+    "3c77d084f9554ac5956424438247bba4": {
+      "status": "missing",
+      "identity": [
+        "Men Like Ours",
+        "Bindu Bansinath",
+        "9781639735228"
+      ],
+      "checkedAt": "2027-01-02T06:07:45+00:00",
+      "lastAttemptFailed": false
+    },
+    "df212d68015d401da214c185f557c2a9": {
+      "status": "missing",
+      "identity": [
+        "Mother Tongue",
+        "Sara Nović",
+        "9780593241530"
+      ],
+      "checkedAt": "2027-01-02T06:07:51+00:00",
+      "lastAttemptFailed": false
+    },
+    "79e0a77b5c314b7cb6cb6ced78aa7123": {
+      "status": "missing",
+      "identity": [
+        "Murder Bimbo",
+        "Rebecca Novack",
+        "9781668214619"
+      ],
+      "checkedAt": "2027-01-02T06:07:55+00:00",
+      "lastAttemptFailed": false
+    },
+    "07b11c4c9f4943209b5de36aabe34e0f": {
+      "status": "missing",
+      "identity": [
+        "Music Against the Night",
+        "Yiyun Li",
+        "9780374613051"
+      ],
+      "checkedAt": "2027-01-02T06:07:59+00:00",
+      "lastAttemptFailed": false
+    },
+    "04dfb28ea6644ed3a01b3972fb1ea308": {
+      "status": "missing",
+      "identity": [
+        "The Nerd Reich",
+        "Gil Durán",
+        "9781668221402"
+      ],
+      "checkedAt": "2027-01-02T06:08:02+00:00",
+      "lastAttemptFailed": false
+    },
+    "7a7acbdc0b6b48fca8d4e2976913e344": {
+      "status": "missing",
+      "identity": [
+        "Never Say Die",
+        "Ke Huy Quan",
+        "9781538776995"
+      ],
+      "checkedAt": "2027-01-02T06:08:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "8e9108eb3a2e438e9dd40f46c096809e": {
+      "status": "missing",
+      "identity": [
+        "The Occidental Book of the Dead",
+        "T. Geronimo Johnson",
+        "9780063330542"
+      ],
+      "checkedAt": "2027-01-02T06:08:11+00:00",
+      "lastAttemptFailed": false
+    },
+    "4670e5b53dd041099ce4226a3820e017": {
+      "status": "missing",
+      "identity": [
+        "On Morrison",
+        "Namwali Serpell",
+        "9780593732915"
+      ],
+      "checkedAt": "2027-01-02T06:08:20+00:00",
+      "lastAttemptFailed": false
+    },
+    "43164246dff94563af7678be0fc5a1df": {
+      "status": "missing",
+      "identity": [
+        "On the Calculation of Volume (Book V)",
+        "Solvej Balle",
+        "9780811240383"
+      ],
+      "checkedAt": "2027-01-02T06:08:24+00:00",
+      "lastAttemptFailed": false
+    },
+    "0f5d76e334474d03aa72dc0b0959d88c": {
+      "status": "missing",
+      "identity": [
+        "On Witness and Respair",
+        "Jesmyn Ward",
+        "9781668064269"
+      ],
+      "checkedAt": "2027-01-02T06:08:29+00:00",
+      "lastAttemptFailed": false
+    },
+    "640315992f794e2891c91ae566782fcc": {
+      "status": "missing",
+      "identity": [
+        "One Leg on Earth",
+        "'Pemi Aguda",
+        "9781324065876"
+      ],
+      "checkedAt": "2027-01-02T06:08:32+00:00",
+      "lastAttemptFailed": false
+    },
+    "9eb79e9025944f7988e0cb8f38c6daaa": {
+      "status": "missing",
+      "identity": [
+        "The Only Thing There Is to Want",
+        "Sarah Hepola",
+        "9781984820334"
+      ],
+      "checkedAt": "2027-01-02T06:08:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "c6d9231154f240ecb448691323e6d995": {
+      "identity": [
+        "Partita",
+        "Barbara Kingsolver",
+        "9780063577541"
+      ],
+      "lastAttemptFailed": true
+    },
+    "d8054aff4e6f4642b618f2cd907540fb": {
+      "status": "missing",
+      "identity": [
+        "Public Access Afterworld",
+        "Jane Schoenbrun",
+        "9780593978382"
+      ],
+      "checkedAt": "2027-01-02T06:08:45+00:00",
+      "lastAttemptFailed": false
+    },
+    "cd00f282b1b74902b26412bf59346eda": {
+      "status": "missing",
+      "identity": [
+        "A Real Animal",
+        "Emeline Atwood",
+        "9781646222964"
+      ],
+      "checkedAt": "2027-01-02T06:08:50+00:00",
+      "lastAttemptFailed": false
+    },
+    "44664423b7f5494da3ada497d24b8431": {
+      "status": "missing",
+      "identity": [
+        "Redwood",
+        "Ben Macintyre",
+        "9780593728123"
+      ],
+      "checkedAt": "2027-01-02T06:09:02+00:00",
+      "lastAttemptFailed": false
+    },
+    "e657b9d262534a2c9c1464113dac495f": {
+      "status": "missing",
+      "identity": [
+        "The Renoir Girls",
+        "Catherine Ostler",
+        "9781668232484"
+      ],
+      "checkedAt": "2027-01-02T06:09:05+00:00",
+      "lastAttemptFailed": false
+    },
+    "00b8f6a087034db598640230cbe6568c": {
+      "status": "missing",
+      "identity": [
+        "The Renovation",
+        "Kenan Orhan",
+        "9780374609429"
+      ],
+      "checkedAt": "2027-01-02T06:09:23+00:00",
+      "lastAttemptFailed": false
+    },
+    "d464fcf533dc471da31dbd735e29ff10": {
+      "status": "missing",
+      "identity": [
+        "The Rise and Fall of the Artificial State",
+        "Jill Lepore",
+        "9781324098423"
+      ],
+      "checkedAt": "2027-01-02T06:09:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "22d14aa2e9ca4ca290c16c5486374de0": {
+      "status": "missing",
+      "identity": [
+        "The Rush",
+        "Nathaniel Philbrick",
+        "9780525562238"
+      ],
+      "checkedAt": "2027-01-02T06:09:33+00:00",
+      "lastAttemptFailed": false
+    },
+    "5f4c807f965843cea305fc65e3c715d8": {
+      "status": "missing",
+      "identity": [
+        "The Savage Mind",
+        "David Treuer",
+        "9780316599436"
+      ],
+      "checkedAt": "2027-01-02T06:09:39+00:00",
+      "lastAttemptFailed": false
+    },
+    "773f6794b82a49bc9b0d51f167307ef0": {
+      "status": "missing",
+      "identity": [
+        "Seasons of Fury",
+        "Rozina Ali",
+        "9780593239544"
+      ],
+      "checkedAt": "2027-01-02T06:09:43+00:00",
+      "lastAttemptFailed": false
+    },
+    "ae4ef6c56e6d471696e1cd7b9f2317a0": {
+      "status": "missing",
+      "identity": [
+        "The Shampoo Effect",
+        "Jenny Jackson",
+        "9798217059959"
+      ],
+      "checkedAt": "2027-01-02T06:09:46+00:00",
+      "lastAttemptFailed": false
+    },
+    "ec6319a4617f44979fa49bf1e994deae": {
+      "status": "missing",
+      "identity": [
+        "Something We Said",
+        "Elizabeth Stordeur Pryor",
+        "9781982154509"
+      ],
+      "checkedAt": "2027-01-02T06:09:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "bf6acc0fb92f48a9b8e4cdd13ba6aadc": {
+      "status": "missing",
+      "identity": [
+        "Staying Still",
+        "Hieu Minh Nguyen",
+        "9781638934707"
+      ],
+      "checkedAt": "2027-01-02T06:09:59+00:00",
+      "lastAttemptFailed": false
+    },
+    "22c821a1f3204aa3b8d957874f3a6ba3": {
+      "status": "missing",
+      "identity": [
+        "Strangers",
+        "Belle Burden",
+        "9780593733318"
+      ],
+      "checkedAt": "2027-01-02T06:10:12+00:00",
+      "lastAttemptFailed": false
+    },
+    "5cb7d8120fc44e1697fab6315f96c66a": {
+      "status": "missing",
+      "identity": [
+        "Sublimation",
+        "Isabel J. Kim",
+        "9781250376794"
+      ],
+      "checkedAt": "2027-01-02T06:10:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "5f9da0ecf43f4a9b846e78b706ef760e": {
+      "status": "missing",
+      "identity": [
+        "Sunrise",
+        "Téa Obreht",
+        "9781984855534"
+      ],
+      "checkedAt": "2027-01-02T06:10:25+00:00",
+      "lastAttemptFailed": false
+    },
+    "1fd25c5fe64a464e8e3160d3ec9abe39": {
+      "status": "missing",
+      "identity": [
+        "Switzy",
+        "Emma Cline",
+        "9780593595244"
+      ],
+      "checkedAt": "2027-01-02T06:10:33+00:00",
+      "lastAttemptFailed": false
+    },
+    "8ed3dee83e2b49bfa866948dcaf2a4aa": {
+      "status": "missing",
+      "identity": [
+        "Taipei Story",
+        "R.F. Kuang",
+        "9780063473744"
+      ],
+      "checkedAt": "2027-01-02T06:10:41+00:00",
+      "lastAttemptFailed": false
+    },
+    "e48973162c0c4087adbb36d6674ad623": {
+      "status": "missing",
+      "identity": [
+        "Take What You Can",
+        "Naima Coster",
+        "9780593833278"
+      ],
+      "checkedAt": "2027-01-02T06:10:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "ebaefa56e5824f4eaa1c60a19755dbc1": {
+      "status": "missing",
+      "identity": [
+        "Ten Lives",
+        "Mona Chalabi",
+        "9780593243671"
+      ],
+      "checkedAt": "2027-01-02T06:10:54+00:00",
+      "lastAttemptFailed": false
+    },
+    "e6c8b5d20e32488493a03255ac2f46ee": {
+      "status": "missing",
+      "identity": [
+        "A Tender Age",
+        "Chang-rae Lee",
+        "9798217048441"
+      ],
+      "checkedAt": "2027-01-02T06:10:58+00:00",
+      "lastAttemptFailed": false
+    },
+    "703902f7dc1148c78afd4e5e0b842ead": {
+      "status": "missing",
+      "identity": [
+        "This Is Not About Us",
+        "Allegra Goodman",
+        "9780593447840"
+      ],
+      "checkedAt": "2027-01-02T06:11:05+00:00",
+      "lastAttemptFailed": false
+    },
+    "9a2c1bddc6b547ed83aae0cf0eef117c": {
+      "identity": [
+        "Transcription",
+        "Ben Lerner",
+        "9780374618599"
+      ],
+      "lastAttemptFailed": true
+    },
+    "b4cf2fd8bc6748219e406c82793a3a3c": {
+      "status": "missing",
+      "identity": [
+        "Tree of Knowledge",
+        "Victoria Chang",
+        "9780374614362"
+      ],
+      "checkedAt": "2027-01-02T06:11:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "70770a97efde4569ad19c69639e1ee5e": {
+      "status": "missing",
+      "identity": [
+        "The True Confessions of First Lady Freeman",
+        "Deesha Philyaw",
+        "9780063383074"
+      ],
+      "checkedAt": "2027-01-02T06:11:25+00:00",
+      "lastAttemptFailed": false
+    },
+    "c4e758a6465245b1816315b0f57b1c75": {
+      "status": "missing",
+      "identity": [
+        "The Typing Lady",
+        "Ruth Ozeki",
+        "9780593832714"
+      ],
+      "checkedAt": "2027-01-02T06:11:29+00:00",
+      "lastAttemptFailed": false
+    },
+    "65e26a97d1b6414287fd72cc0033da28": {
+      "status": "missing",
+      "identity": [
+        "Ugly",
+        "Stephanie Fairyington",
+        "9780593701881"
+      ],
+      "checkedAt": "2027-01-02T06:11:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "03055480794e4c53bb5884e9c5caabd5": {
+      "status": "missing",
+      "identity": [
+        "Under Story",
+        "Chloe Benjamin",
+        "9780593545218"
+      ],
+      "checkedAt": "2027-01-02T06:11:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "5575f0a655844b7c9d7971c7e38812a8": {
+      "status": "missing",
+      "identity": [
+        "An Unexpected Life",
+        "Gloria Steinem",
+        "9780593978177"
+      ],
+      "checkedAt": "2027-01-02T06:11:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "07db70729aab4b6c82239852cf872d13": {
+      "status": "missing",
+      "identity": [
+        "Unprecedented Times",
+        "Malavika Kannan",
+        "9781250420787"
+      ],
+      "checkedAt": "2027-01-02T06:11:57+00:00",
+      "lastAttemptFailed": false
+    },
+    "5c321e7cb8e3471f89c6c906a63261bf": {
+      "status": "missing",
+      "identity": [
+        "The Vanishing Family",
+        "Robert Kolker",
+        "9780385551038"
+      ],
+      "checkedAt": "2027-01-02T06:12:00+00:00",
+      "lastAttemptFailed": false
+    },
+    "a4f518a402054bce820b3c0d95adde2d": {
+      "status": "missing",
+      "identity": [
+        "Vigil",
+        "George Saunders",
+        "9780525509622"
+      ],
+      "checkedAt": "2027-01-02T06:12:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "7702552e39674d4f80e9d56bb2dc5d93": {
+      "status": "missing",
+      "identity": [
+        "Waiting on a Friend",
+        "Natalie Adler",
+        "9780593734025"
+      ],
+      "checkedAt": "2027-01-02T06:12:11+00:00",
+      "lastAttemptFailed": false
+    },
+    "e40c0590cc4b45aa94b3e123c9aaa8e9": {
+      "status": "missing",
+      "identity": [
+        "The Wall Dancers",
+        "Yi-Ling Liu",
+        "9780593491850"
+      ],
+      "checkedAt": "2027-01-02T06:12:16+00:00",
+      "lastAttemptFailed": false
+    },
+    "2fb9f25817e1405babbafcd0c46d0d57": {
+      "status": "missing",
+      "identity": [
+        "We",
+        "Layli Long Soldier",
+        "9781644454176"
+      ],
+      "checkedAt": "2027-01-02T06:12:26+00:00",
+      "lastAttemptFailed": false
+    },
+    "73636704ba754daab933a486e8bce0af": {
+      "status": "missing",
+      "identity": [
+        "When Trees Testify",
+        "Beronda L. Montgomery",
+        "9781250335166"
+      ],
+      "checkedAt": "2027-01-02T06:12:29+00:00",
+      "lastAttemptFailed": false
+    },
+    "65267a4bd1594e2c89d1a4290c175510": {
+      "status": "missing",
+      "identity": [
+        "Whidbey",
+        "T Kira Madden",
+        "9780063289680"
+      ],
+      "checkedAt": "2027-01-02T06:12:38+00:00",
+      "lastAttemptFailed": false
+    },
+    "4d92f33015bf455181e7dea105ff0319": {
+      "status": "missing",
+      "identity": [
+        "Whistler",
+        "Ann Patchett",
+        "9780063511637"
+      ],
+      "checkedAt": "2027-01-02T06:12:45+00:00",
+      "lastAttemptFailed": false
+    },
+    "bbefd359209c47acb9cf78112d11f1a8": {
+      "status": "missing",
+      "identity": [
+        "The Yahoo Boys",
+        "Carlos Barragán",
+        "9780374609306"
+      ],
+      "checkedAt": "2027-01-02T06:12:50+00:00",
+      "lastAttemptFailed": false
+    },
+    "5e4dc157ca3d424b999eb71be1c5a782": {
+      "status": "missing",
+      "identity": [
+        "Yesteryear",
+        "Caro Claire Burke",
+        "9780593804216"
+      ],
+      "checkedAt": "2027-01-02T06:12:57+00:00",
+      "lastAttemptFailed": false
+    },
+    "4161c7027f874583be360a678a9c2a71": {
+      "status": "available",
+      "count": 11,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3442385&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BEA",
+      "matchedIsbn": "9781250083258",
+      "identity": [
+        "The Sellout",
+        "Paul Beatty",
+        "9781250083258"
+      ],
+      "checkedAt": "2027-01-02T06:12:59+00:00",
+      "lastAttemptFailed": false
+    },
+    "23f3f2da9f6d42d7b318848c5ba4b559": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3420351&fromLocationLink=false&theme=WEB",
+      "callNumber": "F LEV",
+      "matchedIsbn": "9780241146552",
+      "identity": [
+        "Hot Milk",
+        "Deborah Levy",
+        "9780241968031"
+      ],
+      "checkedAt": "2027-01-02T06:13:02+00:00",
+      "lastAttemptFailed": false
+    },
+    "2178f6827f884ad69ce2b0a48d00529f": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3478364&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BUR",
+      "matchedIsbn": "9781910192146",
+      "identity": [
+        "His Bloody Project",
+        "Graeme Macrae Burnet",
+        "9781910192146"
+      ],
+      "checkedAt": "2027-01-02T06:13:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "cec6a00ce3614208a8013f8018879e53": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3442389&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MOS",
+      "matchedIsbn": "9780143128755",
+      "identity": [
+        "Eileen",
+        "Ottessa Moshfegh",
+        "9780143128755"
+      ],
+      "checkedAt": "2027-01-02T06:13:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "e89465a62b5b4cd5aa70cc81aa42277d": {
+      "status": "available",
+      "count": 2,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3441478&fromLocationLink=false&theme=WEB",
+      "callNumber": "F SZA",
+      "matchedIsbn": "9781555977535",
+      "identity": [
+        "All That Man Is",
+        "David Szalay",
+        "9780099593690"
+      ],
+      "checkedAt": "2027-01-02T06:13:14+00:00",
+      "lastAttemptFailed": false
+    },
+    "1084d31824a3440fae79b926942e4c8d": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3427483&fromLocationLink=false&theme=WEB",
+      "callNumber": "F THI",
+      "matchedIsbn": "9781783782666",
+      "identity": [
+        "Do Not Say We Have Nothing",
+        "Madeleine Thien",
+        "9781783782666"
+      ],
+      "checkedAt": "2027-01-02T06:13:15+00:00",
+      "lastAttemptFailed": false
+    },
+    "32af3caf0e54473cb05a42114acc7673": {
+      "status": "available",
+      "count": 10,
+      "locations": [
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3448911&fromLocationLink=false&theme=WEB",
+      "callNumber": "F SAU",
+      "matchedIsbn": "9780812995343",
+      "identity": [
+        "Lincoln in the Bardo",
+        "George Saunders",
+        "9780812985405"
+      ],
+      "checkedAt": "2027-01-02T06:13:20+00:00",
+      "lastAttemptFailed": false
+    },
+    "7cc05cc1394a43649a2a3262bc5d45e4": {
+      "identity": [
+        "4 3 2 1",
+        "Paul Auster",
+        "9781250618801"
+      ],
+      "lastAttemptFailed": true
+    },
+    "3b91c15768454198a6d42a58eaa1aeb9": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3488859&fromLocationLink=false&theme=WEB",
+      "callNumber": "F FRI",
+      "matchedIsbn": "9781474602952",
+      "identity": [
+        "History of Wolves",
+        "Emily Fridlund",
+        "9780802127389"
+      ],
+      "checkedAt": "2027-01-02T06:13:33+00:00",
+      "lastAttemptFailed": false
+    },
+    "7eb25e99b924437c92800e2b29fd6138": {
+      "status": "available",
+      "count": 7,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3448898&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAM",
+      "matchedIsbn": "9780735212176",
+      "identity": [
+        "Exit West",
+        "Mohsin Hamid",
+        "9780735212206"
+      ],
+      "checkedAt": "2027-01-02T06:13:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "2606e25ec5af403aa6122e3a4c392b45": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3488748&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MOZ",
+      "matchedIsbn": "9781473660540",
+      "identity": [
+        "Elmet",
+        "Fiona Mozley",
+        "9781616208424"
+      ],
+      "checkedAt": "2027-01-02T06:13:48+00:00",
+      "lastAttemptFailed": false
+    },
+    "5d01972ab5cd443fb96c7b40904c757b": {
+      "status": "missing",
+      "identity": [
+        "Autumn",
+        "Ali Smith",
+        "9781101969946"
+      ],
+      "checkedAt": "2027-01-02T06:13:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "1d92daf1049b4df887357c0fca52780b": {
+      "status": "available",
+      "count": 8,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3534558&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BUR",
+      "matchedIsbn": "9780571338757",
+      "identity": [
+        "Milkman",
+        "Anna Burns",
+        "9781644450000"
+      ],
+      "checkedAt": "2027-01-02T06:14:01+00:00",
+      "lastAttemptFailed": false
+    },
+    "75d28ba0f7574d808949d22e7395317b": {
+      "status": "available",
+      "count": 10,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3534562&fromLocationLink=false&theme=WEB",
+      "callNumber": "F EDU",
+      "matchedIsbn": "9781846689598",
+      "identity": [
+        "Washington Black",
+        "Esi Edugyan",
+        "9780525563242"
+      ],
+      "checkedAt": "2027-01-02T06:14:11+00:00",
+      "lastAttemptFailed": false
+    },
+    "891f37a6e2464a22bf788f31bfd2d84e": {
+      "status": "available",
+      "count": 6,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3537048&fromLocationLink=false&theme=WEB",
+      "callNumber": "F JOH",
+      "matchedIsbn": "9781910702345",
+      "identity": [
+        "Everything Under",
+        "Daisy Johnson",
+        "9781555978266"
+      ],
+      "checkedAt": "2027-01-02T06:14:21+00:00",
+      "lastAttemptFailed": false
+    },
+    "cc6d1fad7a734d01929422a70748192c": {
+      "status": "available",
+      "count": 10,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3503451&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KUS",
+      "matchedIsbn": "9781476756554",
+      "identity": [
+        "The Mars Room",
+        "Rachel Kushner",
+        "9780099589969"
+      ],
+      "checkedAt": "2027-01-02T06:14:24+00:00",
+      "lastAttemptFailed": false
+    },
+    "1c322f4d49234a8d9d7d5d161b99267b": {
+      "status": "missing",
+      "identity": [
+        "The Long Take",
+        "Robin Robertson",
+        "9781035062331"
+      ],
+      "checkedAt": "2027-01-02T06:14:31+00:00",
+      "lastAttemptFailed": false
+    },
+    "2b7c86aacda5401188debee1b8a861c6": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3419436&fromLocationLink=false&theme=WEB",
+      "callNumber": "F NGU 823 NGU",
+      "matchedIsbn": "9781472151735",
+      "identity": [
+        "The Sympathizer",
+        "Viet Thanh Nguyen",
+        "9780802124944"
+      ],
+      "checkedAt": "2027-01-02T06:14:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "500762782b34404195cd86d10d7977f6": {
+      "status": "available",
+      "count": 17,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "02. 鴨脷洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3421010&fromLocationLink=false&theme=WEB",
+      "callNumber": "F WHI",
+      "matchedIsbn": "9780385542364",
+      "identity": [
+        "The Underground Railroad",
+        "Colson Whitehead",
+        "9780345804327"
+      ],
+      "checkedAt": "2027-01-02T06:14:44+00:00",
+      "lastAttemptFailed": false
+    },
+    "e58630f01ef14b25bee4cfc47acbb582": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3697970&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GRE",
+      "matchedIsbn": "9780316316132",
+      "identity": [
+        "Less",
+        "Andrew Sean Greer",
+        "9780316316132"
+      ],
+      "checkedAt": "2027-01-02T06:14:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "46daf6e46e9e4236b5c97443aa507077": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3566831&fromLocationLink=false&theme=WEB",
+      "callNumber": "F TOK",
+      "matchedIsbn": "9780525541332",
+      "identity": [
+        "Drive Your Plow Over the Bones of the Dead",
+        "Olga Tokarczuk",
+        "9780525541349"
+      ],
+      "checkedAt": "2027-01-02T06:14:52+00:00",
+      "lastAttemptFailed": false
+    },
+    "81cff688490349d1a524540dd0bbf9b6": {
+      "status": "available",
+      "count": 8,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3578859&fromLocationLink=false&theme=WEB",
+      "callNumber": "833 HAN",
+      "matchedIsbn": "9781782276081",
+      "identity": [
+        "A Sorrow Beyond Dreams",
+        "Peter Handke",
+        "9780374533649"
+      ],
+      "checkedAt": "2027-01-02T06:14:58+00:00",
+      "lastAttemptFailed": false
+    },
+    "74385d81422b49389f2a428bb46363e8": {
+      "status": "available",
+      "count": 7,
+      "locations": [
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:1831826&fromLocationLink=false&theme=WEB",
+      "callNumber": "",
+      "matchedIsbn": "9780880013345",
+      "identity": [
+        "The Wild Iris",
+        "Louise Glück",
+        "9781857542233"
+      ],
+      "checkedAt": "2027-01-02T06:15:04+00:00",
       "lastAttemptFailed": false
     }
   }
