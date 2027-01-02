@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:15:05+00:00",
+  "updatedAt": "2027-01-02T13:09:17+00:00",
   "books": {
     "4141d642c66746628ac9353ed1b094b7": {
       "status": "missing",
@@ -3920,6 +3920,6465 @@
         "9781857542233"
       ],
       "checkedAt": "2027-01-02T06:15:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "a4d3ac38e8734956ad5e03e361f64080": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2029598&fromLocationLink=false&theme=WEB",
+      "callNumber": "F TOL",
+      "matchedIsbn": "9780395272237",
+      "identity": [
+        "The fellowship of the ring: being the first part of The lord of the rings",
+        "J. R. R. Tolkien",
+        "9780261102354"
+      ],
+      "checkedAt": "2027-01-02T12:59:46+00:00",
+      "lastAttemptFailed": false
+    },
+    "bce3123e985246ad99dfdff10186e8d2": {
+      "status": "available",
+      "count": 19,
+      "locations": [
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "19. 瀝源公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "30. 坪洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3596789&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAI",
+      "matchedIsbn": "9780525559474",
+      "identity": [
+        "The midnight library",
+        "Matt Haig",
+        "9781101949443"
+      ],
+      "checkedAt": "2027-01-02T12:59:51+00:00",
+      "lastAttemptFailed": false
+    },
+    "54528bcb36794f6ca4b9fbb27e0ba2f5": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:943055&fromLocationLink=false&theme=WEB",
+      "callNumber": "F LEE",
+      "matchedIsbn": "9780749398088",
+      "identity": [
+        "To kill a mockingbird",
+        "Harper Lee",
+        "9780099419785"
+      ],
+      "checkedAt": "2027-01-02T13:00:05+00:00",
+      "lastAttemptFailed": false
+    },
+    "9b12334c4ac2491ba041b67be052d5ff": {
+      "status": "available",
+      "count": 26,
+      "locations": [
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 2
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "74. 流動圖書館二",
+          "count": 1
+        },
+        {
+          "library": "77. 流動圖書館五",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2300215&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALB",
+      "matchedIsbn": "9780786868711",
+      "identity": [
+        "The five people you meet in heaven",
+        "Mitch Albom",
+        "9780751536829"
+      ],
+      "checkedAt": "2027-01-02T13:00:20+00:00",
+      "lastAttemptFailed": false
+    },
+    "3c81061733ea4161a9b4eda671f9904a": {
+      "status": "available",
+      "count": 43,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "19. 瀝源公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "28. 南丫島北段公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "39. 沙頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3239705&fromLocationLink=false&theme=WEB",
+      "callNumber": "F TOL",
+      "matchedIsbn": "9780547928227",
+      "identity": [
+        "The hobbit, or, There and back again",
+        "J. R. R. Tolkien",
+        "9780261102217"
+      ],
+      "checkedAt": "2027-01-02T13:00:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "269d5b7977ff411a8742dfde8e04689d": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3446569&fromLocationLink=false&theme=WEB",
+      "callNumber": "F FIT",
+      "matchedIsbn": "9781785996139",
+      "identity": [
+        "The Great Gatsby",
+        "F. Scott Fitzgerald",
+        "9789389843613"
+      ],
+      "checkedAt": "2027-01-02T13:00:38+00:00",
+      "lastAttemptFailed": false
+    },
+    "89fda3a4a5524decb91907214bbf9763": {
+      "status": "available",
+      "count": 19,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3323612&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR YF CHR",
+      "matchedIsbn": "9780007527502",
+      "identity": [
+        "Murder on the Orient Express",
+        "Agatha Christie",
+        "9780007527502"
+      ],
+      "checkedAt": "2027-01-02T13:00:39+00:00",
+      "lastAttemptFailed": false
+    },
+    "c6645f276f3d41c69a0a8c7118a81b23": {
+      "status": "available",
+      "count": 9,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3563313&fromLocationLink=false&theme=WEB",
+      "callNumber": "F SAL",
+      "matchedIsbn": "9780241950432",
+      "identity": [
+        "The catcher in the rye",
+        "J. D. Salinger",
+        "9780241950432"
+      ],
+      "checkedAt": "2027-01-02T13:00:41+00:00",
+      "lastAttemptFailed": false
+    },
+    "f3279b310a3541c3a17a3971e13899ff": {
+      "status": "available",
+      "count": 8,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "44. 石圍角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3557202&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HER",
+      "matchedIsbn": "9781473224469",
+      "identity": [
+        "The great Dune trilogy: Dune, Dune messiah, Children of Dune",
+        "Frank Herbert",
+        "9781473224469"
+      ],
+      "checkedAt": "2027-01-02T13:00:44+00:00",
+      "lastAttemptFailed": false
+    },
+    "3873bbe222cf4ca6a75a3649f00c8c1c": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:406197&fromLocationLink=false&theme=WEB",
+      "callNumber": "",
+      "matchedIsbn": "9780436350009",
+      "identity": [
+        "Animal farm: a fairy story",
+        "George Orwell",
+        "9780141182704"
+      ],
+      "checkedAt": "2027-01-02T13:00:52+00:00",
+      "lastAttemptFailed": false
+    },
+    "b47ab7f288c542068ed67bc0d473b40d": {
+      "status": "available",
+      "count": 2,
+      "locations": [
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2980251&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ORW",
+      "matchedIsbn": "9780141036144",
+      "identity": [
+        "Nineteen eighty-four",
+        "George Orwell",
+        "9780141036144"
+      ],
+      "checkedAt": "2027-01-02T13:00:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "835252d8346746d0a0aac18b857d35fd": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3618792&fromLocationLink=false&theme=WEB",
+      "callNumber": "F AUS",
+      "matchedIsbn": "9788172344504",
+      "identity": [
+        "Pride & prejudice",
+        "Jane Austen",
+        "9780141439518"
+      ],
+      "checkedAt": "2027-01-02T13:01:02+00:00",
+      "lastAttemptFailed": false
+    },
+    "f766ea2a6a21440fadbfeb957a1c8cde": {
+      "status": "available",
+      "count": 11,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "39. 沙頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3467849&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR",
+      "matchedIsbn": "9780007136834",
+      "identity": [
+        "And then there were none",
+        "Agatha Christie",
+        "9780007136834"
+      ],
+      "checkedAt": "2027-01-02T13:01:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "cbb8009bed0e460daf2b5261039a710c": {
+      "status": "available",
+      "count": 24,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3524485&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALB",
+      "matchedIsbn": "9780062294449",
+      "identity": [
+        "The next person you meet in Heaven",
+        "Mitch Albom",
+        "9780062294449"
+      ],
+      "checkedAt": "2027-01-02T13:01:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "6393c2575773426fa13b5f87bae4e5bf": {
+      "status": "available",
+      "count": 34,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3716832&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ARC",
+      "matchedIsbn": "9780008474362",
+      "identity": [
+        "Next in line",
+        "Jeffrey Archer",
+        "9780008474362"
+      ],
+      "checkedAt": "2027-01-02T13:01:09+00:00",
+      "lastAttemptFailed": false
+    },
+    "13416ebb6b404f248ad58d93cd2e8046": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3503796&fromLocationLink=false&theme=WEB",
+      "callNumber": "428.6 CHR",
+      "matchedIsbn": "9780008249687",
+      "identity": [
+        "Death on the Nile",
+        "Agatha Christie",
+        "9780008249687"
+      ],
+      "checkedAt": "2027-01-02T13:01:11+00:00",
+      "lastAttemptFailed": false
+    },
+    "7eb3e5d4e31e40ca903c109a31521bfb": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "19. 瀝源公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3191555&fromLocationLink=false&theme=WEB",
+      "callNumber": "F DOY",
+      "matchedIsbn": "9781848376137",
+      "identity": [
+        "The adventures of Sherlock Holmes",
+        "Arthur Conan Doyle",
+        "9780141972350"
+      ],
+      "checkedAt": "2027-01-02T13:01:22+00:00",
+      "lastAttemptFailed": false
+    },
+    "ea3c2dfdee67466b9c2400c8f54395d5": {
+      "status": "available",
+      "count": 7,
+      "locations": [
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3323596&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR",
+      "matchedIsbn": "9780007527533",
+      "identity": [
+        "The ABC murders",
+        "Agatha Christie",
+        "9780007527533"
+      ],
+      "checkedAt": "2027-01-02T13:01:24+00:00",
+      "lastAttemptFailed": false
+    },
+    "07955018651d48dfac27561616601431": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3418296&fromLocationLink=false&theme=WEB",
+      "callNumber": "F DOE",
+      "matchedIsbn": "9780008138301",
+      "identity": [
+        "All the light we cannot see: a novel",
+        "Anthony Doerr",
+        "9781501173219"
+      ],
+      "checkedAt": "2027-01-02T13:01:28+00:00",
+      "lastAttemptFailed": false
+    },
+    "a865c6cef9ef490fa1659c956c1d789a": {
+      "status": "available",
+      "count": 37,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "24. 梅窩公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "39. 沙頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "55. 大澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3221134&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALB",
+      "matchedIsbn": "9781401322786",
+      "identity": [
+        "The time keeper",
+        "Mitch Albom",
+        "9781401312855"
+      ],
+      "checkedAt": "2027-01-02T13:01:35+00:00",
+      "lastAttemptFailed": false
+    },
+    "05acec36385f4630a2aaeee83bbcc3a4": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3635097&fromLocationLink=false&theme=WEB",
+      "callNumber": "823 HAD",
+      "matchedIsbn": "9780099470434",
+      "identity": [
+        "The curious incident of the dog in the night-time",
+        "Mark Haddon",
+        "9780385678834"
+      ],
+      "checkedAt": "2027-01-02T13:01:42+00:00",
+      "lastAttemptFailed": false
+    },
+    "be6214a3cb864813956391b776b59797": {
+      "status": "available",
+      "count": 2,
+      "locations": [
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "24. 梅窩公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3497208&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALC",
+      "matchedIsbn": "9781785943355",
+      "identity": [
+        "Little women and good wives",
+        "Louisa May Alcott",
+        "9781857159264"
+      ],
+      "checkedAt": "2027-01-02T13:01:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "37658f8eb92f4e728083131aa1b4a903": {
+      "status": "available",
+      "count": 37,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "30. 坪洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "44. 石圍角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "74. 流動圖書館二",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3641615&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALB",
+      "matchedIsbn": "9780062888341",
+      "identity": [
+        "The stranger in the lifeboat: a novel",
+        "Mitch Albom",
+        "9780063118355"
+      ],
+      "checkedAt": "2027-01-02T13:01:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "a72d53172ffa4b50a000a7cf64dd907e": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:402083&fromLocationLink=false&theme=WEB",
+      "callNumber": "",
+      "matchedIsbn": null,
+      "identity": [
+        "Wuthering Heights",
+        "Emily Brontë",
+        "9780671453527"
+      ],
+      "checkedAt": "2027-01-02T13:01:58+00:00",
+      "lastAttemptFailed": false
+    },
+    "d9398c3cbf904c378ac48f434dbf4cef": {
+      "status": "available",
+      "count": 30,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3595673&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BAC",
+      "matchedIsbn": "9781501160837",
+      "identity": [
+        "Anxious people: a novel",
+        "Fredrik Backman",
+        "9781405930253"
+      ],
+      "checkedAt": "2027-01-02T13:02:04+00:00",
+      "lastAttemptFailed": false
+    },
+    "901d2aeea78a4cc1a4cd71348d526068": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:939637&fromLocationLink=false&theme=WEB",
+      "callNumber": "JF DIC",
+      "matchedIsbn": "9780899663449",
+      "identity": [
+        "A Christmas carol",
+        "Charles Dickens",
+        "9780553212440"
+      ],
+      "checkedAt": "2027-01-02T13:02:12+00:00",
+      "lastAttemptFailed": false
+    },
+    "a52c02a0e7384bfd965881e790266520": {
+      "status": "available",
+      "count": 27,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3543739&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ROO",
+      "matchedIsbn": "9781984822178",
+      "identity": [
+        "Normal people: a novel",
+        "Sally Rooney",
+        "9781785417290"
+      ],
+      "checkedAt": "2027-01-02T13:02:16+00:00",
+      "lastAttemptFailed": false
+    },
+    "5f28ba50eb814926b8bce5c0a9db28ac": {
+      "status": "available",
+      "count": 17,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3323615&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR YF CHR",
+      "matchedIsbn": "9780007527496",
+      "identity": [
+        "The mysterious affair at Styles",
+        "Agatha Christie",
+        "9780007527496"
+      ],
+      "checkedAt": "2027-01-02T13:02:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "c6e226bc77114b19b3f289a419ae4c74": {
+      "status": "available",
+      "count": 13,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3715203&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALB",
+      "matchedIsbn": "9780062406651",
+      "identity": [
+        "The little liar: a novel",
+        "Mitch Albom",
+        "9780751584608"
+      ],
+      "checkedAt": "2027-01-02T13:02:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "8e8548de9b06411ba0c65f732909b900": {
+      "status": "available",
+      "count": 18,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "76. 流動圖書館四",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3539270&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MIC",
+      "matchedIsbn": "9781250301697",
+      "identity": [
+        "The silent patient",
+        "Alex Michaelides",
+        "9781250301703"
+      ],
+      "checkedAt": "2027-01-02T13:02:32+00:00",
+      "lastAttemptFailed": false
+    },
+    "b39f77050c7c4d1abdcee96ba9404b70": {
+      "status": "available",
+      "count": 21,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2696331&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ALB YF ALB",
+      "matchedIsbn": "9781401303273",
+      "identity": [
+        "For one more day",
+        "Mitch Albom",
+        "9781401303297"
+      ],
+      "checkedAt": "2027-01-02T13:02:44+00:00",
+      "lastAttemptFailed": false
+    },
+    "d5a819bbd67849f9a3f5a7b65e567b42": {
+      "status": "available",
+      "count": 15,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "48. 小西灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3164375&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ISH",
+      "matchedIsbn": "9781400043392",
+      "identity": [
+        "Never Let Me Go",
+        "Kazuo Ishiguro",
+        "9781400043392"
+      ],
+      "checkedAt": "2027-01-02T13:02:46+00:00",
+      "lastAttemptFailed": false
+    },
+    "7263b988013d4e0db275f6e5283d8fde": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:1633641&fromLocationLink=false&theme=WEB",
+      "callNumber": "",
+      "matchedIsbn": "9780571176533",
+      "identity": [
+        "Lord of the flies",
+        "William Golding",
+        "9780143124290"
+      ],
+      "checkedAt": "2027-01-02T13:02:54+00:00",
+      "lastAttemptFailed": false
+    },
+    "ed797927df544cf5b00624a00b1ce0c2": {
+      "status": "available",
+      "count": 22,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3652392&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GAR",
+      "matchedIsbn": "9780385547345",
+      "identity": [
+        "Lessons in chemistry",
+        "Bonnie Garmus",
+        "9781804993477"
+      ],
+      "checkedAt": "2027-01-02T13:02:59+00:00",
+      "lastAttemptFailed": false
+    },
+    "0efba1aa50f14f2ca40bb5428646b6f2": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:509587&fromLocationLink=false&theme=WEB",
+      "callNumber": "823 CHR",
+      "matchedIsbn": null,
+      "identity": [
+        "Five little pigs",
+        "Agatha Christie",
+        "9780006139836"
+      ],
+      "checkedAt": "2027-01-02T13:03:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "c72afff627d941ae94becd2da91931c0": {
+      "status": "available",
+      "count": 17,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "39. 沙頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "55. 大澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 2
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2368433&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HOS",
+      "matchedIsbn": "9781573222457",
+      "identity": [
+        "The kite runner",
+        "Khaled Hosseini",
+        "9781408845820"
+      ],
+      "checkedAt": "2027-01-02T13:03:12+00:00",
+      "lastAttemptFailed": false
+    },
+    "bda9984eedd94492b02a5bbf437a63f9": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2834083&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BRO",
+      "matchedIsbn": "9780552154017",
+      "identity": [
+        "The Da Vinci code",
+        "Dan Brown",
+        "9781409091158"
+      ],
+      "checkedAt": "2027-01-02T13:03:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "c656e16915684f059c8dd8850cbaf8f9": {
+      "status": "available",
+      "count": 19,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3744565&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAI",
+      "matchedIsbn": "9780593489277",
+      "identity": [
+        "The life impossible",
+        "Matt Haig",
+        "9781838855611"
+      ],
+      "checkedAt": "2027-01-02T13:03:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "88344031c5b543f8a36663e98c645df4": {
+      "status": "available",
+      "count": 23,
+      "locations": [
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "24. 梅窩公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "30. 坪洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3611223&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ISH",
+      "matchedIsbn": "9780593318171",
+      "identity": [
+        "Klara and the sun",
+        "Kazuo Ishiguro",
+        "9780735281264"
+      ],
+      "checkedAt": "2027-01-02T13:03:32+00:00",
+      "lastAttemptFailed": false
+    },
+    "7050c8fb8173483cb72ec7efdd6ab191": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3653969&fromLocationLink=false&theme=WEB",
+      "callNumber": "F OSM",
+      "matchedIsbn": "9780241425442",
+      "identity": [
+        "The Thursday murder club",
+        "Richard Osman",
+        "9780593410257"
+      ],
+      "checkedAt": "2027-01-02T13:03:40+00:00",
+      "lastAttemptFailed": false
+    },
+    "5022dd4d4a27465195098261662b1534": {
+      "status": "available",
+      "count": 47,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "19. 瀝源公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "39. 沙頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "48. 小西灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "76. 流動圖書館四",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3476707&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BRO",
+      "matchedIsbn": "9780385514231",
+      "identity": [
+        "Origin: a novel",
+        "Dan Brown",
+        "9780525563693"
+      ],
+      "checkedAt": "2027-01-02T13:03:46+00:00",
+      "lastAttemptFailed": false
+    },
+    "e0e642d42cc54b538e1b8b9237ca9ee1": {
+      "status": "available",
+      "count": 4,
+      "locations": [
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3308429&fromLocationLink=false&theme=WEB",
+      "callNumber": "823 TAN F TAN",
+      "matchedIsbn": "9780143038092",
+      "identity": [
+        "The Joy Luck Club",
+        "Amy Tan",
+        "9780072435092"
+      ],
+      "checkedAt": "2027-01-02T13:03:54+00:00",
+      "lastAttemptFailed": false
+    },
+    "66522c6639944526be6de6207f7c2e72": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3640313&fromLocationLink=false&theme=WEB",
+      "callNumber": "F DOY",
+      "matchedIsbn": "9781513265933",
+      "identity": [
+        "A study in scarlet",
+        "Arthur Conan Doyle",
+        "9780241952894"
+      ],
+      "checkedAt": "2027-01-02T13:04:03+00:00",
+      "lastAttemptFailed": false
+    },
+    "682fb9cd932f4bca8f19649056104bed": {
+      "status": "available",
+      "count": 25,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3661861&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ZEV",
+      "matchedIsbn": "9780593321201",
+      "identity": [
+        "Tomorrow, and Tomorrow, and Tomorrow",
+        "Gabrielle Zevin",
+        "9780593321201"
+      ],
+      "checkedAt": "2027-01-02T13:04:05+00:00",
+      "lastAttemptFailed": false
+    },
+    "eeaa825fcc7140fbbd86168d740f3912": {
+      "status": "available",
+      "count": 23,
+      "locations": [
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3566452&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BAC",
+      "matchedIsbn": "9781476738017",
+      "identity": [
+        "A man called Ove: a novel",
+        "Fredrik Backman",
+        "9781444775815"
+      ],
+      "checkedAt": "2027-01-02T13:04:09+00:00",
+      "lastAttemptFailed": false
+    },
+    "d018c1b08936473981a8f4a9737da590": {
+      "status": "available",
+      "count": 20,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "03. 蝴蝶邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3188319&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MAR",
+      "matchedIsbn": "9781406330267",
+      "identity": [
+        "Life of Pi",
+        "Yann Martel",
+        "9780676979022"
+      ],
+      "checkedAt": "2027-01-02T13:04:15+00:00",
+      "lastAttemptFailed": false
+    },
+    "666e3ee7df43445e98e48916e2b77253": {
+      "status": "available",
+      "count": 6,
+      "locations": [
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3695916&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KUA",
+      "matchedIsbn": "9780063250833",
+      "identity": [
+        "Yellowface: a novel",
+        "R. F. Kuang",
+        "9780008532819"
+      ],
+      "checkedAt": "2027-01-02T13:04:19+00:00",
+      "lastAttemptFailed": false
+    },
+    "66553f13e0dd45b0829aacb995a71616": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:867660&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HEM 823 HEM",
+      "matchedIsbn": "9780684153636",
+      "identity": [
+        "The old man and the sea",
+        "Ernest Hemingway",
+        "9780099908401"
+      ],
+      "checkedAt": "2027-01-02T13:04:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "7218a798019e42ae87dbcc26472a1bee": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3694578&fromLocationLink=false&theme=WEB",
+      "callNumber": "F DOS",
+      "matchedIsbn": "9781722503802",
+      "identity": [
+        "Crime and punishment",
+        "Fyodor Dostoyevsky",
+        "9780099981909"
+      ],
+      "checkedAt": "2027-01-02T13:04:35+00:00",
+      "lastAttemptFailed": false
+    },
+    "26d465e450a94668855e1dbbe0270345": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3160645&fromLocationLink=false&theme=WEB",
+      "callNumber": "JF DIC",
+      "matchedIsbn": "9780192729668",
+      "identity": [
+        "Oliver Twist",
+        "Charles Dickens",
+        "9780099511939"
+      ],
+      "checkedAt": "2027-01-02T13:04:41+00:00",
+      "lastAttemptFailed": false
+    },
+    "5597bd02698d47c2b0226b45a481d3c6": {
+      "status": "available",
+      "count": 18,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3271442&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KWA",
+      "matchedIsbn": "9780385536974",
+      "identity": [
+        "Crazy rich Asians",
+        "Kevin Kwan",
+        "9780345803788"
+      ],
+      "checkedAt": "2027-01-02T13:04:47+00:00",
+      "lastAttemptFailed": false
+    },
+    "57ed6cdafd12412b9d9c8fae8be5684c": {
+      "status": "available",
+      "count": 15,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3215497&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MOY",
+      "matchedIsbn": "9780718157838",
+      "identity": [
+        "Me before you",
+        "Jojo Moyes",
+        "9780718157838"
+      ],
+      "checkedAt": "2027-01-02T13:04:51+00:00",
+      "lastAttemptFailed": false
+    },
+    "5c516bde83fb4f0da90faa9812892472": {
+      "status": "available",
+      "count": 24,
+      "locations": [
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "28. 南丫島北段公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "44. 石圍角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3711929&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GRI",
+      "matchedIsbn": "9780385548953",
+      "identity": [
+        "The exchange: after The Firm",
+        "John Grisham",
+        "9780385548953"
+      ],
+      "checkedAt": "2027-01-02T13:04:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "c88c5f75a72b4763968cbdbb46e77d64": {
+      "status": "available",
+      "count": 54,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 4
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2508717&fromLocationLink=false&theme=WEB",
+      "callNumber": "F DOY 823 DOY",
+      "matchedIsbn": "9780393058000",
+      "identity": [
+        "The new annotated Sherlock Holmes",
+        "Arthur Conan Doyle",
+        "9780393059168"
+      ],
+      "checkedAt": "2027-01-02T13:04:57+00:00",
+      "lastAttemptFailed": false
+    },
+    "53ab61e4eef248e18841cfff1d53f833": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3389945&fromLocationLink=false&theme=WEB",
+      "callNumber": "823 ATW",
+      "matchedIsbn": "9780099740919",
+      "identity": [
+        "The handmaid's tale",
+        "Margaret Atwood",
+        "9780099511663"
+      ],
+      "checkedAt": "2027-01-02T13:05:03+00:00",
+      "lastAttemptFailed": false
+    },
+    "3b404647f7df447ea5929886da7b2715": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:240347&fromLocationLink=false&theme=WEB",
+      "callNumber": "",
+      "matchedIsbn": "9781856953153",
+      "identity": [
+        "A tale of two cities",
+        "Charles Dickens",
+        "9780141199702"
+      ],
+      "checkedAt": "2027-01-02T13:05:12+00:00",
+      "lastAttemptFailed": false
+    },
+    "28472e99817941fe95361f4ed007474e": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:780654&fromLocationLink=false&theme=WEB",
+      "callNumber": "",
+      "matchedIsbn": "9780571154913",
+      "identity": [
+        "The remains of the day",
+        "Kazuo Ishiguro",
+        "9780571275588"
+      ],
+      "checkedAt": "2027-01-02T13:05:25+00:00",
+      "lastAttemptFailed": false
+    },
+    "926c9624ce484ae5bca2c66b523f8619": {
+      "status": "available",
+      "count": 2,
+      "locations": [
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2507364&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HUX",
+      "matchedIsbn": "9780060535261",
+      "identity": [
+        "Brave new world",
+        "Aldous Huxley",
+        "9780063055254"
+      ],
+      "checkedAt": "2027-01-02T13:05:31+00:00",
+      "lastAttemptFailed": false
+    },
+    "d090abaf4c43459282faa0ecc09bcbde": {
+      "status": "available",
+      "count": 15,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3716835&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ARC",
+      "matchedIsbn": "9780008474379",
+      "identity": [
+        "Traitors gate",
+        "Jeffrey Archer",
+        "9780008620172"
+      ],
+      "checkedAt": "2027-01-02T13:05:36+00:00",
+      "lastAttemptFailed": false
+    },
+    "1f11c48ef0334e078664c120ffd6c10b": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3798846&fromLocationLink=false&theme=WEB",
+      "callNumber": "F WEI",
+      "matchedIsbn": "9781804953693",
+      "identity": [
+        "Project Hail Mary: a novel",
+        "Andy Weir",
+        "9781804953693"
+      ],
+      "checkedAt": "2027-01-02T13:05:38+00:00",
+      "lastAttemptFailed": false
+    },
+    "dfc77265de88405186804b3f6f00bf60": {
+      "status": "available",
+      "count": 9,
+      "locations": [
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "48. 小西灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3746636&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ROO",
+      "matchedIsbn": "9780374602635",
+      "identity": [
+        "Intermezzo: a novel",
+        "Sally Rooney",
+        "9780374602635"
+      ],
+      "checkedAt": "2027-01-02T13:05:40+00:00",
+      "lastAttemptFailed": false
+    },
+    "e869eecd08944c4da7621e298390f80f": {
+      "status": "available",
+      "count": 20,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3748506&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHI",
+      "matchedIsbn": "9780593725801",
+      "identity": [
+        "In too deep",
+        "Lee Child",
+        "9780593725801"
+      ],
+      "checkedAt": "2027-01-02T13:05:42+00:00",
+      "lastAttemptFailed": false
+    },
+    "42e15314799d4de2a2afafa011aac7b0": {
+      "status": "available",
+      "count": 30,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "02. 鴨脷洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3736432&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GRI",
+      "matchedIsbn": "9780385545990",
+      "identity": [
+        "Camino ghosts",
+        "John Grisham",
+        "9781529342550"
+      ],
+      "checkedAt": "2027-01-02T13:05:45+00:00",
+      "lastAttemptFailed": false
+    },
+    "44a2a7ec947f4b8c9fc2094989f0b234": {
+      "status": "missing",
+      "identity": [
+        "The waiting",
+        "Michael Connelly",
+        "9781398719033"
+      ],
+      "checkedAt": "2027-01-02T13:05:54+00:00",
+      "lastAttemptFailed": false
+    },
+    "397a943ab0ec4815a774aee96a329724": {
+      "status": "available",
+      "count": 10,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3619858&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HOO",
+      "matchedIsbn": "9781501110368",
+      "identity": [
+        "It ends with us",
+        "Colleen Hoover",
+        "9781501110368"
+      ],
+      "checkedAt": "2027-01-02T13:05:56+00:00",
+      "lastAttemptFailed": false
+    },
+    "ada75c3d7ad5491b99a67a1166f78285": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:863398&fromLocationLink=false&theme=WEB",
+      "callNumber": "823 CHR",
+      "matchedIsbn": null,
+      "identity": [
+        "The hollow",
+        "Agatha Christie",
+        "9780330244312"
+      ],
+      "checkedAt": "2027-01-02T13:06:06+00:00",
+      "lastAttemptFailed": false
+    },
+    "e30a6e976ab14f43835e92c70953cdb8": {
+      "status": "available",
+      "count": 18,
+      "locations": [
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "19. 瀝源公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2862052&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR",
+      "matchedIsbn": "9781579127350",
+      "identity": [
+        "Hercule Poirot's Christmas",
+        "Agatha Christie",
+        "9781579127350"
+      ],
+      "checkedAt": "2027-01-02T13:06:07+00:00",
+      "lastAttemptFailed": false
+    },
+    "2e3bde9471bf40a1a3384acba968aa68": {
+      "status": "available",
+      "count": 34,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "44. 石圍角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "61. 尖沙咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3675979&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GRI",
+      "matchedIsbn": "9780385548922",
+      "identity": [
+        "The boys from Biloxi",
+        "John Grisham",
+        "9780385548922"
+      ],
+      "checkedAt": "2027-01-02T13:06:09+00:00",
+      "lastAttemptFailed": false
+    },
+    "5ae6f7f2255f44efb77adffa4b095a8f": {
+      "status": "available",
+      "count": 31,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3473859&fromLocationLink=false&theme=WEB",
+      "callNumber": "F NGC",
+      "matchedIsbn": "9780735224292",
+      "identity": [
+        "Little fires everywhere",
+        "Celeste Ng",
+        "9780735224292"
+      ],
+      "checkedAt": "2027-01-02T13:06:11+00:00",
+      "lastAttemptFailed": false
+    },
+    "6e198f100bbd4c0f9950c19f463f39f4": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2553821&fromLocationLink=false&theme=WEB",
+      "callNumber": "F AUS",
+      "matchedIsbn": "9780141439662",
+      "identity": [
+        "Sense and sensibility",
+        "Jane Austen",
+        "9780141439662"
+      ],
+      "checkedAt": "2027-01-02T13:06:13+00:00",
+      "lastAttemptFailed": false
+    },
+    "ebefd99436154444af9e055f35008461": {
+      "status": "available",
+      "count": 19,
+      "locations": [
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "78. 流動圖書館六/九",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3709818&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HEN",
+      "matchedIsbn": "9781984806758",
+      "identity": [
+        "People we meet on vacation",
+        "Emily Henry",
+        "9781984806758"
+      ],
+      "checkedAt": "2027-01-02T13:06:16+00:00",
+      "lastAttemptFailed": false
+    },
+    "d81a5263c0b2495799a35bc03e24fb3e": {
+      "status": "available",
+      "count": 18,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "02. 鴨脷洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 2
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:1994120&fromLocationLink=false&theme=WEB",
+      "callNumber": "F KUN",
+      "matchedIsbn": "9780060932138",
+      "identity": [
+        "The unbearable lightness of being",
+        "Milan Kundera",
+        "9780060932138"
+      ],
+      "checkedAt": "2027-01-02T13:06:18+00:00",
+      "lastAttemptFailed": false
+    },
+    "f1f2e0b77c8d4ae383dcd5d84acfdcde": {
+      "status": "available",
+      "count": 19,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:2771424&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HOS",
+      "matchedIsbn": "9781594489501",
+      "identity": [
+        "A thousand splendid suns",
+        "Khaled Hosseini",
+        "9780143054405"
+      ],
+      "checkedAt": "2027-01-02T13:06:27+00:00",
+      "lastAttemptFailed": false
+    },
+    "3969ebacec2248d0a2b3700fe752d4c0": {
+      "status": "available",
+      "count": 13,
+      "locations": [
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3748509&fromLocationLink=false&theme=WEB",
+      "callNumber": "F OSM",
+      "matchedIsbn": "9780593653227",
+      "identity": [
+        "We solve murders",
+        "Richard Osman",
+        "9780241608371"
+      ],
+      "checkedAt": "2027-01-02T13:06:31+00:00",
+      "lastAttemptFailed": false
+    },
+    "b6604e960fcd49078a2b773a2fb23b87": {
+      "status": "available",
+      "count": 25,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "02. 鴨脷洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3448624&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAW",
+      "matchedIsbn": "9781784161750",
+      "identity": [
+        "The girl on the train",
+        "Paula Hawkins",
+        "9780735212152"
+      ],
+      "checkedAt": "2027-01-02T13:06:38+00:00",
+      "lastAttemptFailed": false
+    },
+    "ffccec45b21a4abab1650b8788c20bdd": {
+      "status": "available",
+      "count": 11,
+      "locations": [
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "44. 石圍角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "48. 小西灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3487686&fromLocationLink=false&theme=WEB",
+      "callNumber": "F REI",
+      "matchedIsbn": "9781501139239",
+      "identity": [
+        "The seven husbands of Evelyn Hugo: a novel",
+        "Taylor Jenkins Reid",
+        "9781501174827"
+      ],
+      "checkedAt": "2027-01-02T13:06:41+00:00",
+      "lastAttemptFailed": false
+    },
+    "e17e3f41a7654352b6ac778eb58670df": {
+      "status": "available",
+      "count": 18,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "28. 南丫島北段公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "50. 南葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3750526&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MUR",
+      "matchedIsbn": "9780593801970",
+      "identity": [
+        "The city and its uncertain walls",
+        "Haruki Murakami",
+        "9781787304475"
+      ],
+      "checkedAt": "2027-01-02T13:06:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "27f82dda066b41b28aee5ce0c3e12002": {
+      "status": "available",
+      "count": 9,
+      "locations": [
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "48. 小西灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "57. 天水圍北公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3698185&fromLocationLink=false&theme=WEB",
+      "callNumber": "F OSM",
+      "matchedIsbn": "9780241988244",
+      "identity": [
+        "The man who died twice",
+        "Richard Osman",
+        "9781984881014"
+      ],
+      "checkedAt": "2027-01-02T13:07:00+00:00",
+      "lastAttemptFailed": false
+    },
+    "91dc73d5504a4cb5824b014e4c287738": {
+      "status": "available",
+      "count": 13,
+      "locations": [
+        {
+          "library": "02. 鴨脷洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "28. 南丫島北段公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3478389&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HAI",
+      "matchedIsbn": "9781782118626",
+      "identity": [
+        "How to stop time",
+        "Matt Haig",
+        "9781782118619"
+      ],
+      "checkedAt": "2027-01-02T13:07:09+00:00",
+      "lastAttemptFailed": false
+    },
+    "8bf2e92a4ca14180b0a8321999ed4735": {
+      "status": "available",
+      "count": 37,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "02. 鴨脷洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "44. 石圍角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "64. 慈雲山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3638446&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GRI",
+      "matchedIsbn": "9780385546027",
+      "identity": [
+        "The judge's list",
+        "John Grisham",
+        "9780385546027"
+      ],
+      "checkedAt": "2027-01-02T13:07:12+00:00",
+      "lastAttemptFailed": false
+    },
+    "13b32e2b8c394011a9d2be537c20c3db": {
+      "status": "available",
+      "count": 18,
+      "locations": [
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "69. 油蔴地公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3428440&fromLocationLink=false&theme=WEB",
+      "callNumber": "F TOW",
+      "matchedIsbn": "9780670026197",
+      "identity": [
+        "A gentleman in Moscow",
+        "Amor Towles",
+        "9780143110439"
+      ],
+      "checkedAt": "2027-01-02T13:07:19+00:00",
+      "lastAttemptFailed": false
+    },
+    "d1c1aa48815140ffa475800848b2776e": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3800824&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HEN",
+      "matchedIsbn": "9780593334836",
+      "identity": [
+        "Book lovers",
+        "Emily Henry",
+        "9780593440872"
+      ],
+      "checkedAt": "2027-01-02T13:07:28+00:00",
+      "lastAttemptFailed": false
+    },
+    "eec8468278964c51831adefa678b3ce8": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3699319&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR",
+      "matchedIsbn": "9780008129606",
+      "identity": [
+        "Third girl",
+        "Agatha Christie",
+        "9780008129606"
+      ],
+      "checkedAt": "2027-01-02T13:07:30+00:00",
+      "lastAttemptFailed": false
+    },
+    "6a77803b6cb94ff99b95718c70c4ecdf": {
+      "status": "available",
+      "count": 11,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3742614&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MOO",
+      "matchedIsbn": "9780593418918",
+      "identity": [
+        "The god of the woods",
+        "Liz Moore",
+        "9780593418925"
+      ],
+      "checkedAt": "2027-01-02T13:07:35+00:00",
+      "lastAttemptFailed": false
+    },
+    "49ceb204eac74bec8a06e758dc391717": {
+      "status": "available",
+      "count": 23,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "36. 西灣河公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3746368&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MOR",
+      "matchedIsbn": "9780593798607",
+      "identity": [
+        "Here one moment: a novel",
+        "Liane Moriarty",
+        "9781405942287"
+      ],
+      "checkedAt": "2027-01-02T13:07:40+00:00",
+      "lastAttemptFailed": false
+    },
+    "6974563f92ef4a28b359f4738be5382c": {
+      "status": "available",
+      "count": 14,
+      "locations": [
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 3
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:1164982&fromLocationLink=false&theme=WEB",
+      "callNumber": "F JIN 895.13 JIN",
+      "matchedIsbn": "9780195903270",
+      "identity": [
+        "The deer and the cauldron: a martial arts novel",
+        "Jin Yong",
+        "9780195903232"
+      ],
+      "checkedAt": "2027-01-02T13:07:44+00:00",
+      "lastAttemptFailed": false
+    },
+    "e292fca569e44908b3e1ceb2b79ce83c": {
+      "status": "available",
+      "count": 15,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "15. 九龍城公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "24. 梅窩公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "52. 赤柱公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3497801&fromLocationLink=false&theme=WEB",
+      "callNumber": "F HON",
+      "matchedIsbn": "9780008172114",
+      "identity": [
+        "Eleanor Oliphant is completely fine",
+        "Gail Honeyman",
+        "9780008172145"
+      ],
+      "checkedAt": "2027-01-02T13:07:51+00:00",
+      "lastAttemptFailed": false
+    },
+    "342b7d953686404ab0ae68d280059b19": {
+      "status": "available",
+      "count": 5,
+      "locations": [
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3345194&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GAR",
+      "matchedIsbn": "9780241968581",
+      "identity": [
+        "One hundred years of solitude",
+        "Gabriel García Márquez",
+        "9780241968581"
+      ],
+      "checkedAt": "2027-01-02T13:07:53+00:00",
+      "lastAttemptFailed": false
+    },
+    "4fc73ceae6e6411caadb4dea686feb17": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:1358787&fromLocationLink=false&theme=WEB",
+      "callNumber": "JF DOY",
+      "matchedIsbn": "9780233990354",
+      "identity": [
+        "The hound of the Baskervilles",
+        "Arthur Conan Doyle",
+        "9780241952870"
+      ],
+      "checkedAt": "2027-01-02T13:08:01+00:00",
+      "lastAttemptFailed": false
+    },
+    "5653b83c7c7a498fbb287fc737d38d1e": {
+      "status": "available",
+      "count": 19,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "12. 香港中央圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "47. 順利邨公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3711939&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHI",
+      "matchedIsbn": "9781984818584",
+      "identity": [
+        "The secret: a Jack Reacher novel",
+        "Lee Child",
+        "9780593793619"
+      ],
+      "checkedAt": "2027-01-02T13:08:06+00:00",
+      "lastAttemptFailed": false
+    },
+    "042b9ee06caa4b2797cc9ed05df2450e": {
+      "status": "available",
+      "count": 1,
+      "locations": [
+        {
+          "library": "03. 蝴蝶邨公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3746622&fromLocationLink=false&theme=WEB",
+      "callNumber": "F ESP",
+      "matchedIsbn": "9781250899576",
+      "identity": [
+        "The wedding people: a novel",
+        "Alison Espach",
+        "9781420526912"
+      ],
+      "checkedAt": "2027-01-02T13:08:11+00:00",
+      "lastAttemptFailed": false
+    },
+    "9765bbbe996d4f63a3a9f2daaa980503": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3727122&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MACF",
+      "matchedIsbn": "9781538742570",
+      "identity": [
+        "The housemaid",
+        "Freida McFadden",
+        "9781408728512"
+      ],
+      "checkedAt": "2027-01-02T13:08:21+00:00",
+      "lastAttemptFailed": false
+    },
+    "2157e3f1cd494f8aa388b7f5a330318b": {
+      "status": "available",
+      "count": 3,
+      "locations": [
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3217500&fromLocationLink=false&theme=WEB",
+      "callNumber": "F MAR",
+      "matchedIsbn": "9780007459483",
+      "identity": [
+        "A game of thrones",
+        "George R. R. Martin",
+        "9780553381689"
+      ],
+      "checkedAt": "2027-01-02T13:08:30+00:00",
+      "lastAttemptFailed": false
+    },
+    "ff01b135efea4cb189d12ec854382a42": {
+      "status": "available",
+      "count": 22,
+      "locations": [
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "22. 龍興公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:1464978&fromLocationLink=false&theme=WEB",
+      "callNumber": "F BAI 895.13 BAI",
+      "matchedIsbn": "9789622018594",
+      "identity": [
+        "Taipei people (Taipei jen) = 臺北人",
+        "Bai Xianyong",
+        "9789622018594"
+      ],
+      "checkedAt": "2027-01-02T13:08:33+00:00",
+      "lastAttemptFailed": false
+    },
+    "764449822df84e3d995835a5267ac970": {
+      "status": "available",
+      "count": 44,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "05. 長洲公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "10. 粉嶺南公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "14. 九龍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "16. 荔枝角公共圖書館",
+          "count": 2
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "20. 駱克道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "26. 牛頭角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "27. 北葵涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "35. 西貢公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 3
+        },
+        {
+          "library": "38. 秀茂坪公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "40. 沙田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "45. 上水公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "49. 士美非路公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "53. 大興公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "54. 大角咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "58. 調景嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "60. 將軍澳公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "63. 荃灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "67. 元州街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "68. 黃泥涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "76. 流動圖書館四",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3566857&fromLocationLink=false&theme=WEB",
+      "callNumber": "F GRI",
+      "matchedIsbn": "9780385544184",
+      "identity": [
+        "The guardians",
+        "John Grisham",
+        "9781473684614"
+      ],
+      "checkedAt": "2027-01-02T13:08:40+00:00",
+      "lastAttemptFailed": false
+    },
+    "2bc049d4c82945f8b020b4c2866c37aa": {
+      "status": "available",
+      "count": 26,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "04. 柴灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "06. 大會堂公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "07. 電氣道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "09. 粉嶺公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "17. 藍田公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "25. 牛池灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "29. 北角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "31. 屏山天水圍公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "32. 保安道公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "34. 鰂魚涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "37. 新蒲崗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "41. 深水埗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "42. 石硤尾公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "43. 石塘咀公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "59. 土瓜灣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "62. 青衣公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "65. 屯門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "66. 東涌公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "70. 耀東公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "71. 圓洲角公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "76. 流動圖書館四",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3372485&fromLocationLink=false&theme=WEB",
+      "callNumber": "F LIU",
+      "matchedIsbn": "9780765377067",
+      "identity": [
+        "The three-body problem",
+        "Cixin Liu",
+        "9780765382030"
+      ],
+      "checkedAt": "2027-01-02T13:08:45+00:00",
+      "lastAttemptFailed": false
+    },
+    "536b1e3fea934fd8b932d77b20ace699": {
+      "status": "available",
+      "count": 11,
+      "locations": [
+        {
+          "library": "01. 香港仔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "08. 花園街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "11. 富山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "13. 紅磡公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "18. 鯉魚門公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "21. 樂富公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "23. 馬鞍山公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "33. 薄扶林公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "46. 瑞和街公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "56. 大埔公共圖書館",
+          "count": 1
+        },
+        {
+          "library": "72. 元朗公共圖書館",
+          "count": 1
+        }
+      ],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:3669317&fromLocationLink=false&theme=WEB",
+      "callNumber": "F OSM",
+      "matchedIsbn": "9780593299395",
+      "identity": [
+        "The bullet that missed",
+        "Richard Osman",
+        "9780593299418"
+      ],
+      "checkedAt": "2027-01-02T13:08:49+00:00",
+      "lastAttemptFailed": false
+    },
+    "75a9135ce57e4d4e8caf9476f169fbad": {
+      "status": "unavailable",
+      "count": 0,
+      "locations": [],
+      "url": "https://webcat.hkpl.gov.hk/lib/item?id=chamo:468668&fromLocationLink=false&theme=WEB",
+      "callNumber": "F CHR 823 CHR",
+      "matchedIsbn": null,
+      "identity": [
+        "The seven dials mystery",
+        "Agatha Christie",
+        "9780061002755"
+      ],
+      "checkedAt": "2027-01-02T13:08:57+00:00",
+      "lastAttemptFailed": false
+    },
+    "50cb8aeffa1d4f908937fe72d6a9d40a": {
+      "status": "missing",
+      "identity": [
+        "IT",
+        "Stephen King",
+        "9781444707861"
+      ],
+      "checkedAt": "2027-01-02T13:09:00+00:00",
+      "lastAttemptFailed": false
+    },
+    "6eabd57e731e41a4850af75d590c6357": {
+      "status": "missing",
+      "identity": [
+        "To die for",
+        "David Baldacci",
+        "9781538757925"
+      ],
+      "checkedAt": "2027-01-02T13:09:16+00:00",
       "lastAttemptFailed": false
     }
   }
